@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-star-squad.local/schemas/tech_tree.schema.json",
+  "title": "Project Star Squad - Tech Tree, Alien Loot & Manufacturing Schema",
+  "description": "Schema for shared global research (hourly breakthrough formula), binary alien tech unlocks with duplicate credit conversion, and manufacturable items (GDD v1.1).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "gdd_version",
+    "breakthrough_formula_params",
+    "alien_tech_items",
+    "manufacturables",
+    "technologies"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "gdd_version": {
+      "type": "string"
+    },
+    "breakthrough_formula_params": {
+      "type": "object",
+      "required": [
+        "scientist_exponent",
+        "hourly_linear_factor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scientist_exponent": {
+          "type": "number",
+          "const": 0.7
+        },
+        "hourly_linear_factor": {
+          "type": "number",
+          "const": 0.05
+        }
+      }
+    },
+    "alien_tech_items": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Binary alien tech unlocks. First recovery toggles Obtained; duplicates auto-convert to Credits.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "duplicate_credit_value"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "duplicate_credit_value": {
+            "type": "integer",
+            "minimum": 50
+          }
+        }
+      }
+    },
+    "manufacturables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "description",
+          "work_hours",
+          "cost",
+          "batch_quantity",
+          "stats"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "consumable",
+              "weapon",
+              "armor",
+              "fighter_upgrade",
+              "craft"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "work_hours": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "cost": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "credits": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "steelite": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "titan_alloy": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "volt_cells": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "xeno_shell": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "star_crystal": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "plasma_core": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "batch_quantity": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "stats": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "technologies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "branch",
+          "is_hidden_until_prereqs",
+          "complexity",
+          "prerequisite_techs",
+          "prerequisite_alien_tech",
+          "unlocks"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "branch": {
+            "type": "string",
+            "enum": [
+              "core",
+              "military",
+              "harassment",
+              "diplomacy",
+              "engineering"
+            ]
+          },
+          "is_hidden_until_prereqs": {
+            "type": "boolean"
+          },
+          "complexity": {
+            "type": "number",
+            "minimum": 10,
+            "description": "Denominator in P_hourly = (Scientists^0.7 * (1 + 0.05 * HoursSpent)) / complexity"
+          },
+          "prerequisite_techs": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9_]+$"
+            }
+          },
+          "prerequisite_alien_tech": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9_]+$"
+            }
+          },
+          "unlocks": {
+            "type": "object",
+            "required": [
+              "manufacturables",
+              "facilities",
+              "special_missions",
+              "global_effects"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "manufacturables": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9_]+$"
+                }
+              },
+              "facilities": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9_]+$"
+                }
+              },
+              "special_missions": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "crashed_ufo",
+                    "landed_ufo",
+                    "city_crisis",
+                    "alien_outpost",
+                    "peace_summit",
+                    "mothership_finale"
+                  ]
+                }
+              },
+              "global_effects": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to the JSON Schema file for editor validation and autocomplete."
+    }
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "$schema": "./schemas/tech_tree.schema.json",
+  "schema_version": "1.0.0",
+  "gdd_version": "1.1",
+  "breakthrough_formula_params": {
+    "scientist_exponent": 0.7,
+    "hourly_linear_factor": 0.05
+  },
+  "alien_tech_items": [
+    {
+      "id": "alien_ray_blaster",
+      "name": "Alien Ray-Blaster",
+      "description": "A bright neon sidearm firing fizzy plasma bolts. First copy unlocks Plasma research; extras sell for Credits.",
+      "duplicate_credit_value": 200
+    },
+    {
+      "id": "alien_scout_optics",
+      "name": "Scout Holo-Optics",
+      "description": "Compound targeting lenses recovered from alien hover-drones.",
+      "duplicate_credit_value": 180
+    },
+    {
+      "id": "alien_comm_badge",
+      "name": "Chirp-Wave Comm Badge",
+      "description": "A musical alien communicator humming with rhythmic light patterns—key to cracking their language.",
+      "duplicate_credit_value": 220
+    },
+    {
+      "id": "alien_shield_emitter",
+      "name": "Hex-Shield Emitter",
+      "description": "Compact deflector disk that projects shimmering energy bubbles.",
+      "duplicate_credit_value": 260
+    },
+    {
+      "id": "alien_grav_thruster",
+      "name": "Anti-Grav Thruster Pod",
+      "description": "Zero-noise propulsion engine that lets UFOs turn on a dime.",
+      "duplicate_credit_value": 300
+    },
+    {
+      "id": "alien_ai_core",
+      "name": "Logic-Prism Core",
+      "description": "A glowing geometric alien computer node packed with fleet protocols.",
+      "duplicate_credit_value": 320
+    },
+    {
+      "id": "alien_star_map",
+      "name": "Holographic Star-Chart",
+      "description": "Encrypted navigation data plotting alien flight corridors and outposts.",
+      "duplicate_credit_value": 350
+    },
+    {
+      "id": "alien_crystal_lance",
+      "name": "Star-Crystal Lance",
+      "description": "Elite alien focusing prism capable of cutting through battleship armor.",
+      "duplicate_credit_value": 450
+    },
+    {
+      "id": "alien_mothership_beacon",
+      "name": "Mothership Hyper-Beacon",
+      "description": "Master command transponder linking Earth operations directly to the Alien Mothership.",
+      "duplicate_credit_value": 600
+    }
+  ],
+  "manufacturables": [
+    {
+      "id": "thermal_breach_puck",
+      "name": "Thermal Breach Puck",
+      "category": "consumable",
+      "description": "Powers the Thermal Breach Charge skill (up to 3 charges per mission).",
+      "work_hours": 8,
+      "cost": {
+        "credits": 60,
+        "steelite": 2,
+        "volt_cells": 2
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "breach_charge"
+      }
+    },
+    {
+      "id": "flash_dash_pack",
+      "name": "Flash-Dash Thruster Pack",
+      "category": "consumable",
+      "description": "Powers the Flash-Dash Pack skill for zipping past traps and patrols.",
+      "work_hours": 10,
+      "cost": {
+        "credits": 75,
+        "steelite": 2,
+        "volt_cells": 3
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "flash_dash"
+      }
+    },
+    {
+      "id": "emp_charge_pack",
+      "name": "EMP Zap-Charge",
+      "category": "consumable",
+      "description": "Powers the EMP Zap-Charge skill to shut down turrets, shields, and drones.",
+      "work_hours": 12,
+      "cost": {
+        "credits": 90,
+        "titan_alloy": 1,
+        "volt_cells": 3
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "emp_charge"
+      }
+    },
+    {
+      "id": "plasma_grenade_pack",
+      "name": "Plasma Grenade",
+      "category": "consumable",
+      "description": "Powers the Plasma Grenade skill for high-odds breach and combat clears.",
+      "work_hours": 14,
+      "cost": {
+        "credits": 110,
+        "xeno_shell": 1,
+        "plasma_core": 2
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "plasma_grenade"
+      }
+    },
+    {
+      "id": "translator_pulse_core",
+      "name": "Translator Pulse Core",
+      "category": "consumable",
+      "description": "Powers the Universal Translator skill to build Diplomatic Trust.",
+      "work_hours": 14,
+      "cost": {
+        "credits": 100,
+        "volt_cells": 2,
+        "plasma_core": 2
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "translator_pulse"
+      }
+    },
+    {
+      "id": "freeze_cell",
+      "name": "Cryo-Freeze Cell",
+      "category": "consumable",
+      "description": "Powers the Cryo-Blast master skill to flash-freeze hazards and guards.",
+      "work_hours": 18,
+      "cost": {
+        "credits": 150,
+        "titan_alloy": 2,
+        "plasma_core": 3
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "cryo_slam"
+      }
+    },
+    {
+      "id": "star_crystal_cell",
+      "name": "Star-Lance Focusing Cell",
+      "category": "consumable",
+      "description": "Powers the Star-Lance Piercer master sniper skill.",
+      "work_hours": 20,
+      "cost": {
+        "credits": 180,
+        "star_crystal": 2,
+        "plasma_core": 2
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "star_lance_shot"
+      }
+    },
+    {
+      "id": "logic_worm_chip",
+      "name": "Logic-Worm Chip",
+      "category": "consumable",
+      "description": "Powers the Core Hijack Virus master tech skill.",
+      "work_hours": 20,
+      "cost": {
+        "credits": 180,
+        "star_crystal": 1,
+        "plasma_core": 3
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "master_override"
+      }
+    },
+    {
+      "id": "holo_gift_cube",
+      "name": "Star-Peace Holo-Gift Cube",
+      "category": "consumable",
+      "description": "Powers the Star-Peace Holo-Gift master envoy skill.",
+      "work_hours": 18,
+      "cost": {
+        "credits": 160,
+        "star_crystal": 2,
+        "volt_cells": 3
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "peace_holo_gift"
+      }
+    },
+    {
+      "id": "volt_carbine",
+      "name": "Volt-Pulse Carbine",
+      "category": "weapon",
+      "description": "Crisp Terran energy rifle granting +6% bonus to combat and precision checks.",
+      "work_hours": 16,
+      "cost": {
+        "credits": 150,
+        "steelite": 3,
+        "volt_cells": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 6,
+        "applies_to_tags": [
+          "combat",
+          "precision",
+          "snipe",
+          "blitz"
+        ]
+      }
+    },
+    {
+      "id": "xeno_vest",
+      "name": "Xeno-Shell Exo-Vest",
+      "category": "armor",
+      "description": "Lightweight emerald alien-plate armor granting +4 Max HP and -1 damage taken on failed checks.",
+      "work_hours": 20,
+      "cost": {
+        "credits": 200,
+        "titan_alloy": 2,
+        "xeno_shell": 4
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 4,
+        "fail_damage_reduction": 1
+      }
+    },
+    {
+      "id": "star_plasma_rifle",
+      "name": "Star-Plasma Blaster",
+      "category": "weapon",
+      "description": "Top-tier hybrid alien blaster granting +12% bonus to combat, breach, and precision checks.",
+      "work_hours": 28,
+      "cost": {
+        "credits": 340,
+        "star_crystal": 3,
+        "plasma_core": 4
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 12,
+        "applies_to_tags": [
+          "combat",
+          "precision",
+          "snipe",
+          "blitz",
+          "breach"
+        ]
+      }
+    },
+    {
+      "id": "fighter_laser_pod",
+      "name": "Interceptor Twin-Laser Pod",
+      "category": "fighter_upgrade",
+      "description": "Boosts Fighter Gunnery interception checks by +12%.",
+      "work_hours": 24,
+      "cost": {
+        "credits": 250,
+        "titan_alloy": 3,
+        "volt_cells": 4
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interception_gunnery_bonus": 12
+      }
+    },
+    {
+      "id": "fighter_jammer_pod",
+      "name": "Interceptor Echo-Jammer Pod",
+      "category": "fighter_upgrade",
+      "description": "Boosts Fighter Systems & Evasion by +12% and grants bonus Alien War Exhaustion on interceptions.",
+      "work_hours": 24,
+      "cost": {
+        "credits": 260,
+        "titan_alloy": 2,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interception_systems_bonus": 12,
+        "interception_exhaustion_bonus": 4
+      }
+    },
+    {
+      "id": "star_breacher_shuttle",
+      "name": "Star-Breacher Assault Craft",
+      "category": "craft",
+      "description": "Orbital-capable squad shuttle required to reach and board the Alien Mothership.",
+      "work_hours": 48,
+      "cost": {
+        "credits": 800,
+        "titan_alloy": 8,
+        "star_crystal": 6,
+        "plasma_core": 6
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "enables_orbital_mission": true
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "id": "terran_field_gadgets",
+      "name": "Tactical Field Gadgets",
+      "description": "Standardize rugged breach pucks and micro-thrusters for squad missions.",
+      "branch": "engineering",
+      "is_hidden_until_prereqs": false,
+      "complexity": 35,
+      "prerequisite_techs": [],
+      "prerequisite_alien_tech": [],
+      "unlocks": {
+        "manufacturables": [
+          "thermal_breach_puck",
+          "flash_dash_pack"
+        ],
+        "facilities": [
+          "training_gym"
+        ],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "volt_weaponry",
+      "name": "High-Output Volt Weaponry",
+      "description": "Channel Volt-Cells into crisp squad rifles and upgraded fighter laser pods.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 45,
+      "prerequisite_techs": [],
+      "prerequisite_alien_tech": [],
+      "unlocks": {
+        "manufacturables": [
+          "volt_carbine",
+          "fighter_laser_pod"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "alien_materials_analysis",
+      "name": "Xeno-Materials Study",
+      "description": "Unlock the secrets of lightweight emerald alien armor plating and hybrid construction.",
+      "branch": "core",
+      "is_hidden_until_prereqs": false,
+      "complexity": 50,
+      "prerequisite_techs": [],
+      "prerequisite_alien_tech": [
+        "alien_shield_emitter"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "xeno_vest"
+        ],
+        "facilities": [
+          "advanced_medbay"
+        ],
+        "special_missions": [],
+        "global_effects": [
+          "base_build_cost_minus_10_pct"
+        ]
+      }
+    },
+    {
+      "id": "plasma_containment",
+      "name": "Plasma Containment",
+      "description": "Bottle volatile cyan alien plasma into safe squad grenades and cryo-thermal stabilizers.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 85,
+      "prerequisite_techs": [
+        "volt_weaponry"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_ray_blaster"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "plasma_grenade_pack",
+          "freeze_cell"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "star_crystal_focusing",
+      "name": "Star-Crystal Focusing",
+      "description": "Refine magenta alien crystals into piercing sniper cells and top-tier squad blasters.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 135,
+      "prerequisite_techs": [
+        "plasma_containment"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_crystal_lance"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "star_crystal_cell",
+          "star_plasma_rifle"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "orbital_propulsion",
+      "name": "Orbital Breacher Propulsion",
+      "description": "Reverse-engineer alien anti-grav pods to build a shuttle capable of reaching high orbit.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 150,
+      "prerequisite_techs": [
+        "alien_materials_analysis"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_grav_thruster"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "star_breacher_shuttle"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "transport_speed_plus_35_pct"
+        ]
+      }
+    },
+    {
+      "id": "mothership_coordinates",
+      "name": "Mothership Hyper-Tracking",
+      "description": "Triangulate the Alien Mothership's hidden orbit and unlock the final assault mission!",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 240,
+      "prerequisite_techs": [
+        "orbital_propulsion",
+        "plasma_containment"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_mothership_beacon"
+      ],
+      "unlocks": {
+        "manufacturables": [],
+        "facilities": [],
+        "special_missions": [
+          "mothership_finale"
+        ],
+        "global_effects": [
+          "unlock_military_finale"
+        ]
+      }
+    },
+    {
+      "id": "emp_countermeasures",
+      "name": "EMP & Signal Jamming",
+      "description": "Disrupt alien drones, turrets, and interceptors with focused electromagnetic static.",
+      "branch": "harassment",
+      "is_hidden_until_prereqs": false,
+      "complexity": 70,
+      "prerequisite_techs": [
+        "terran_field_gadgets"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_scout_optics"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "emp_charge_pack",
+          "fighter_jammer_pod"
+        ],
+        "facilities": [
+          "hyper_radar"
+        ],
+        "special_missions": [],
+        "global_effects": [
+          "radar_range_plus_25_pct"
+        ]
+      }
+    },
+    {
+      "id": "alien_logistics_disruption",
+      "name": "Fleet Logistics Disruption",
+      "description": "Crack alien supply codes to spot secret Outposts early and drain Alien War Exhaustion faster.",
+      "branch": "harassment",
+      "is_hidden_until_prereqs": true,
+      "complexity": 140,
+      "prerequisite_techs": [
+        "emp_countermeasures"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_ai_core",
+        "alien_star_map"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "logic_worm_chip"
+        ],
+        "facilities": [],
+        "special_missions": [
+          "alien_outpost"
+        ],
+        "global_effects": [
+          "reveal_exhaustion_meter",
+          "exhaustion_gains_plus_25_pct"
+        ]
+      }
+    },
+    {
+      "id": "alien_linguistics",
+      "name": "Alien Linguistics",
+      "description": "Decode the musical chirp-patterns of alien comms—opening the door to peaceful first contact!",
+      "branch": "diplomacy",
+      "is_hidden_until_prereqs": true,
+      "complexity": 75,
+      "prerequisite_techs": [],
+      "prerequisite_alien_tech": [
+        "alien_comm_badge"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "translator_pulse_core"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "reveal_diplomatic_trust_meter"
+        ]
+      }
+    },
+    {
+      "id": "galactic_cultural_exchange",
+      "name": "Galactic Cultural Exchange",
+      "description": "Package Earth's brightest art, music, and goodwill into holographic peace gifts and invite the Council to talk.",
+      "branch": "diplomacy",
+      "is_hidden_until_prereqs": true,
+      "complexity": 180,
+      "prerequisite_techs": [
+        "alien_linguistics"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_star_map"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "holo_gift_cube"
+        ],
+        "facilities": [],
+        "special_missions": [
+          "peace_summit"
+        ],
+        "global_effects": [
+          "diplomatic_trust_gains_plus_25_pct",
+          "unlock_peace_summit_when_trust_80"
+        ]
+      }
+    }
+  ]
+}

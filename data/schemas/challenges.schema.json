@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-star-squad.local/schemas/challenges.schema.json",
+  "title": "Project Star Squad - Mission Tile Challenges Schema",
+  "description": "Schema for top-down tile challenges supporting multiple overlapping attribute approaches (GDD v1.1).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "gdd_version",
+    "retry_analyzed_bonus",
+    "challenges"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "gdd_version": {
+      "type": "string"
+    },
+    "retry_analyzed_bonus": {
+      "type": "integer",
+      "const": 10,
+      "description": "Flat +10% squad-wide bonus on subsequent attempts after a failed attempt on the same tile."
+    },
+    "challenges": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "tile_type",
+          "tier",
+          "mission_types",
+          "base_difficulty",
+          "fail_hp_damage",
+          "approaches",
+          "rewards"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "tile_type": {
+            "type": "string",
+            "enum": [
+              "open_terrain",
+              "alien_guard",
+              "alien_tech",
+              "contact_zone",
+              "loot_cache",
+              "objective"
+            ]
+          },
+          "tier": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "mission_types": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "crashed_ufo",
+                "landed_ufo",
+                "city_crisis",
+                "alien_outpost",
+                "peace_summit",
+                "mothership_finale"
+              ]
+            }
+          },
+          "base_difficulty": {
+            "type": "integer",
+            "minimum": 5,
+            "maximum": 100
+          },
+          "fail_hp_damage": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 15
+          },
+          "approaches": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "label",
+                "accepted_attributes",
+                "great_match_tags",
+                "great_match_bonus",
+                "difficulty_modifier",
+                "victory_path_impact"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9_]+$"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "accepted_attributes": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 2,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "brawn",
+                      "aim",
+                      "reflex",
+                      "tech",
+                      "tactics",
+                      "charm"
+                    ]
+                  }
+                },
+                "great_match_tags": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9_]+$"
+                  }
+                },
+                "great_match_bonus": {
+                  "type": "integer",
+                  "minimum": 5,
+                  "maximum": 25
+                },
+                "difficulty_modifier": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 20
+                },
+                "victory_path_impact": {
+                  "type": "object",
+                  "required": [
+                    "alien_exhaustion",
+                    "diplomatic_trust",
+                    "alien_control"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "alien_exhaustion": {
+                      "type": "integer",
+                      "minimum": -10,
+                      "maximum": 25
+                    },
+                    "diplomatic_trust": {
+                      "type": "integer",
+                      "minimum": -10,
+                      "maximum": 25
+                    },
+                    "alien_control": {
+                      "type": "integer",
+                      "minimum": -25,
+                      "maximum": 10
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "rewards": {
+            "type": "object",
+            "required": [
+              "xp",
+              "credits",
+              "resources",
+              "alien_tech_drop_pool",
+              "alien_tech_drop_chance"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "xp": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "credits": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "resources": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "steelite": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "titan_alloy": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "volt_cells": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "xeno_shell": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "star_crystal": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "plasma_core": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              },
+              "alien_tech_drop_pool": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9_]+$"
+                }
+              },
+              "alien_tech_drop_chance": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to the JSON Schema file for editor validation and autocomplete."
+    }
+  }
+}

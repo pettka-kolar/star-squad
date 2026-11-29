@@ -1,0 +1,652 @@
+{
+  "$schema": "./schemas/skills.schema.json",
+  "schema_version": "1.0.0",
+  "gdd_version": "1.1",
+  "roles": [
+    {
+      "id": "assault",
+      "name": "Assault",
+      "core_attributes": [
+        "brawn",
+        "reflex"
+      ],
+      "description": "Frontline breacher and sprinter. Smashes barricades, blitzes patrols, and deploys close-range ordnance."
+    },
+    {
+      "id": "sniper",
+      "name": "Sniper",
+      "core_attributes": [
+        "aim",
+        "reflex"
+      ],
+      "description": "Precision striker and recon scout. Picks off turrets from afar, counters ambushes, and threads tricky terrain."
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "core_attributes": [
+        "tech",
+        "tactics"
+      ],
+      "description": "Hacker and battlefield disruptor. Overrides forcefields, jams alien gear, and drains Alien War Exhaustion."
+    },
+    {
+      "id": "envoy",
+      "name": "Envoy",
+      "core_attributes": [
+        "charm",
+        "tactics"
+      ],
+      "description": "Negotiator and signal decoder. Parleys in Contact Zones, bluffs patrols without firing a shot, and unlocks peace."
+    }
+  ],
+  "skills": [
+    {
+      "id": "power_breach",
+      "name": "Power Breach",
+      "description": "Shoulder-charge barriers, pry open jammed vaults, or smash light cover head-on.",
+      "tier": "basic",
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "brawn": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "breach",
+        "heavy",
+        "combat"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "blitz_rush",
+      "name": "Blitz Rush",
+      "description": "Close the gap in a blur of motion, bowling over alien guards before they can raise shields.",
+      "tier": "basic",
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "brawn": 5,
+        "reflex": 5
+      },
+      "xp_cost": 55,
+      "skill_bonus": 12,
+      "action_tags": [
+        "blitz",
+        "combat",
+        "agile"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 1,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "plasma_grenade",
+      "name": "Plasma Grenade",
+      "description": "Lob a fizzing ball of bright cyan plasma to vaporize heavy turrets, barricades, and shield brutes.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "brawn": 10
+      },
+      "xp_cost": 120,
+      "skill_bonus": 25,
+      "action_tags": [
+        "explosive",
+        "breach",
+        "combat",
+        "heavy"
+      ],
+      "consumable": {
+        "consumable_id": "plasma_grenade_pack",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 2,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "breach_charge",
+      "name": "Thermal Breach Charge",
+      "description": "Slap a sizzling thermal puck onto blast doors or armored alien vaults for a guaranteed loud entry.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "assault",
+        "tech"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "tech",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "brawn": 8,
+        "tech": 6
+      },
+      "xp_cost": 110,
+      "skill_bonus": 22,
+      "action_tags": [
+        "breach",
+        "explosive",
+        "sabotage"
+      ],
+      "consumable": {
+        "consumable_id": "thermal_breach_puck",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 2,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "cryo_slam",
+      "name": "Cryo-Blast",
+      "description": "Flash-freeze alien guards or volatile hazards into sparkling ice statues without wrecking nearby loot.",
+      "tier": "master",
+      "suggested_roles": [
+        "assault",
+        "tech"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "brawn": 14,
+        "reflex": 10
+      },
+      "xp_cost": 220,
+      "skill_bonus": 30,
+      "action_tags": [
+        "blitz",
+        "non_lethal",
+        "disrupt",
+        "heavy"
+      ],
+      "consumable": {
+        "consumable_id": "freeze_cell",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 1
+      }
+    },
+    {
+      "id": "pinpoint_shot",
+      "name": "Pinpoint Shot",
+      "description": "Line up a crisp, steady shot straight at a drone lens, turret joint, or exposed power cell.",
+      "tier": "basic",
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "aim": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "precision",
+        "combat",
+        "snipe"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "acrobatic_vault",
+      "name": "Acrobatic Vault",
+      "description": "Leap across glowing slime pits, dodge tripwires, and slip through tight maintenance vents.",
+      "tier": "basic",
+      "suggested_roles": [
+        "sniper",
+        "assault"
+      ],
+      "primary_attribute": "reflex",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "reflex": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "agile",
+        "bypass",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "snap_ambush",
+      "name": "Snap Counter-Shot",
+      "description": "React in a split second to pop ambush drones or darting alien scouts mid-air.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "aim": 9,
+        "reflex": 8
+      },
+      "xp_cost": 105,
+      "skill_bonus": 16,
+      "action_tags": [
+        "precision",
+        "agile",
+        "combat",
+        "snipe"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 1,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "flash_dash",
+      "name": "Flash-Dash Pack",
+      "description": "Fire micro-thrusters and a dazzling strobe pop to zip clean past patrols and traps unscathed.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "sniper",
+        "assault"
+      ],
+      "primary_attribute": "reflex",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "reflex": 10
+      },
+      "xp_cost": 120,
+      "skill_bonus": 24,
+      "action_tags": [
+        "agile",
+        "bypass",
+        "non_lethal",
+        "disrupt"
+      ],
+      "consumable": {
+        "consumable_id": "flash_dash_pack",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 1,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "star_lance_shot",
+      "name": "Star-Lance Piercer",
+      "description": "Channel a hyper-focused crystal beam that punches cleanly through alien shields and command cores.",
+      "tier": "master",
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "aim": 15
+      },
+      "xp_cost": 230,
+      "skill_bonus": 32,
+      "action_tags": [
+        "precision",
+        "snipe",
+        "combat",
+        "heavy"
+      ],
+      "consumable": {
+        "consumable_id": "star_crystal_cell",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "quick_hack",
+      "name": "Quick Hack",
+      "description": "Plug in a pocket deck to unlock alien consoles, crack supply pods, and open energy doors.",
+      "tier": "basic",
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "tech": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "hack",
+        "non_lethal",
+        "sabotage"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 1,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "tactical_scan",
+      "name": "Tactical Scan",
+      "description": "Spot safe footholds, blind spots, and trap triggers to guide the squad cleanly through hazards.",
+      "tier": "basic",
+      "suggested_roles": [
+        "tech",
+        "envoy"
+      ],
+      "primary_attribute": "tactics",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "tactics": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "recon",
+        "bypass",
+        "tactical",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "signal_scramble",
+      "name": "Signal Scramble",
+      "description": "Flood alien comms with goofy static loops, confusing guards and draining their mission morale.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "tech": 8,
+        "tactics": 8
+      },
+      "xp_cost": 105,
+      "skill_bonus": 16,
+      "action_tags": [
+        "disrupt",
+        "hack",
+        "tactical",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 4,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "emp_charge",
+      "name": "EMP Zap-Charge",
+      "description": "Toss a humming blue pulse puck that knocks out laser turrets, forcefields, and alien robots instantly.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "tech",
+        "assault"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "tech": 10
+      },
+      "xp_cost": 120,
+      "skill_bonus": 25,
+      "action_tags": [
+        "emp",
+        "disrupt",
+        "sabotage",
+        "non_lethal"
+      ],
+      "consumable": {
+        "consumable_id": "emp_charge_pack",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 4,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "master_override",
+      "name": "Core Hijack Virus",
+      "description": "Deploy a self-writing alien-code worm that seizes command consoles and turns alien systems against themselves.",
+      "tier": "master",
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "tech": 15,
+        "tactics": 10
+      },
+      "xp_cost": 225,
+      "skill_bonus": 32,
+      "action_tags": [
+        "hack",
+        "sabotage",
+        "disrupt",
+        "emp"
+      ],
+      "consumable": {
+        "consumable_id": "logic_worm_chip",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 6,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "friendly_wave",
+      "name": "First-Contact Gesture",
+      "description": "Lower weapons and project calm universal math shapes to defuse curious aliens and scouts.",
+      "tier": "basic",
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "charm": 4
+      },
+      "xp_cost": 40,
+      "skill_bonus": 10,
+      "action_tags": [
+        "parley",
+        "diplomacy",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 3
+      }
+    },
+    {
+      "id": "bold_bluff",
+      "name": "Bold Bluff",
+      "description": "Convince alien patrols that a massive Earth fleet is right behind you so they pack up and clear out.",
+      "tier": "basic",
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "charm": 6,
+        "tactics": 5
+      },
+      "xp_cost": 60,
+      "skill_bonus": 13,
+      "action_tags": [
+        "parley",
+        "tactical",
+        "disrupt",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 1
+      }
+    },
+    {
+      "id": "warning_shot",
+      "name": "Show of Force",
+      "description": "Fire a dazzling, harmless trick-shot overhead to rattle alien troopers into backing down peacefully.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "envoy",
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": "charm",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "aim": 8,
+        "charm": 8
+      },
+      "xp_cost": 110,
+      "skill_bonus": 17,
+      "action_tags": [
+        "parley",
+        "precision",
+        "disrupt",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 2
+      }
+    },
+    {
+      "id": "translator_pulse",
+      "name": "Universal Translator",
+      "description": "Broadcast clear, friendly alien speech in real time to win over envoys, relays, and hesitant guards.",
+      "tier": "advanced",
+      "suggested_roles": [
+        "envoy",
+        "tech"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": "tech",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "charm": 10,
+        "tech": 6
+      },
+      "xp_cost": 125,
+      "skill_bonus": 26,
+      "action_tags": [
+        "parley",
+        "decode",
+        "diplomacy",
+        "non_lethal"
+      ],
+      "consumable": {
+        "consumable_id": "translator_pulse_core",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 6
+      }
+    },
+    {
+      "id": "peace_holo_gift",
+      "name": "Star-Peace Holo-Gift",
+      "description": "Project an unforgettable holographic mixtape of Earth's art, music, and tacos to forge lasting galactic friendship.",
+      "tier": "master",
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "charm": 15,
+        "tactics": 10
+      },
+      "xp_cost": 225,
+      "skill_bonus": 32,
+      "action_tags": [
+        "parley",
+        "diplomacy",
+        "decode",
+        "non_lethal"
+      ],
+      "consumable": {
+        "consumable_id": "holo_gift_cube",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 10
+      }
+    }
+  ]
+}

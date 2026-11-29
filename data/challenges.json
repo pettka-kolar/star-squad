@@ -1,0 +1,1585 @@
+{
+  "$schema": "./schemas/challenges.schema.json",
+  "schema_version": "1.0.0",
+  "gdd_version": "1.1",
+  "retry_analyzed_bonus": 10,
+  "challenges": [
+    {
+      "id": "bubbling_goo_crater",
+      "name": "Bubbling Slime Crater",
+      "description": "A UFO fuel tank leaked neon-green jelly across the whole street. It smells like burnt popcorn and melts boots.",
+      "tile_type": "open_terrain",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis"
+      ],
+      "base_difficulty": 18,
+      "fail_hp_damage": 2,
+      "approaches": [
+        {
+          "id": "vault_across",
+          "label": "Vault Across Debris",
+          "accepted_attributes": [
+            "reflex"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "shove_bridge",
+          "label": "Shove Car as a Bridge",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "breach",
+            "heavy"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "map_dry_stones",
+          "label": "Scan Safe Stepping Path",
+          "accepted_attributes": [
+            "tactics",
+            "tech"
+          ],
+          "great_match_tags": [
+            "recon",
+            "tactical"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 20,
+        "credits": 25,
+        "resources": {
+          "xeno_shell": 1
+        },
+        "alien_tech_drop_pool": [],
+        "alien_tech_drop_chance": 0.0
+      }
+    },
+    {
+      "id": "zippy_ambush_drone",
+      "name": "Zippy Hover-Drone",
+      "description": "A volleyball-sized alien scout orb pops out of the bushes, chirping angrily and charging its static zapper!",
+      "tile_type": "open_terrain",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost"
+      ],
+      "base_difficulty": 22,
+      "fail_hp_damage": 2,
+      "approaches": [
+        {
+          "id": "shoot_drone",
+          "label": "Pop It Mid-Air",
+          "accepted_attributes": [
+            "aim",
+            "reflex"
+          ],
+          "great_match_tags": [
+            "precision",
+            "snipe"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "jam_drone",
+          "label": "Scramble Its Antenna",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "emp",
+            "disrupt",
+            "hack"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "dodge_past",
+          "label": "Zip Past Its Blind Spot",
+          "accepted_attributes": [
+            "reflex",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass",
+            "recon"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": -3,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 1,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 25,
+        "credits": 30,
+        "resources": {
+          "volt_cells": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_scout_optics"
+        ],
+        "alien_tech_drop_chance": 0.25
+      }
+    },
+    {
+      "id": "gravity_ripple_field",
+      "name": "Bouncy Gravity Ripple",
+      "description": "A cracked ship thruster is warping gravity—trash cans and park benches are bobbing ten feet in the air!",
+      "tile_type": "open_terrain",
+      "tier": 2,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 34,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "parkour_leap",
+          "label": "Parkour Across Floating Junk",
+          "accepted_attributes": [
+            "reflex"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "shut_off_coil",
+          "label": "Shut Down the Thruster Coil",
+          "accepted_attributes": [
+            "tech",
+            "aim"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp",
+            "precision"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "plow_through",
+          "label": "Anchor Boots & Power Through",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "heavy",
+            "breach"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 35,
+        "credits": 45,
+        "resources": {
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_grav_thruster"
+        ],
+        "alien_tech_drop_chance": 0.2
+      }
+    },
+    {
+      "id": "zapper_sentry_turret",
+      "name": "Tripod Laser Turret",
+      "description": "A shiny purple tripod turret sweeps the alley with a bright pink targeting beam.",
+      "tile_type": "alien_guard",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost"
+      ],
+      "base_difficulty": 24,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "snipe_lens",
+          "label": "Snipe the Sensor Eye",
+          "accepted_attributes": [
+            "aim"
+          ],
+          "great_match_tags": [
+            "precision",
+            "snipe"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "emp_turret",
+          "label": "Short-Circuit with EMP/Hack",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "emp",
+            "hack",
+            "disrupt"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "blast_turret",
+          "label": "Smash It with Heavy Fire",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "heavy",
+            "blitz"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 30,
+        "credits": 40,
+        "resources": {
+          "xeno_shell": 1,
+          "volt_cells": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_ray_blaster"
+        ],
+        "alien_tech_drop_chance": 0.3
+      }
+    },
+    {
+      "id": "bug_eyed_patrol",
+      "name": "Goggle-Eyed Alien Patrol",
+      "description": "Two bouncy green troopers in oversized helmets are arguing over an upside-down Earth road map.",
+      "tile_type": "alien_guard",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis",
+        "peace_summit"
+      ],
+      "base_difficulty": 22,
+      "fail_hp_damage": 2,
+      "approaches": [
+        {
+          "id": "blitz_patrol",
+          "label": "Blitz & Disarm Them",
+          "accepted_attributes": [
+            "brawn",
+            "reflex"
+          ],
+          "great_match_tags": [
+            "blitz",
+            "combat"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "bluff_patrol",
+          "label": "Bluff or De-Escalate",
+          "accepted_attributes": [
+            "charm",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 4,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "ambush_snipe",
+          "label": "Pin Them from High Ground",
+          "accepted_attributes": [
+            "aim",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "snipe",
+            "precision",
+            "tactical"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 30,
+        "credits": 40,
+        "resources": {
+          "xeno_shell": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_ray_blaster",
+          "alien_comm_badge"
+        ],
+        "alien_tech_drop_chance": 0.35
+      }
+    },
+    {
+      "id": "bubble_shield_brute",
+      "name": "Bubble-Shield Brute",
+      "description": "A towering purple alien stomps forward behind a glowing hexagonal energy shield that laughs off regular shots.",
+      "tile_type": "alien_guard",
+      "tier": 2,
+      "mission_types": [
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 38,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "crack_shield",
+          "label": "Shatter the Shield",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "heavy",
+            "breach"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "pop_shield_emp",
+          "label": "Zap the Shield Generator",
+          "accepted_attributes": [
+            "tech",
+            "aim"
+          ],
+          "great_match_tags": [
+            "emp",
+            "precision",
+            "snipe"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 3,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "outflank_or_parley",
+          "label": "Distract & Slip Around",
+          "accepted_attributes": [
+            "reflex",
+            "charm"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass",
+            "parley"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 3,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 3,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 45,
+        "credits": 70,
+        "resources": {
+          "xeno_shell": 2,
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_shield_emitter"
+        ],
+        "alien_tech_drop_chance": 0.4
+      }
+    },
+    {
+      "id": "star_knight_vanguard",
+      "name": "Star-Knight Elite Squad",
+      "description": "Armored alien elites in shimmering crystal capes stand guard with synchronized plasma lances.",
+      "tile_type": "alien_guard",
+      "tier": 3,
+      "mission_types": [
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 52,
+      "fail_hp_damage": 5,
+      "approaches": [
+        {
+          "id": "heavy_duel",
+          "label": "Overwhelm Their Formation",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "snipe",
+            "heavy"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 4,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "tactical_disrupt",
+          "label": "Scramble Their Visor Sync",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "disrupt",
+            "emp",
+            "hack"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 5,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "honor_parley",
+          "label": "Challenge Their Code of Honor",
+          "accepted_attributes": [
+            "charm",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 6,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "credits": 110,
+        "resources": {
+          "star_crystal": 2,
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_crystal_lance"
+        ],
+        "alien_tech_drop_chance": 0.45
+      }
+    },
+    {
+      "id": "glowing_forcefield_door",
+      "name": "Laser-Grid Bulkhead",
+      "description": "A humming wall of neon-cyan laser bars blocks the hallway, wired to a spinning glyph keypad.",
+      "tile_type": "alien_tech",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 24,
+      "fail_hp_damage": 2,
+      "approaches": [
+        {
+          "id": "hack_keypad",
+          "label": "Hack the Glyph Keypad",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "breach_wall",
+          "label": "Blow the Door Hinges",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "breach",
+            "explosive"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "vent_crawl",
+          "label": "Squeeze Through Air Vent",
+          "accepted_attributes": [
+            "reflex",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass",
+            "recon"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 30,
+        "credits": 35,
+        "resources": {
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_shield_emitter"
+        ],
+        "alien_tech_drop_chance": 0.2
+      }
+    },
+    {
+      "id": "mind_hum_beacon",
+      "name": "Propaganda Hum-Tower",
+      "description": "A spinning alien speaker tower blasts catchy hypnotic jingles that make everyone want to cheer for the UFOs.",
+      "tile_type": "alien_tech",
+      "tier": 2,
+      "mission_types": [
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost"
+      ],
+      "base_difficulty": 35,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "hijack_broadcast",
+          "label": "Hijack with Earth Rock Music",
+          "accepted_attributes": [
+            "tech",
+            "charm"
+          ],
+          "great_match_tags": [
+            "hack",
+            "disrupt",
+            "decode"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 4,
+            "diplomatic_trust": 1,
+            "alien_control": -2
+          }
+        },
+        {
+          "id": "snipe_emitter",
+          "label": "Shoot Out the Dish",
+          "accepted_attributes": [
+            "aim"
+          ],
+          "great_match_tags": [
+            "precision",
+            "snipe"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": -2
+          }
+        },
+        {
+          "id": "topple_tower",
+          "label": "Topple the Tower",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "breach",
+            "explosive",
+            "heavy"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": -2
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 45,
+        "credits": 60,
+        "resources": {
+          "xeno_shell": 1,
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_comm_badge"
+        ],
+        "alien_tech_drop_chance": 0.4
+      }
+    },
+    {
+      "id": "auto_repair_spider",
+      "name": "Clanking Repair-Bot",
+      "description": "A six-legged mechanical crab is welding hull plates back onto the UFO while waving sparks at trespassers.",
+      "tile_type": "alien_tech",
+      "tier": 2,
+      "mission_types": [
+        "crashed_ufo",
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 36,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "reprogram_bot",
+          "label": "Reprogram to Dismantle Hull",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "sabotage",
+            "emp"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 4,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "snipe_joints",
+          "label": "Clip Its Welding Claws",
+          "accepted_attributes": [
+            "aim",
+            "reflex"
+          ],
+          "great_match_tags": [
+            "precision",
+            "snipe",
+            "agile"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 45,
+        "credits": 65,
+        "resources": {
+          "xeno_shell": 2,
+          "star_crystal": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_ai_core"
+        ],
+        "alien_tech_drop_chance": 0.35
+      }
+    },
+    {
+      "id": "curious_alien_botanist",
+      "name": "Curious Alien Botanist",
+      "description": "A nervous three-eyed scientist is gently poking a dandelion with a glowing scanner and squeaking in delight.",
+      "tile_type": "contact_zone",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "peace_summit"
+      ],
+      "base_difficulty": 20,
+      "fail_hp_damage": 2,
+      "approaches": [
+        {
+          "id": "friendly_chat",
+          "label": "Make Peaceful Contact",
+          "accepted_attributes": [
+            "charm"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy",
+            "decode"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 6,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "sync_scanners",
+          "label": "Trade Data via Scanner",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "decode",
+            "hack",
+            "recon"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 4,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "shoo_away",
+          "label": "Startle Them Back to Ship",
+          "accepted_attributes": [
+            "reflex",
+            "aim"
+          ],
+          "great_match_tags": [
+            "blitz",
+            "agile",
+            "precision"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 3,
+            "diplomatic_trust": -2,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 30,
+        "credits": 35,
+        "resources": {
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_comm_badge"
+        ],
+        "alien_tech_drop_chance": 0.45
+      }
+    },
+    {
+      "id": "orbital_comm_relay",
+      "name": "Star-Chatter Relay Dish",
+      "description": "A crystalline dish is pinging the alien fleet in orbit—you can hear musical chirps echoing from its speakers.",
+      "tile_type": "contact_zone",
+      "tier": 2,
+      "mission_types": [
+        "landed_ufo",
+        "alien_outpost",
+        "peace_summit"
+      ],
+      "base_difficulty": 34,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "send_peace_chord",
+          "label": "Broadcast a Friendly Greeting",
+          "accepted_attributes": [
+            "charm",
+            "tech"
+          ],
+          "great_match_tags": [
+            "decode",
+            "diplomacy",
+            "parley"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 8,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "spoof_retreat_order",
+          "label": "Spoof a Fake Retreat Signal",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "disrupt",
+            "sabotage"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 6,
+            "diplomatic_trust": 0,
+            "alien_control": -1
+          }
+        },
+        {
+          "id": "smash_dish",
+          "label": "Smash the Dish to Bits",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "snipe",
+            "breach"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 3,
+            "diplomatic_trust": -2,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 45,
+        "credits": 55,
+        "resources": {
+          "star_crystal": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_star_map"
+        ],
+        "alien_tech_drop_chance": 0.35
+      }
+    },
+    {
+      "id": "grumpy_alien_envoy",
+      "name": "Caped Alien Envoy",
+      "description": "A pompous alien officer in a shiny cape taps a clipboard and demands to speak to 'Earth's Manager.'",
+      "tile_type": "contact_zone",
+      "tier": 3,
+      "mission_types": [
+        "landed_ufo",
+        "city_crisis",
+        "peace_summit"
+      ],
+      "base_difficulty": 46,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "smooth_diplomacy",
+          "label": "Charm & Negotiate Truce",
+          "accepted_attributes": [
+            "charm"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy",
+            "decode"
+          ],
+          "great_match_bonus": 22,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 12,
+            "alien_control": -3
+          }
+        },
+        {
+          "id": "outwit_bureaucrat",
+          "label": "Tie Them Up in Red Tape",
+          "accepted_attributes": [
+            "tactics",
+            "charm"
+          ],
+          "great_match_tags": [
+            "tactical",
+            "disrupt",
+            "parley"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 6,
+            "diplomatic_trust": 4,
+            "alien_control": -2
+          }
+        },
+        {
+          "id": "capture_envoy",
+          "label": "Capture Their Stargazer Staff",
+          "accepted_attributes": [
+            "reflex",
+            "brawn"
+          ],
+          "great_match_tags": [
+            "blitz",
+            "agile",
+            "non_lethal"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 5,
+            "diplomatic_trust": -3,
+            "alien_control": -1
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "credits": 90,
+        "resources": {
+          "star_crystal": 1,
+          "plasma_core": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_star_map",
+          "alien_comm_badge"
+        ],
+        "alien_tech_drop_chance": 0.5
+      }
+    },
+    {
+      "id": "trapped_supply_pod",
+      "name": "Sparkling Alien Supply Pod",
+      "description": "An unguarded cargo pod hums off the main path—packed with shiny alloy bars, but rigged with a static shock latch!",
+      "tile_type": "loot_cache",
+      "tier": 1,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost"
+      ],
+      "base_difficulty": 26,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "pick_lock",
+          "label": "Hack the Shock Latch",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "disarm_wire",
+          "label": "Snip Trigger Wire Fast",
+          "accepted_attributes": [
+            "reflex",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "agile",
+            "recon",
+            "bypass"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "pry_pod",
+          "label": "Pry It Open Bare-Handed",
+          "accepted_attributes": [
+            "brawn"
+          ],
+          "great_match_tags": [
+            "breach",
+            "heavy"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 3,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 35,
+        "credits": 120,
+        "resources": {
+          "xeno_shell": 3,
+          "plasma_core": 2
+        },
+        "alien_tech_drop_pool": [
+          "alien_ray_blaster",
+          "alien_scout_optics",
+          "alien_shield_emitter"
+        ],
+        "alien_tech_drop_chance": 0.6
+      }
+    },
+    {
+      "id": "crystal_vault_pod",
+      "name": "Encrypted Star-Vault",
+      "description": "A swirling magenta cube guards pristine Star-Crystals and rare prototypes. Cracking it will pay huge!",
+      "tile_type": "loot_cache",
+      "tier": 3,
+      "mission_types": [
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 48,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "decrypt_vault",
+          "label": "Decrypt the Rotating Glyphs",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "decode",
+            "sabotage"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": -2,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "thermal_cut",
+          "label": "Blast the Seal Ring",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "breach",
+            "explosive",
+            "precision"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "credits": 250,
+        "resources": {
+          "star_crystal": 4,
+          "plasma_core": 3
+        },
+        "alien_tech_drop_pool": [
+          "alien_crystal_lance",
+          "alien_ai_core",
+          "alien_star_map"
+        ],
+        "alien_tech_drop_chance": 0.85
+      }
+    },
+    {
+      "id": "ufo_command_bridge",
+      "name": "UFO Command Bridge",
+      "description": "Glowing holo-globes spin above the saucer's captain chair. Take the bridge to end the alien operation!",
+      "tile_type": "objective",
+      "tier": 2,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis"
+      ],
+      "base_difficulty": 34,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "storm_bridge",
+          "label": "Storm the Bridge!",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "blitz",
+            "explosive",
+            "snipe",
+            "combat"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 5,
+            "diplomatic_trust": 0,
+            "alien_control": -6
+          }
+        },
+        {
+          "id": "override_bridge",
+          "label": "Lock Out Ship Controls",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp",
+            "sabotage"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 7,
+            "diplomatic_trust": 1,
+            "alien_control": -6
+          }
+        },
+        {
+          "id": "negotiate_surrender",
+          "label": "Convince Captain to Stand Down",
+          "accepted_attributes": [
+            "charm",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy",
+            "decode"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 3,
+            "diplomatic_trust": 10,
+            "alien_control": -6
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "credits": 180,
+        "resources": {
+          "xeno_shell": 3,
+          "plasma_core": 2
+        },
+        "alien_tech_drop_pool": [
+          "alien_grav_thruster",
+          "alien_star_map",
+          "alien_ai_core"
+        ],
+        "alien_tech_drop_chance": 0.75
+      }
+    },
+    {
+      "id": "alien_outpost_reactor",
+      "name": "Alien Outpost Spire Core",
+      "description": "A skyscraper-tall crystal battery powers the entire regional alien base. Shutting it down will shake the whole fleet!",
+      "tile_type": "objective",
+      "tier": 3,
+      "mission_types": [
+        "alien_outpost"
+      ],
+      "base_difficulty": 50,
+      "fail_hp_damage": 5,
+      "approaches": [
+        {
+          "id": "overload_reactor",
+          "label": "Plant Charges & Blow the Core",
+          "accepted_attributes": [
+            "brawn",
+            "reflex"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "breach",
+            "agile"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 15,
+            "diplomatic_trust": -2,
+            "alien_control": -12
+          }
+        },
+        {
+          "id": "reverse_polarity",
+          "label": "Reverse Polarity to Jam Fleet",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp",
+            "sabotage",
+            "disrupt"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 20,
+            "diplomatic_trust": 0,
+            "alien_control": -12
+          }
+        },
+        {
+          "id": "broadcast_truce_offer",
+          "label": "Broadcast Peaceful Eviction",
+          "accepted_attributes": [
+            "charm",
+            "tech"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy",
+            "decode"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 4,
+          "victory_path_impact": {
+            "alien_exhaustion": 10,
+            "diplomatic_trust": 15,
+            "alien_control": -10
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 130,
+        "credits": 350,
+        "resources": {
+          "star_crystal": 4,
+          "plasma_core": 4,
+          "xeno_shell": 4
+        },
+        "alien_tech_drop_pool": [
+          "alien_mothership_beacon",
+          "alien_crystal_lance"
+        ],
+        "alien_tech_drop_chance": 1.0
+      }
+    },
+    {
+      "id": "peace_summit_beacon",
+      "name": "Grand Peace Summit Stage",
+      "description": "The Alien High Council hovers overhead in a dazzling ring of rainbow lights. It's time to show them Earth wants friendship!",
+      "tile_type": "objective",
+      "tier": 3,
+      "mission_types": [
+        "peace_summit"
+      ],
+      "base_difficulty": 54,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "grand_treaty_speech",
+          "label": "Deliver the Earth Friendship Treaty",
+          "accepted_attributes": [
+            "charm"
+          ],
+          "great_match_tags": [
+            "diplomacy",
+            "parley"
+          ],
+          "great_match_bonus": 25,
+          "difficulty_modifier": -4,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 25,
+            "alien_control": -25
+          }
+        },
+        {
+          "id": "sync_universal_codec",
+          "label": "Link Earth & Alien Knowledge Nets",
+          "accepted_attributes": [
+            "tech",
+            "charm"
+          ],
+          "great_match_tags": [
+            "decode",
+            "hack",
+            "diplomacy"
+          ],
+          "great_match_bonus": 22,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 25,
+            "alien_control": -25
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 200,
+        "credits": 500,
+        "resources": {
+          "star_crystal": 5,
+          "plasma_core": 5
+        },
+        "alien_tech_drop_pool": [],
+        "alien_tech_drop_chance": 0.0
+      }
+    },
+    {
+      "id": "mothership_overmind_core",
+      "name": "Mothership Hyper-Core",
+      "description": "A gigantic spinning crystal star powers the Alien Mothership! Shut it down once and for all to save Earth!",
+      "tile_type": "objective",
+      "tier": 4,
+      "mission_types": [
+        "mothership_finale"
+      ],
+      "base_difficulty": 68,
+      "fail_hp_damage": 6,
+      "approaches": [
+        {
+          "id": "all_out_assault",
+          "label": "Shatter the Hyper-Core!",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "explosive",
+            "snipe",
+            "heavy",
+            "blitz"
+          ],
+          "great_match_bonus": 22,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 25,
+            "diplomatic_trust": 0,
+            "alien_control": -25
+          }
+        },
+        {
+          "id": "hyper_virus_shutdown",
+          "label": "Upload Total Fleet Shutdown",
+          "accepted_attributes": [
+            "tech",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "hack",
+            "sabotage",
+            "emp"
+          ],
+          "great_match_bonus": 22,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 25,
+            "diplomatic_trust": 0,
+            "alien_control": -25
+          }
+        },
+        {
+          "id": "final_parley_ultimatum",
+          "label": "Demand Peaceful Withdrawal",
+          "accepted_attributes": [
+            "charm",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "parley",
+            "diplomacy",
+            "decode"
+          ],
+          "great_match_bonus": 20,
+          "difficulty_modifier": 4,
+          "victory_path_impact": {
+            "alien_exhaustion": 20,
+            "diplomatic_trust": 20,
+            "alien_control": -25
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 250,
+        "credits": 1000,
+        "resources": {
+          "star_crystal": 10,
+          "plasma_core": 10
+        },
+        "alien_tech_drop_pool": [],
+        "alien_tech_drop_chance": 0.0
+      }
+    }
+  ]
+}

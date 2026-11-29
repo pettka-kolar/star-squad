@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-star-squad.local/schemas/skills.schema.json",
+  "title": "Project Star Squad - Soldier Skills Schema",
+  "description": "Schema for challenge-only soldier skills (GDD v1.1). Non-challenge skills (e.g., field healing or passive auras) are prohibited.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "gdd_version",
+    "roles",
+    "skills"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "gdd_version": {
+      "type": "string"
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "core_attributes",
+          "description"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "assault",
+              "sniper",
+              "tech",
+              "envoy"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "core_attributes": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "brawn",
+                "aim",
+                "reflex",
+                "tech",
+                "tactics",
+                "charm"
+              ]
+            }
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "tier",
+          "suggested_roles",
+          "primary_attribute",
+          "secondary_attribute",
+          "scaling_mode",
+          "attribute_requirements",
+          "xp_cost",
+          "skill_bonus",
+          "action_tags",
+          "consumable",
+          "victory_path_bonus"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "tier": {
+            "type": "string",
+            "enum": [
+              "basic",
+              "advanced",
+              "master"
+            ]
+          },
+          "suggested_roles": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "assault",
+                "sniper",
+                "tech",
+                "envoy"
+              ]
+            }
+          },
+          "primary_attribute": {
+            "type": "string",
+            "enum": [
+              "brawn",
+              "aim",
+              "reflex",
+              "tech",
+              "tactics",
+              "charm"
+            ]
+          },
+          "secondary_attribute": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "brawn",
+              "aim",
+              "reflex",
+              "tech",
+              "tactics",
+              "charm",
+              null
+            ]
+          },
+          "scaling_mode": {
+            "type": "string",
+            "enum": [
+              "primary_only",
+              "average_pair",
+              "highest_of_pair"
+            ],
+            "description": "How attribute value is calculated for Chance = Clamp(10, 98, 40 + Attr*3 + SkillBonus + GearBonus - Diff)."
+          },
+          "attribute_requirements": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": false,
+            "properties": {
+              "brawn": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              },
+              "aim": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              },
+              "reflex": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              },
+              "tech": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              },
+              "tactics": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              },
+              "charm": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 24
+              }
+            }
+          },
+          "xp_cost": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "skill_bonus": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 40,
+            "description": "Flat percentage bonus added to the challenge success roll."
+          },
+          "action_tags": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9_]+$"
+            }
+          },
+          "consumable": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "consumable_id",
+              "max_charges_per_mission",
+              "consume_on_attempt"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "consumable_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9_]+$"
+              },
+              "max_charges_per_mission": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "consume_on_attempt": {
+                "type": "boolean"
+              }
+            }
+          },
+          "victory_path_bonus": {
+            "type": "object",
+            "required": [
+              "alien_exhaustion",
+              "diplomatic_trust"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "alien_exhaustion": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "diplomatic_trust": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10
+              }
+            }
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to the JSON Schema file for editor validation and autocomplete."
+    }
+  }
+}
