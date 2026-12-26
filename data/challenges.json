@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/challenges.schema.json",
   "schema_version": "1.0.0",
-  "gdd_version": "1.1",
+  "gdd_version": "1.4",
   "retry_analyzed_bonus": 10,
   "challenges": [
     {
@@ -82,7 +82,12 @@
         },
         "alien_tech_drop_pool": [],
         "alien_tech_drop_chance": 0.0
-      }
+      },
+      "prominent_tags": [
+        "agile",
+        "bypass"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "zippy_ambush_drone",
@@ -168,7 +173,12 @@
           "alien_scout_optics"
         ],
         "alien_tech_drop_chance": 0.25
-      }
+      },
+      "prominent_tags": [
+        "emp",
+        "snipe"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "gravity_ripple_field",
@@ -252,7 +262,12 @@
           "alien_grav_thruster"
         ],
         "alien_tech_drop_chance": 0.2
-      }
+      },
+      "prominent_tags": [
+        "agile",
+        "hack"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "zapper_sentry_turret",
@@ -337,7 +352,12 @@
           "alien_ray_blaster"
         ],
         "alien_tech_drop_chance": 0.3
-      }
+      },
+      "prominent_tags": [
+        "emp",
+        "hack"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "bug_eyed_patrol",
@@ -424,7 +444,12 @@
           "alien_comm_badge"
         ],
         "alien_tech_drop_chance": 0.35
-      }
+      },
+      "prominent_tags": [
+        "blitz",
+        "parley"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "bubble_shield_brute",
@@ -512,7 +537,13 @@
           "alien_shield_emitter"
         ],
         "alien_tech_drop_chance": 0.4
-      }
+      },
+      "prominent_tags": [
+        "breach",
+        "cryo",
+        "heavy"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "star_knight_vanguard",
@@ -598,7 +629,13 @@
           "alien_crystal_lance"
         ],
         "alien_tech_drop_chance": 0.45
-      }
+      },
+      "prominent_tags": [
+        "heavy",
+        "emp",
+        "parley"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "glowing_forcefield_door",
@@ -682,7 +719,12 @@
           "alien_shield_emitter"
         ],
         "alien_tech_drop_chance": 0.2
-      }
+      },
+      "prominent_tags": [
+        "hack",
+        "breach"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "mind_hum_beacon",
@@ -767,7 +809,12 @@
           "alien_comm_badge"
         ],
         "alien_tech_drop_chance": 0.4
-      }
+      },
+      "prominent_tags": [
+        "disrupt",
+        "decode"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "auto_repair_spider",
@@ -835,7 +882,13 @@
           "alien_ai_core"
         ],
         "alien_tech_drop_chance": 0.35
-      }
+      },
+      "prominent_tags": [
+        "sabotage",
+        "emp",
+        "cryo"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "curious_alien_botanist",
@@ -921,7 +974,12 @@
           "alien_comm_badge"
         ],
         "alien_tech_drop_chance": 0.45
-      }
+      },
+      "prominent_tags": [
+        "parley",
+        "decode"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "orbital_comm_relay",
@@ -1008,7 +1066,12 @@
           "alien_star_map"
         ],
         "alien_tech_drop_chance": 0.35
-      }
+      },
+      "prominent_tags": [
+        "decode",
+        "disrupt"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "grumpy_alien_envoy",
@@ -1096,7 +1159,12 @@
           "alien_comm_badge"
         ],
         "alien_tech_drop_chance": 0.5
-      }
+      },
+      "prominent_tags": [
+        "parley",
+        "decode"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "trapped_supply_pod",
@@ -1183,7 +1251,12 @@
           "alien_shield_emitter"
         ],
         "alien_tech_drop_chance": 0.6
-      }
+      },
+      "prominent_tags": [
+        "hack",
+        "recon"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "crystal_vault_pod",
@@ -1252,7 +1325,12 @@
           "alien_star_map"
         ],
         "alien_tech_drop_chance": 0.85
-      }
+      },
+      "prominent_tags": [
+        "decode",
+        "explosive"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "ufo_command_bridge",
@@ -1343,7 +1421,13 @@
           "alien_ai_core"
         ],
         "alien_tech_drop_chance": 0.75
-      }
+      },
+      "prominent_tags": [
+        "hack",
+        "parley",
+        "blitz"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "alien_outpost_reactor",
@@ -1432,7 +1516,13 @@
           "alien_crystal_lance"
         ],
         "alien_tech_drop_chance": 1.0
-      }
+      },
+      "prominent_tags": [
+        "sabotage",
+        "explosive",
+        "cryo"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "peace_summit_beacon",
@@ -1494,7 +1584,12 @@
         },
         "alien_tech_drop_pool": [],
         "alien_tech_drop_chance": 0.0
-      }
+      },
+      "prominent_tags": [
+        "diplomacy",
+        "decode"
+      ],
+      "prominent_bonus": 15
     },
     {
       "id": "mothership_overmind_core",
@@ -1579,7 +1674,300 @@
         },
         "alien_tech_drop_pool": [],
         "alien_tech_drop_chance": 0.0
-      }
+      },
+      "prominent_tags": [
+        "explosive",
+        "hack",
+        "parley"
+      ],
+      "prominent_bonus": 15
+    },
+    {
+      "id": "sealed_plasma_crate",
+      "name": "Frost-Sealed Plasma Crate",
+      "description": "A glowing mid-tier alien cargo chest hisses with excess heat off the main path—crack its thermal seal to claim rich alloys and tech!",
+      "tile_type": "loot_cache",
+      "tier": 2,
+      "mission_types": [
+        "crashed_ufo",
+        "landed_ufo",
+        "city_crisis",
+        "alien_outpost",
+        "mothership_finale"
+      ],
+      "base_difficulty": 36,
+      "fail_hp_damage": 3,
+      "approaches": [
+        {
+          "id": "hack_thermal_seal",
+          "label": "Override the Thermal Lock",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "hack",
+            "emp",
+            "sabotage"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "freeze_hinge",
+          "label": "Flash-Freeze the Locking Hinge",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "cryo",
+            "breach",
+            "precision"
+          ],
+          "great_match_bonus": 16,
+          "difficulty_modifier": 1,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "decode_manifest",
+          "label": "Spot the Bypass Latch",
+          "accepted_attributes": [
+            "tactics",
+            "reflex"
+          ],
+          "great_match_tags": [
+            "recon",
+            "tactical",
+            "agile",
+            "bypass"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 1,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 1,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 45,
+        "credits": 180,
+        "resources": {
+          "titan_alloy": 2,
+          "xeno_shell": 2,
+          "plasma_core": 2
+        },
+        "alien_tech_drop_pool": [
+          "alien_crystal_lance",
+          "alien_ai_core",
+          "alien_grav_thruster"
+        ],
+        "alien_tech_drop_chance": 0.65
+      },
+      "prominent_tags": [
+        "hack",
+        "cryo",
+        "breach"
+      ],
+      "prominent_bonus": 15
+    },
+    {
+      "id": "plasma_geyser_rift",
+      "name": "Plasma Geyser Rift",
+      "description": "Crackling cyan energy jets erupt from a fractured ship deck! Cool the vents, vault the bursts, or reroute the pressure valves.",
+      "tile_type": "open_terrain",
+      "tier": 3,
+      "mission_types": [
+        "alien_outpost",
+        "mothership_finale",
+        "city_crisis"
+      ],
+      "base_difficulty": 46,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "cryo_cap_vent",
+          "label": "Freeze & Cap the Plasma Vent",
+          "accepted_attributes": [
+            "brawn",
+            "tech"
+          ],
+          "great_match_tags": [
+            "cryo",
+            "heavy",
+            "emp"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 1,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "acrobatic_sprint",
+          "label": "Sprint Between Geyser Bursts",
+          "accepted_attributes": [
+            "reflex"
+          ],
+          "great_match_tags": [
+            "agile",
+            "bypass",
+            "blitz"
+          ],
+          "great_match_bonus": 16,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "reroute_manifold",
+          "label": "Reroute Side Pressure Valves",
+          "accepted_attributes": [
+            "tactics",
+            "aim"
+          ],
+          "great_match_tags": [
+            "tactical",
+            "recon",
+            "precision"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 1,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 55,
+        "credits": 85,
+        "resources": {
+          "plasma_core": 2,
+          "star_crystal": 1
+        },
+        "alien_tech_drop_pool": [
+          "alien_grav_thruster"
+        ],
+        "alien_tech_drop_chance": 0.25
+      },
+      "prominent_tags": [
+        "cryo",
+        "agile",
+        "bypass"
+      ],
+      "prominent_bonus": 15
+    },
+    {
+      "id": "overmind_shield_pylon",
+      "name": "Overmind Shield Pylon",
+      "description": "A towering magenta barrier generator feeds invincible energy straight to the Overmind Core! Disable it to bring down the finale shield.",
+      "tile_type": "alien_tech",
+      "tier": 3,
+      "mission_types": [
+        "mothership_finale",
+        "alien_outpost"
+      ],
+      "base_difficulty": 48,
+      "fail_hp_damage": 4,
+      "approaches": [
+        {
+          "id": "emp_overload_pylon",
+          "label": "EMP Overload the Relay Ring",
+          "accepted_attributes": [
+            "tech"
+          ],
+          "great_match_tags": [
+            "emp",
+            "hack",
+            "sabotage",
+            "disrupt"
+          ],
+          "great_match_bonus": 18,
+          "difficulty_modifier": 0,
+          "victory_path_impact": {
+            "alien_exhaustion": 3,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "cryo_shatter_coil",
+          "label": "Flash-Freeze & Crack the Coil",
+          "accepted_attributes": [
+            "brawn",
+            "aim"
+          ],
+          "great_match_tags": [
+            "cryo",
+            "explosive",
+            "heavy",
+            "precision"
+          ],
+          "great_match_bonus": 16,
+          "difficulty_modifier": 1,
+          "victory_path_impact": {
+            "alien_exhaustion": 2,
+            "diplomatic_trust": 0,
+            "alien_control": 0
+          }
+        },
+        {
+          "id": "decode_shield_key",
+          "label": "Broadcast the Shutdown Code",
+          "accepted_attributes": [
+            "charm",
+            "tactics"
+          ],
+          "great_match_tags": [
+            "decode",
+            "tactical",
+            "parley"
+          ],
+          "great_match_bonus": 15,
+          "difficulty_modifier": 2,
+          "victory_path_impact": {
+            "alien_exhaustion": 0,
+            "diplomatic_trust": 2,
+            "alien_control": 0
+          }
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "credits": 140,
+        "resources": {
+          "plasma_core": 2,
+          "star_crystal": 2
+        },
+        "alien_tech_drop_pool": [
+          "alien_crystal_lance",
+          "alien_ai_core"
+        ],
+        "alien_tech_drop_chance": 0.45
+      },
+      "prominent_tags": [
+        "emp",
+        "cryo",
+        "sabotage"
+      ],
+      "prominent_bonus": 15
     }
   ]
 }

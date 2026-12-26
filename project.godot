@@ -10,19 +10,35 @@ config_version=5
 
 [application]
 
-config/name="Star Squad"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/name="Project Star Squad"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*res://scripts/autoload/game_data.gd"
+Loc="*res://scripts/autoload/loc.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
+TooltipManager="*res://scripts/autoload/tooltip_manager.gd"
 
 [display]
 
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
-[physics]
+[editor]
 
-3d/physics_engine="Jolt Physics"
+version_control/autoload_on_startup=true
+
+[gui]
+
+theme/custom="res://assets/themes/star_squad_theme.tres"
 
 [rendering]
 
-rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

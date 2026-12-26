@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "provider": "elevenlabs_mcp",
+  "locales": [
+    "en",
+    "cs"
+  ],
+  "entries": [
+    {
+      "step_id": "geo_radar_clock",
+      "locale": "en",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Confident, warm starfighter pilot briefing HQ",
+      "spoken_text": "Welcome to Star Squad HQ! Your cyan Radar Ring spots incoming UFOs, use Pause, 1 x, 2 x, or 4 x (Space) and keep Alien Control below 100%. Jump to management screens from the Command Dock, and hold Shift while hovering for exact math!",
+      "text_sha256": "79c77437293fef21fdc19a78241e8771c9bdf8cfaae11307cce99c69e0a8ae70",
+      "target_path": "assets/audio/vo/en/geo_radar_clock.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "geo_interception",
+      "locale": "en",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Excited scramble alert, upbeat energy",
+      "spoken_text": "UFO Spotted! Scramble Interceptors! Click a UFO to open Dispatch and scramble one or more Interceptors together. In dogfights, look for golden COUNTER! skills, watch Advanced cooldowns, fire zero-cooldown Consumable ordnance, and Press Another Pass or Disengage if hurt!",
+      "text_sha256": "24387e5c95e26e0dec3cafcad46ba2576fb1cd6e18212627d24c41e28d03e8cc",
+      "target_path": "assets/audio/vo/en/geo_interception.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "geo_deploy_squad",
+      "locale": "en",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Encouraging mission launch command",
+      "spoken_text": "Time to Deploy Your Squad! Click a glowing Mission Pin, pick up to 3 Soldiers, and launch your Transport. Open Options (Esc) anytime for language, sound, voice-over, tutorial tips, or Skip Comics (Fast Mode)!",
+      "text_sha256": "c29ed80b48fdfaa436c813c45959dd589566fa1fff8b5671e3ea3beda7e9ecc4",
+      "target_path": "assets/audio/vo/en/geo_deploy_squad.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_hex_explore",
+      "locale": "en",
+      "speaker_id": "nova",
+      "gender": "f",
+      "voice_direction": "Upbeat, curious recon scout whispering excitement",
+      "spoken_text": "Explore the Hex Map! Click any revealed adjacent hex on the left map to inspect its challenge details at the top-right. Follow the Objective Radar straight toward the glowing Objective hex!",
+      "text_sha256": "ac10852590d9f707ba20679b81c9e3e201457318d0d0eee4cc37558870a20409",
+      "target_path": "assets/audio/vo/en/mission_hex_explore.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_skills_odds",
+      "locale": "en",
+      "speaker_id": "rex",
+      "gender": "m",
+      "voice_direction": "Energetic, bold frontline trooper cheering squad",
+      "spoken_text": "Click Skills Right Next to Your Heroes! All 3 soldiers show their skills and color-coded % right beside them, click any skill to act! Watch for golden COUNTER! bonuses, 3-charge Consumables (no cooldown), Advanced cooldown skills, Passive Auras, and hold Shift for exact math!",
+      "text_sha256": "7b7d14c88fd0cf77bf4ba5e938d51907060c49500865a6e868859940bbdabc77",
+      "target_path": "assets/audio/vo/en/mission_skills_odds.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_retry_retreat",
+      "locale": "en",
+      "speaker_id": "nova",
+      "gender": "f",
+      "voice_direction": "Reassuring, clever tactical coach",
+      "spoken_text": "Tough Hex? Try Again! Failing deals HP damage and leaves the hex uncleared, but grants plus 10% Analyzed (boosted further by Sniper passives!) on retries. There is no field healing, rest wounded heroes in Medbay or Retreat anytime to keep cleared XP!",
+      "text_sha256": "f4c053077f31f525938cf4a8c0ec58c4ce4cf6313d58adce466dd8cf5fdff6a3",
+      "target_path": "assets/audio/vo/en/mission_retry_retreat.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_research_lab",
+      "locale": "en",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Cheerful, nerdy young tech inventor thrilled about gadgets",
+      "spoken_text": "Science Unlocks Cool Gear! Click plus New Research and assign Scientists to run multiple projects at once for hourly breakthroughs, hold Shift over the gauge for exact odds! Your first Alien Tech unlocks research, and extra duplicates sell automatically for Credits.",
+      "text_sha256": "53f6c5ae90dfe9d3e013da7febc84811d0bebbad603903263af0b166daf0ecd6",
+      "target_path": "assets/audio/vo/en/base_research_lab.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_workshop_storage",
+      "locale": "en",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Bright, helpful engineer explaining crafting",
+      "spoken_text": "Craft Gear and Earth Materials! Click plus New Production and assign Technicians to build weapons, armor, Interceptors, and consumables (auto-refilled up to 3 charges from Storage). Need Steelite, Volt-Cells, or Titan-Alloy? Synthesize Earth Materials for Credits right here!",
+      "text_sha256": "18fc5eb1afc4be9929f9a75595818be93adb305eeeb3e56f0458b03e0fe32aaf",
+      "target_path": "assets/audio/vo/en/base_workshop_storage.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_roster_medbay",
+      "locale": "en",
+      "speaker_id": "rex",
+      "gender": "m",
+      "voice_direction": "Bold, encouraging frontline hero celebrating gear and growth",
+      "spoken_text": "Gear Up and Grow Your Heroes! Drag and drop (or double-click) Weapons and Armor from the bottom tray onto your soldier! Spend XP on attributes and class-colored skills (4 Active plus 2 Passive slots), and rest wounded heroes in Medbay, all XP and skills persist forever!",
+      "text_sha256": "a8772d83047995d5ed4155ea3fd93f7f89ec1565cdc503e2997c9a1ad4d961e5",
+      "target_path": "assets/audio/vo/en/base_roster_medbay.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "interceptors_hangar",
+      "locale": "en",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Confident, excited starfighter wing commander briefing the hangar",
+      "spoken_text": "Fit Out Your Interceptor Wing! Drag and drop Pilots and Upgrade Pods from the bottom tray onto your Interceptors! Unlock faster or heavier hulls (up to 3 pod slots), upgrade Pilot Active and Passive skills with XP, and craft Pilot Ordnance in Manufacturing.",
+      "text_sha256": "4b2c338cecdb53ed32631ef8169e7e5c82fe14f8a4b218dbb503bc4fe23b8a32",
+      "target_path": "assets/audio/vo/en/interceptors_hangar.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_buildings_opedia",
+      "locale": "en",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Cheerful young engineer proudly showing off bases and encyclopedia",
+      "spoken_text": "Expand Bases & Check the Encyclopedia! Review completed facilities on the left and build Medbays, Training Gyms, Radars, or labs on the right, or found a new base on the Globe. Open Encyclopedia anytime for zero-spoiler stats on gear, techs, buildings, interceptors, and UFOs!",
+      "text_sha256": "2502fbd61bf514aefcf59c5762bbe3520b4a3ea72861877255e71c2a07efa4b7",
+      "target_path": "assets/audio/vo/en/base_buildings_opedia.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "geo_radar_clock",
+      "locale": "cs",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Confident, warm starfighter pilot briefing HQ",
+      "spoken_text": "Vítej na velitelství Hvězdné čety! Tvůj azurový radarový kruh odhaluje přilétající UFO, čas řídíš přes Pauza, 1 x, 2 x a 4 x (mezerník) a mimozemskou nadvládu drž pod 100 %. Z lišty skáčeš do správy základny a podržením Shiftu při najetí zobrazíš přesné výpočty!",
+      "text_sha256": "6af2bdeb9f691b5a956c9814271ed1150b632b871aade8e3bc4520d029c65aa7",
+      "target_path": "assets/audio/vo/cs/geo_radar_clock.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "geo_interception",
+      "locale": "cs",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Excited scramble alert, upbeat energy",
+      "spoken_text": "UFO zachyceno! Stíhačky do vzduchu! Klikni na UFO, otevři vyslání a pošli jednu nebo víc stíhaček najednou! Ve vzdušném souboji hledej zlaté dovednosti KONTR!, hlídej nabití pokročilých akcí, použij spotřební munici bez čekání a při poškození buď zaútoč znovu, nebo se stáhni.",
+      "text_sha256": "416ffdf07cfd83a0a48752c9a2b76d0850896a0f1c759c6e6cdb24cb2b268bba",
+      "target_path": "assets/audio/vo/cs/geo_interception.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "geo_deploy_squad",
+      "locale": "cs",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Encouraging mission launch command",
+      "spoken_text": "Čas vysadit tvoji četu! Klikni na svítící značku mise, vyber až 3 vojáky a vypusť výsadkovou loď! V Nastavení (Esc) kdykoli změníš jazyk, zvuk, dabing, tipy nebo zapneš Přeskočit komiksy pro rychlý režim.",
+      "text_sha256": "2c27beef532a07488e0544453bb668e05692517d2e4ac945a8ecf317884b5a72",
+      "target_path": "assets/audio/vo/cs/geo_deploy_squad.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_hex_explore",
+      "locale": "cs",
+      "speaker_id": "nova",
+      "gender": "f",
+      "voice_direction": "Upbeat, curious recon scout whispering excitement",
+      "spoken_text": "Prozkoumej šestiúhelníkovou mapu! Klikni na libovolný odhalený sousední hex na mapě vlevo a prohlédni si detail výzvy vpravo nahoře. Sleduj radar cíle a dostaň se až k zářícímu jádru!",
+      "text_sha256": "04d1e4d6d80c9c075936911f4dbbbc986713650430478d416e2663c09f81e915",
+      "target_path": "assets/audio/vo/cs/mission_hex_explore.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_skills_odds",
+      "locale": "cs",
+      "speaker_id": "rex",
+      "gender": "m",
+      "voice_direction": "Energetic, bold frontline trooper cheering squad",
+      "spoken_text": "Dovednosti máš hned u hrdinů! Všichni 3 vojáci mají své dovednosti i barevnou šanci % hned vedle sebe, klikni rovnou na akci! Hledej zlaté bonusy KONTR!, spotřební výbavu na 3 náboje bez čekání, pokročilé dovednosti i pasivní aury a podrž Shift pro přesné počty!",
+      "text_sha256": "bb90a18aa5991ab696fd23ed1527bb0b28c1cc55f313ebeeeb0138c0b5405ef2",
+      "target_path": "assets/audio/vo/cs/mission_skills_odds.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "mission_retry_retreat",
+      "locale": "cs",
+      "speaker_id": "nova",
+      "gender": "f",
+      "voice_direction": "Reassuring, clever tactical coach",
+      "spoken_text": "Těžký hex? Zkus to znovu! Nezdar ubere HP a hex zůstane nevyčištěný, ale dá četě plus 10 % Analýza na další pokus (a odstřelovači bonus ještě zvýší!). V misi nelze léčit, zraněné uzdrav na ošetřovně nebo kdykoli ustup a nech si ZK z vyčištěných hexů.",
+      "text_sha256": "9f7ce4cfc6fdda88af9a5a5dcc94ba38a64c11ebd5cb91b340d2b6e1f7baad0a",
+      "target_path": "assets/audio/vo/cs/mission_retry_retreat.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_research_lab",
+      "locale": "cs",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Cheerful, nerdy young tech inventor thrilled about gadgets",
+      "spoken_text": "Věda odemyká parádní výbavu! Klikni na plus Nový výzkum a přiřaď vědce k několika projektům najednou pro hodinové průlomy, podrž Shift nad ukazatelem pro přesnou šanci! První kus mimozemské techniky odemkne výzkum, duplikáty se samy prodají za Kredity.",
+      "text_sha256": "a82b2396819cc6897285ef26b79ac898b09038e8139991b70a5cc08f1eb047ed",
+      "target_path": "assets/audio/vo/cs/base_research_lab.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_workshop_storage",
+      "locale": "cs",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Bright, helpful engineer explaining crafting",
+      "spoken_text": "Vyráběj výbavu i pozemské suroviny! Klikni na plus Nová výroba a přiřaď techniky na zbraně, zbroje, stíhačky i spotřební balíčky (ze skladu se samy doplní až na 3 náboje). Chybí ti Ocelit, Voltčlánky nebo Titanslitina? Tady je vyrobíš rovnou za Kredity!",
+      "text_sha256": "824fb5cd56e1547370f7071dc54e9d524715ef374146134c80144314ffe09377",
+      "target_path": "assets/audio/vo/cs/base_workshop_storage.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_roster_medbay",
+      "locale": "cs",
+      "speaker_id": "rex",
+      "gender": "m",
+      "voice_direction": "Bold, encouraging frontline hero celebrating gear and growth",
+      "spoken_text": "Vyzbroj a vylepši své hrdiny! Přetáhni (nebo dvakrát klikni) zbraně a zbroje ze spodního pásu přímo na vojáka! Utrácej ZK za vlastnosti a barevně rozlišené dovednosti (4 aktivní plus 2 pasivní sloty), zraněné pošli na ošetřovnu, pokrok hrdinům zůstane napořád!",
+      "text_sha256": "29fd7a8bc3ee46a251c153b41eb4344ecf7f4e8ed49b85f9a47feb657badcc4c",
+      "target_path": "assets/audio/vo/cs/base_roster_medbay.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "interceptors_hangar",
+      "locale": "cs",
+      "speaker_id": "vega",
+      "gender": "f",
+      "voice_direction": "Confident, excited starfighter wing commander briefing the hangar",
+      "spoken_text": "Vybav svou stíhací letku! Přetáhni piloty a moduly ze spodního pásu rovnou na stíhačky! Odemkni rychlejší nebo odolnější trupy (až 3 sloty pro moduly), za ZK vylepšuj aktivní i pasivní dovednosti pilotů a munici vyráběj v dílně.",
+      "text_sha256": "8b4d4c12082b70aa9509d3a2b30b5c931451927a39833c87cd05bde4e7c1fe71",
+      "target_path": "assets/audio/vo/cs/interceptors_hangar.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    },
+    {
+      "step_id": "base_buildings_opedia",
+      "locale": "cs",
+      "speaker_id": "pip",
+      "gender": "m",
+      "voice_direction": "Cheerful young engineer proudly showing off bases and encyclopedia",
+      "spoken_text": "Rozšiř základny a mrkni do Encyklopedie! Vlevo vidíš hotové budovy a vpravo postavíš ošetřovnu, tělocvičnu, radar nebo laboratoř, a na globusu založíš novou základnu. V Encyklopedii najdeš kdykoli bez spoilerů statistiky výbavy, výzkumu, budov, stíhaček i UFO!",
+      "text_sha256": "7f8687dedd5f7d3b4faef503b1a06c3fd25fb40693a9c8f42333170a22b37d96",
+      "target_path": "assets/audio/vo/cs/base_buildings_opedia.mp3",
+      "generated_provider": "elevenlabs_mcp"
+    }
+  ]
+}

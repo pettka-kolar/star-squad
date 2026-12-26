@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "description": "Starter ComfyUI art batch manifest for Project Star Squad. Copy to art_jobs.json and edit entries before running.",
+  "jobs": [
+    {
+      "id": "pilot_vega_portrait",
+      "profile": "sprite_transparent",
+      "output": "assets/portraits/pilot_vega.png",
+      "seed": 1001,
+      "prompt": "circular metallic sky-blue (#3A86FF) token badge framing a confident smiling female sci-fi starfighter pilot with warm brown ponytail, sleek aviator visor on forehead, white and cyan flight jacket with golden star patch"
+    },
+    {
+      "id": "pilot_buzz_portrait",
+      "profile": "sprite_transparent",
+      "output": "assets/portraits/pilot_buzz.png",
+      "seed": 1002,
+      "prompt": "circular metallic amber-gold (#FFB703) token badge framing a cheerful energetic male sci-fi pilot with tousled hair, glowing cyan tech headset, red and white flight suit with tiny wing pin"
+    },
+    {
+      "id": "gear_breacher_scattergun",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/breacher_scattergun.png",
+      "seed": 2001,
+      "prompt": "chunky futuristic red (#E63946) and dark-slate (#2B3A4E) sci-fi breacher scattergun blaster with glowing amber (#FFB703) energy coils and wide barrel muzzle, angled diagonally"
+    },
+    {
+      "id": "challenge_comic_sample",
+      "profile": "comic_panel",
+      "output": "assets/comics/challenges/zippy_ambush_drone.png",
+      "seed": 3001,
+      "prompt": "vivid action shot of a round chrome alien hover-drone with a glowing magenta sensor eye (#E040FB) zipping out from behind glowing sci-fi crates with crackling cyan sparks"
+    },
+    {
+      "id": "hex_ground_sample",
+      "profile": "hex_tile_seamless",
+      "output": "assets/tiles/hex/ground_seamless.png",
+      "seed": 4001,
+      "prompt": "subtle blue-slate (#23344A and #2E425C) alien landing-zone deck plating with faint panel seams and tiny glowing corner rivets, balanced low-contrast ground surface"
+    }
+  ]
+}

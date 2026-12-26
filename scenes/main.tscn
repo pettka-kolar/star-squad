@@ -1,0 +1,107 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/geoscape/geoscape_screen.tscn" id="2_geoscape"]
+[ext_resource type="PackedScene" path="res://scenes/mission/mission_screen.tscn" id="3_mission"]
+[ext_resource type="PackedScene" path="res://scenes/ui/new_run_screen.tscn" id="5_new_run"]
+[ext_resource type="PackedScene" path="res://scenes/ui/finale_screen.tscn" id="6_finale"]
+[ext_resource type="PackedScene" path="res://scenes/ui/tutorial_overlay.tscn" id="7_tutorial"]
+[ext_resource type="PackedScene" path="res://scenes/ui/options_modal.tscn" id="8_options"]
+[ext_resource type="PackedScene" path="res://scenes/base/soldiers_screen.tscn" id="9_soldiers"]
+[ext_resource type="PackedScene" path="res://scenes/base/interceptors_screen.tscn" id="10_interceptors"]
+[ext_resource type="PackedScene" path="res://scenes/base/manufacturing_screen.tscn" id="11_manufacturing"]
+[ext_resource type="PackedScene" path="res://scenes/base/research_screen.tscn" id="12_research"]
+[ext_resource type="PackedScene" path="res://scenes/base/base_building_screen.tscn" id="13_buildings"]
+[ext_resource type="PackedScene" path="res://scenes/base/encyclopedia_screen.tscn" id="14_encyclopedia"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="NewRunScreen" parent="." instance=ExtResource("5_new_run")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="GeoscapeScreen" parent="." instance=ExtResource("2_geoscape")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MissionScreen" parent="." instance=ExtResource("3_mission")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="SoldiersScreen" parent="." instance=ExtResource("9_soldiers")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="InterceptorsScreen" parent="." instance=ExtResource("10_interceptors")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ManufacturingScreen" parent="." instance=ExtResource("11_manufacturing")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ResearchScreen" parent="." instance=ExtResource("12_research")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="BaseBuildingScreen" parent="." instance=ExtResource("13_buildings")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="EncyclopediaScreen" parent="." instance=ExtResource("14_encyclopedia")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="FinaleScreen" parent="." instance=ExtResource("6_finale")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="OptionsModal" parent="." instance=ExtResource("8_options")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="TutorialOverlay" parent="." instance=ExtResource("7_tutorial")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0

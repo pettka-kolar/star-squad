@@ -97,12 +97,17 @@
           "category": {
             "type": "string",
             "enum": [
+              "material",
               "consumable",
               "weapon",
               "armor",
               "fighter_upgrade",
               "craft"
             ]
+          },
+          "starter_unlocked": {
+            "type": "boolean",
+            "default": false
           },
           "description": {
             "type": "string"

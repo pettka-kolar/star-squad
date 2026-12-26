@@ -1,0 +1,197 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/finale_screen.gd" id="1_finale"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_trophy"]
+bg_color = Color(0.16, 0.13, 0.04, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.819608, 0.4, 0.95)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="FinaleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_finale")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="Scroll" type="ScrollContainer" parent="OuterMargin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="HeaderPanel" type="PanelContainer" parent="OuterMargin/Scroll/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="HeaderMargin" type="MarginContainer" parent="OuterMargin/Scroll/RootVBox/HeaderPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="HeaderHBox" type="HBoxContainer" parent="OuterMargin/Scroll/RootVBox/HeaderPanel/HeaderMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderTextVBox" type="VBoxContainer" parent="OuterMargin/Scroll/RootVBox/HeaderPanel/HeaderMargin/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="HeaderTitle" type="Label" parent="OuterMargin/Scroll/RootVBox/HeaderPanel/HeaderMargin/HeaderHBox/HeaderTextVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = ""
+autowrap_mode = 3
+
+[node name="HeaderBlurb" type="Label" parent="OuterMargin/Scroll/RootVBox/HeaderPanel/HeaderMargin/HeaderHBox/HeaderTextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.93, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+autowrap_mode = 3
+
+[node name="LanguageOption" type="OptionButton" parent="OuterMargin/Scroll/RootVBox/HeaderPanel/HeaderMargin/HeaderHBox"]
+custom_minimum_size = Vector2(150, 34)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="TrophyBanner" type="PanelContainer" parent="OuterMargin/Scroll/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_trophy")
+
+[node name="TrophyMargin" type="MarginContainer" parent="OuterMargin/Scroll/RootVBox/TrophyBanner"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 10
+
+[node name="TrophyLabel" type="Label" parent="OuterMargin/Scroll/RootVBox/TrophyBanner/TrophyMargin"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 15
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="StatsPanel" type="PanelContainer" parent="OuterMargin/Scroll/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="StatsMargin" type="MarginContainer" parent="OuterMargin/Scroll/RootVBox/StatsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="StatsVBox" type="VBoxContainer" parent="OuterMargin/Scroll/RootVBox/StatsPanel/StatsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StatsHeader" type="Label" parent="OuterMargin/Scroll/RootVBox/StatsPanel/StatsMargin/StatsVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = ""
+
+[node name="StatsGrid" type="GridContainer" parent="OuterMargin/Scroll/RootVBox/StatsPanel/StatsMargin/StatsVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 3
+
+[node name="RosterPanel" type="PanelContainer" parent="OuterMargin/Scroll/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RosterMargin" type="MarginContainer" parent="OuterMargin/Scroll/RootVBox/RosterPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="RosterVBox" type="VBoxContainer" parent="OuterMargin/Scroll/RootVBox/RosterPanel/RosterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="RosterHeader" type="Label" parent="OuterMargin/Scroll/RootVBox/RosterPanel/RosterMargin/RosterVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 16
+text = ""
+
+[node name="RosterScroll" type="ScrollContainer" parent="OuterMargin/Scroll/RootVBox/RosterPanel/RosterMargin/RosterVBox"]
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="RosterHBox" type="HBoxContainer" parent="OuterMargin/Scroll/RootVBox/RosterPanel/RosterMargin/RosterVBox/RosterScroll"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="FooterHBox" type="HBoxContainer" parent="OuterMargin/Scroll/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="NewRunVeteransButton" type="Button" parent="OuterMargin/Scroll/RootVBox/FooterHBox"]
+custom_minimum_size = Vector2(240, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = ""
+
+[node name="MainMenuButton" type="Button" parent="OuterMargin/Scroll/RootVBox/FooterHBox"]
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = ""

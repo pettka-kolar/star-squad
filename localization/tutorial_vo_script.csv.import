@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://fofb6pmvxv6a"
+
+[deps]
+
+files=["res://localization/tutorial_vo_script.locale.translation", "res://localization/tutorial_vo_script.speaker.translation", "res://localization/tutorial_vo_script.gender.translation", "res://localization/tutorial_vo_script.voice.translation", "res://localization/tutorial_vo_script.spoken.translation", "res://localization/tutorial_vo_script.text.translation", "res://localization/tutorial_vo_script.target.translation", "res://localization/tutorial_vo_script.generated.translation"]
+
+source_file="res://localization/tutorial_vo_script.csv"
+dest_files=["res://localization/tutorial_vo_script.locale.translation", "res://localization/tutorial_vo_script.speaker.translation", "res://localization/tutorial_vo_script.gender.translation", "res://localization/tutorial_vo_script.voice.translation", "res://localization/tutorial_vo_script.spoken.translation", "res://localization/tutorial_vo_script.text.translation", "res://localization/tutorial_vo_script.target.translation", "res://localization/tutorial_vo_script.generated.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

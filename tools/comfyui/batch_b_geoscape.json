@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "description": "Batch B: Missing geoscape globe, craft, UFO, and mission site icons (13) — 512x512 RGBA transparent sprites.",
+  "jobs": [
+    {
+      "id": "geo_ufo_scout",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/ufo_scout.png",
+      "seed": 2101,
+      "prompt": "sleek silver and neon lime-green (#7AE582) alien scout flying saucer spacecraft with glowing cyan (#00D4FF) glass cockpit dome, angled top-down 3/4 view, isolated floating spaceship game icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_ufo_saucer",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/ufo_saucer.png",
+      "seed": 2102,
+      "prompt": "vibrant glowing neon lime-green (#7AE582) and magenta (#E040FB) alien flying saucer map emblem with pulsing cyan energy ring underneath, clean bold readable strategy map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_base_hq",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/base_hq.png",
+      "seed": 2103,
+      "prompt": "chunky hexagonal white and cyan (#00D4FF) sci-fi headquarters radar fortress dome with a spinning cobalt-blue holographic radar dish on top, crisp top-down isometric game map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_fighter_craft",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/fighter_craft.png",
+      "seed": 2104,
+      "prompt": "strict top-down view sleek cobalt-blue (#3A86FF) and white sci-fi delta-wing interceptor jet aircraft with twin bright cyan (#00D4FF) plasma thruster plumes, isolated game unit icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_transport_craft",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/transport_craft.png",
+      "seed": 2105,
+      "prompt": "strict top-down view sturdy cobalt-blue (#3A86FF) and gold (#FFD166) twin-engine sci-fi dropship shuttle spacecraft with glowing cyan rear thrusters, isolated game unit icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_fighter",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/fighter.png",
+      "seed": 2106,
+      "prompt": "clean stylized cobalt-blue (#3A86FF) and cyan (#00D4FF) sci-fi interceptor starfighter emblem facing diagonally upward, vibrant rounded shield crest game icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_interceptor",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/interceptor.png",
+      "seed": 2107,
+      "prompt": "sleek silver and cyan (#00D4FF) starfighter delta-wing silhouette hangar badge centered inside a clean octagonal tactical dark-slate crest, crisp UI emblem",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_crashed_ufo",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_crashed_ufo.png",
+      "seed": 2108,
+      "prompt": "tilted smoking silver and lime-green (#7AE582) crashed alien flying saucer embedded in small dark rock crater with glowing golden (#FFD166) emergency beacon ring, isolated strategy map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_landed_ufo",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_landed_ufo.png",
+      "seed": 2109,
+      "prompt": "glowing magenta (#E040FB) and purple (#9B5DE5) landed alien flying saucer resting on three metallic tripod landing struts with shimmering cyan tractor beam beneath, isolated map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_city_crisis",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_city_crisis.png",
+      "seed": 2110,
+      "prompt": "crimson-red (#E63946) sci-fi emergency alert diamond beacon pulsing brightly above stylized bright futuristic city skyscraper towers inside a compact circular map token",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_alien_outpost",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_alien_outpost.png",
+      "seed": 2111,
+      "prompt": "fiery amber-orange (#FF8F38) and royal-purple (#9B5DE5) crystalline alien fortress spire outpost glowing with bright magenta (#E040FB) energy conduits, isolated map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_mothership_finale",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_mothership_finale.png",
+      "seed": 2112,
+      "prompt": "colossal golden (#FFD166) and magenta (#E040FB) orbital alien mothership crown citadel ringed by glowing cyan star-crystal core arrays, epic isolated strategy map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "geo_mission_peace_summit",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_peace_summit.png",
+      "seed": 2113,
+      "prompt": "radiant cyan (#00D4FF) and gold (#FFD166) galactic peace summit holographic star beacon emblem emitting warm musical wave rings, bright hopeful isolated map icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    }
+  ]
+}

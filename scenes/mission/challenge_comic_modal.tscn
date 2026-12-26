@@ -1,0 +1,299 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/mission/challenge_comic_modal.gd" id="1_comic_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 18.0
+content_margin_top = 16.0
+content_margin_right = 18.0
+content_margin_bottom = 16.0
+bg_color = Color(0.06, 0.11, 0.19, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.478, 0.898, 0.51, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_badge"]
+bg_color = Color(0.063, 0.098, 0.157, 0.94)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0.831373, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="ChallengeComicModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_comic_modal")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.043, 0.078, 0.78)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ComicCard" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(960, 520)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="CardVBox" type="VBoxContainer" parent="Center/ComicCard"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderHBox" type="HBoxContainer" parent="Center/ComicCard/CardVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="SoldierBadge" type="PanelContainer" parent="Center/ComicCard/CardVBox/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_badge")
+
+[node name="SoldierMargin" type="MarginContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/SoldierBadge"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 6
+
+[node name="SoldierHBox" type="HBoxContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/SoldierBadge/SoldierMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="SoldierPortrait" type="TextureRect" parent="Center/ComicCard/CardVBox/HeaderHBox/SoldierBadge/SoldierMargin/SoldierHBox"]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SoldierLabel" type="Label" parent="Center/ComicCard/CardVBox/HeaderHBox/SoldierBadge/SoldierMargin/SoldierHBox"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+text = ""
+
+[node name="SituationBadge" type="PanelContainer" parent="Center/ComicCard/CardVBox/HeaderHBox"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_badge")
+
+[node name="SitMargin" type="MarginContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 6
+
+[node name="SitHBox" type="HBoxContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge/SitMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="SituationIcon" type="TextureRect" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge/SitMargin/SitHBox"]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SitMetaVBox" type="VBoxContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge/SitMargin/SitHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="SituationKicker" type="Label" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge/SitMargin/SitHBox/SitMetaVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = ""
+
+[node name="SituationTitle" type="Label" parent="Center/ComicCard/CardVBox/HeaderHBox/SituationBadge/SitMargin/SitHBox/SitMetaVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.85, 1)
+theme_override_font_sizes/font_size = 20
+text = ""
+
+[node name="BurstPanel" type="PanelContainer" parent="Center/ComicCard/CardVBox/HeaderHBox"]
+custom_minimum_size = Vector2(220, 56)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="BurstMargin" type="MarginContainer" parent="Center/ComicCard/CardVBox/HeaderHBox/BurstPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 6
+
+[node name="BurstLabel" type="Label" parent="Center/ComicCard/CardVBox/HeaderHBox/BurstPanel/BurstMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.063, 0.098, 0.157, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 24
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ArtworkFrame" type="Control" parent="Center/ComicCard/CardVBox"]
+clip_contents = true
+custom_minimum_size = Vector2(960, 540)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="ArtworkBg" type="ColorRect" parent="Center/ComicCard/CardVBox/ArtworkFrame"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.863, 0.914, 0.961, 1)
+
+[node name="FourPanelGrid" type="GridContainer" parent="Center/ComicCard/CardVBox/ArtworkFrame"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="ArtworkTexture" type="TextureRect" parent="Center/ComicCard/CardVBox/ArtworkFrame"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FallbackPortrait" type="TextureRect" parent="Center/ComicCard/CardVBox/ArtworkFrame"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -120.0
+offset_right = 120.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CaptionBox" type="PanelContainer" parent="Center/ComicCard/CardVBox"]
+layout_mode = 2
+
+[node name="CaptionMargin" type="MarginContainer" parent="Center/ComicCard/CardVBox/CaptionBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="CaptionVBox" type="VBoxContainer" parent="Center/ComicCard/CardVBox/CaptionBox/CaptionMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CaptionLabel" type="Label" parent="Center/ComicCard/CardVBox/CaptionBox/CaptionMargin/CaptionVBox"]
+custom_minimum_size = Vector2(880, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.85, 1)
+theme_override_font_sizes/font_size = 18
+text = ""
+autowrap_mode = 3
+
+[node name="DetailLabel" type="Label" parent="Center/ComicCard/CardVBox/CaptionBox/CaptionMargin/CaptionVBox"]
+visible = false
+custom_minimum_size = Vector2(880, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.90, 0.98, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+autowrap_mode = 3
+
+[node name="PillsHBox" type="HFlowContainer" parent="Center/ComicCard/CardVBox/CaptionBox/CaptionMargin/CaptionVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+
+[node name="FooterHBox" type="HBoxContainer" parent="Center/ComicCard/CardVBox"]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="SkipCheckbox" type="CheckBox" parent="Center/ComicCard/CardVBox/FooterHBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = ""
+
+[node name="ReplayVoiceButton" type="Button" parent="Center/ComicCard/CardVBox/FooterHBox"]
+custom_minimum_size = Vector2(150, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = ""
+
+[node name="ContinueButton" type="Button" parent="Center/ComicCard/CardVBox/FooterHBox"]
+custom_minimum_size = Vector2(240, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = ""

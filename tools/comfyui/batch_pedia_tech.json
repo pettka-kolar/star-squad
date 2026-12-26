@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "description": "20 dedicated technology icons for Star-Pedia Encyclopedia (512x512 RGBA).",
+  "jobs": [
+    {
+      "id": "tech_terran_field_gadgets",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/terran_field_gadgets.png",
+      "seed": 7201,
+      "prompt": "compact slate-and-cyan (#00D4FF) sci-fi tactical field gadget kit displaying a glowing amber magnetic breach puck and twin micro-thruster pods arranged neatly on a floating tech pad",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_volt_weaponry",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/volt_weaponry.png",
+      "seed": 7202,
+      "prompt": "cobalt-blue (#3A86FF) and bright yellow (#FFD166) high-output electromagnetic volt capacitor battery core crackling with crisp cyan energy arcs inside metallic rails",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_alien_materials_analysis",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/alien_materials_analysis.png",
+      "seed": 7203,
+      "prompt": "glowing emerald-green (#7AE582) segmented alien carapace plate suspended inside bright cyan (#00D4FF) holographic laser microscope scanning rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_plasma_containment",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/plasma_containment.png",
+      "seed": 7204,
+      "prompt": "gleaming titanium magnetic containment sphere bottle glowing with swirling vibrant cyan (#00D4FF) and magenta (#E040FB) plasma fire sealed behind thick glass",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_star_crystal_focusing",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/star_crystal_focusing.png",
+      "seed": 7205,
+      "prompt": "faceted glowing magenta (#E040FB) star-crystal prism mounted inside brass and cobalt optical focusing lens rings emitting a crisp sparkling beam",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_orbital_propulsion",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/orbital_propulsion.png",
+      "seed": 7206,
+      "prompt": "sleek white and cobalt-blue (#3A86FF) orbital starship thruster engine nozzle blazing with contained bright cyan and magenta star-warp plasma rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_mothership_coordinates",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/mothership_coordinates.png",
+      "seed": 7207,
+      "prompt": "glowing translucent cyan (#00D4FF) holographic 3D star-map projection globe plotting a bright golden orbital lock crosshair onto a miniature purple starship silhouette",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_emp_countermeasures",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/emp_countermeasures.png",
+      "seed": 7208,
+      "prompt": "chunky cobalt-blue (#3A86FF) and yellow (#FFD166) electromagnetic pulse emitter dish radiating jagged electric cyan static shockwave rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_alien_logistics_disruption",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/alien_logistics_disruption.png",
+      "seed": 7209,
+      "prompt": "glowing purple (#9B5DE5) hexagonal alien supply hologram cube cracked open and tangled in bright golden radar jamming rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_alien_linguistics",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/alien_linguistics.png",
+      "seed": 7210,
+      "prompt": "glowing royal-purple (#9B5DE5) and cyan (#00D4FF) crystalline alien communicator chime prism projecting concentric colorful harmonic soundwave rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_galactic_cultural_exchange",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/galactic_cultural_exchange.png",
+      "seed": 7211,
+      "prompt": "radiant golden (#FFD166) and cyan (#00D4FF) twin stylized planet star emblem linked by a glowing rainbow orbital ribbon ring",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_advanced_terran_metallurgy",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/advanced_terran_metallurgy.png",
+      "seed": 7212,
+      "prompt": "gleaming cobalt-silver titan alloy metallic ingot bar floating inside a glowing orange-gold electromagnetic induction forge ring with crisp sparks",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_ballistic_precision_optics",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/ballistic_precision_optics.png",
+      "seed": 7213,
+      "prompt": "sleek multi-lens cobalt-blue (#3A86FF) sci-fi precision laser targeting scope tube projecting a crisp glowing amber holographic crosshair ring",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_tactical_cybernetics",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/tactical_cybernetics.png",
+      "seed": 7214,
+      "prompt": "glowing neon-cyan (#00D4FF) hexagonal futuristic microchip processor core inlaid with gleaming golden circuit pathways and crystal node",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_xeno_ballistics_integration",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/xeno_ballistics_integration.png",
+      "seed": 7215,
+      "prompt": "glowing neon lime-green (#7AE582) alien energy crystal cell slotted cleanly into a precision cobalt-steel ballistic accelerator rail block",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_optic_stealth_weave",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/optic_stealth_weave.png",
+      "seed": 7216,
+      "prompt": "shimmering translucent iridescent violet (#9B5DE5) and cyan (#00D4FF) hexagonal holographic stealth mesh tile bending glowing rainbow light beams",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_cyber_warfare_suite",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/cyber_warfare_suite.png",
+      "seed": 7217,
+      "prompt": "glowing neon-cyan (#00D4FF) holographic digital padlock cracking open under a gleaming golden cyber key crystal and orbit rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_diplomatic_protocol_gear",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/diplomatic_protocol_gear.png",
+      "seed": 7218,
+      "prompt": "ornate royal-purple (#9B5DE5) and gleaming gold (#FFD166) galactic ambassador star medallion projecting a warm glowing cyan holo-lantern orb",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_harmonic_shield_projection",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/harmonic_shield_projection.png",
+      "seed": 7219,
+      "prompt": "translucent hexagonal golden (#FFD166) and magenta (#E040FB) crystalline energy barrier shield dome resonating with smooth concentric musical wave rings",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "tech_advanced_interception_avionics",
+      "profile": "icon_skill",
+      "output": "assets/icons/tech/advanced_interception_avionics.png",
+      "seed": 7220,
+      "prompt": "sleek cyan (#00D4FF) and gold (#FFD166) futuristic starfighter HUD targeting gyroscope ring with locked orbital vector pointers",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    }
+  ]
+}

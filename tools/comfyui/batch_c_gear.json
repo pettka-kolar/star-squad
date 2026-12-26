@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "description": "Batch C: Missing custom gear icons — weapons (9), armor (9), fighter pods (3), orbital shuttle (1) — 512x512 RGBA transparent icons.",
+  "jobs": [
+    {
+      "id": "gear_volt_carbine",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/volt_carbine.png",
+      "seed": 3101,
+      "prompt": "crisp cobalt-blue (#3A86FF) and white sci-fi energy carbine rifle with glowing bright yellow volt battery magazine and cyan (#00D4FF) muzzle coils, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_star_plasma_rifle",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/star_plasma_rifle.png",
+      "seed": 3102,
+      "prompt": "top-tier hybrid alien sci-fi plasma blaster rifle inlaid with glowing magenta (#E040FB) star-crystal prism and bright cyan (#00D4FF) plasma barrel, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_breacher_scattergun",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/breacher_scattergun.png",
+      "seed": 3103,
+      "prompt": "chunky crimson-red (#E63946) and dark-slate (#2B3A4E) heavy close-range sci-fi breacher shotgun blaster with wide glowing amber (#FFB703) barrel vents, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_rail_marksman_rifle",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/rail_marksman_rifle.png",
+      "seed": 3104,
+      "prompt": "sleek long-barrel cobalt-blue (#3A86FF) electromagnetic sniper railgun rifle with glowing cyan (#00D4FF) holographic scope and twin magnetic rails, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_cyber_hack_deck",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/cyber_hack_deck.png",
+      "seed": 3105,
+      "prompt": "compact futuristic floating cyan (#00D4FF) and slate holographic hacking computer deck gadget projecting tiny glowing neon circuit squares above its screen, single isolated device, no arm",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, arm, wrist"
+    },
+    {
+      "id": "gear_heavy_plasma_cannon",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/heavy_plasma_cannon.png",
+      "seed": 3106,
+      "prompt": "massive chunky dual-barrel alien-hybrid heavy plasma cannon weapon glowing with neon lime-green (#7AE582) and cyan (#00D4FF) energy canisters, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_ghost_sniper_lance",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/ghost_sniper_lance.png",
+      "seed": 3107,
+      "prompt": "feather-light sleek dark-cobalt (#1A2F4B) and glowing cyan (#00D4FF) stealth energy sniper lance rifle with crystalline focusing tip, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_emp_arc_emitter",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/emp_arc_emitter.png",
+      "seed": 3108,
+      "prompt": "chunky sci-fi EMP coil projector blaster crackling with vivid yellow (#FFD166) and cyan (#00D4FF) electric lightning arcs at a forked nozzle, single isolated weapon angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_holo_envoy_staff",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/holo_envoy_staff.png",
+      "seed": 3109,
+      "prompt": "ornate royal-purple (#9B5DE5) and gleaming gold (#FFD166) diplomatic sci-fi beacon staff topped with a floating musical cyan and magenta crystal orb, single isolated staff angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_xeno_vest",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/xeno_vest.png",
+      "seed": 3201,
+      "prompt": "empty floating isolated emerald-green (#7AE582) segmented alien-plate tactical chest vest armor with glowing cyan (#00D4FF) trim, hollow armor cuirass equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_recon_flight_suit",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/recon_flight_suit.png",
+      "seed": 3202,
+      "prompt": "empty floating isolated sleek agile cobalt-blue (#3A86FF) and amber (#FFB703) armored sci-fi flight vest and shoulder pads, hollow chest armor equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_field_ops_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/field_ops_rig.png",
+      "seed": 3203,
+      "prompt": "empty floating isolated cyan (#00D4FF) and dark-slate (#2B3A4E) tactical engineer utility chest rig vest loaded with glowing tool pouches and mini radar module, equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_titan_plate_armor",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/titan_plate_armor.png",
+      "seed": 3204,
+      "prompt": "empty floating isolated chunky bolted cobalt-steel (#3A86FF) heavy juggernaut chest breastplate armor and pauldrons with crimson (#E63946) trim, hollow cuirass equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_chameleon_scout_suit",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/chameleon_scout_suit.png",
+      "seed": 3205,
+      "prompt": "empty floating isolated shimmering iridescent blue-violet (#9B5DE5) holographic stealth cloak chest armor piece with glowing cyan (#00D4FF) high collar, hollow equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_overload_exo_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/overload_exo_rig.png",
+      "seed": 3206,
+      "prompt": "empty floating isolated insulated cyan (#00D4FF) and bright yellow (#FFD166) arc-coil cyber-engineer armored chest harness with glowing volt capacitors, hollow equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_ambassador_dress_armor",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/ambassador_dress_armor.png",
+      "seed": 3207,
+      "prompt": "empty floating isolated royal-purple (#9B5DE5) and gleaming gold (#FFD166) ceremonial sci-fi armored tunic cuirass with short flowing cape and star brooch, hollow equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_xeno_carapace_juggernaut",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/xeno_carapace_juggernaut.png",
+      "seed": 3208,
+      "prompt": "empty floating isolated fortress-grade heavy emerald-green (#7AE582) and magenta (#E040FB) alien carapace juggernaut chest armor with glowing crystal core, hollow cuirass icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_aegis_star_mantle",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/aegis_star_mantle.png",
+      "seed": 3209,
+      "prompt": "empty floating isolated radiant white-gold (#FFD166) and glowing magenta (#E040FB) star-crystal energy mantle chest armor flanked by floating hexagonal energy shield plates, hollow equipment icon, no head, no limbs",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person, helmet, mannequin, head, arms"
+    },
+    {
+      "id": "gear_fighter_laser_pod",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/fighter_laser_pod.png",
+      "seed": 3301,
+      "prompt": "aerodynamic cobalt-blue (#3A86FF) and white starfighter wing-mounted twin cyan (#00D4FF) laser cannon weapon pod, sleek isolated mechanical attachment angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_fighter_jammer_pod",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/fighter_jammer_pod.png",
+      "seed": 3302,
+      "prompt": "sleek royal-purple (#9B5DE5) and cyan (#00D4FF) starfighter electronic warfare radar jammer pod emitting glowing holographic pulse wave rings, isolated mechanical gadget icon",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_fighter_plasma_torpedo",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/fighter_plasma_torpedo.png",
+      "seed": 3303,
+      "prompt": "heavy sci-fi air-to-air plasma nova torpedo missile with glowing magenta (#E040FB) star-crystal warhead and cobalt-cyan stabilizer fins, single isolated missile angled diagonally",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "gear_star_breacher_shuttle",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/star_breacher_shuttle.png",
+      "seed": 3401,
+      "prompt": "heroic heavily armored white, cobalt-blue (#3A86FF), and crimson-red (#E63946) orbital assault dropship shuttle spacecraft powered by a glowing magenta (#E040FB) star-crystal warp core, dramatic 3/4 view",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    }
+  ]
+}

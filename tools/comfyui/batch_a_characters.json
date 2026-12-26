@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "description": "Batch A: Missing pilot portraits (3) and alien challenge portraits (5) — 512x512 RGBA transparent badges.",
+  "jobs": [
+    {
+      "id": "pilot_vega",
+      "profile": "sprite_transparent",
+      "output": "assets/portraits/pilot_vega.png",
+      "seed": 1101,
+      "prompt": "circular metallic cobalt-blue (#3A86FF) and gold (#FFD166) token badge framing a confident warm smiling female sci-fi ace starfighter pilot wearing a sleek blue flight helmet with raised glowing amber visor (#FFB703) and comms headset, heroic portrait"
+    },
+    {
+      "id": "pilot_buzz",
+      "profile": "sprite_transparent",
+      "output": "assets/portraits/pilot_buzz.png",
+      "seed": 1102,
+      "prompt": "circular metallic cyan (#00D4FF) and cobalt-blue (#3A86FF) token badge framing an energetic playful male sci-fi fighter pilot wearing glowing cyan tactical flight goggles and a billowing blue scarf, cheerful grin, tousled hair, heroic portrait"
+    },
+    {
+      "id": "pilot_kora",
+      "profile": "sprite_transparent",
+      "output": "assets/portraits/pilot_kora.png",
+      "seed": 1103,
+      "prompt": "circular metallic royal-purple (#9B5DE5) and silver token badge framing a sharp tactical female sci-fi starfighter pilot wearing a sleek silver comms visor with glowing magenta (#E040FB) HUD lens, confident smirk, sleek dark hair, heroic portrait"
+    },
+    {
+      "id": "alien_laser_turret",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/laser_turret.png",
+      "seed": 1201,
+      "prompt": "faceted silver and magenta (#E040FB) alien crystal badge framing a tripod sci-fi alien plasma sentry laser turret with a single glowing magenta targeting lens and crackling cyan (#00D4FF) dual energy barrels, single centered robotic turret object",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "alien_repair_bot",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/repair_bot.png",
+      "seed": 1202,
+      "prompt": "faceted cyan (#00D4FF) and silver alien crystal badge framing a cute quirky multi-legged chrome alien spider repair drone robot holding bright blue arc-welding pincers and glowing green indicator lights, single centered mechanical spider bot",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    },
+    {
+      "id": "alien_star_knight",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/star_knight.png",
+      "seed": 1203,
+      "prompt": "faceted royal-purple (#9B5DE5) and gold (#FFD166) alien crystal badge framing an elite horned purple alien knight wearing heavy glowing crystal-plated sci-fi armor and holding a radiant magenta (#E040FB) energy halberd spear, proud alien warrior"
+    },
+    {
+      "id": "alien_botanist",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/alien_botanist.png",
+      "seed": 1204,
+      "prompt": "faceted emerald-green (#7AE582) and cyan (#00D4FF) alien crystal badge framing a curious gentle wide-eyed lime-green alien scientist holding a glowing bioluminescent alien flower inside a clear glass dome terrarium, friendly cartoon alien"
+    },
+    {
+      "id": "alien_mothership_core",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/mothership_core.png",
+      "seed": 1205,
+      "prompt": "faceted magenta (#E040FB) and gold (#FFD166) alien crystal badge framing a pulsing giant geometric alien AI crystal brain core orbited by glowing cyan (#00D4FF) holographic energy rings, single centered floating energy relic",
+      "negative": "human, soldier, character, person, hands, legs, feet, body, face, portrait, armor suit wearing person"
+    }
+  ]
+}

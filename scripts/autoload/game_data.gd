@@ -22,6 +22,10 @@ var challenges_by_tile_type: Dictionary = {}
 var alien_tech_by_id: Dictionary = {}
 var manufacturables_by_id: Dictionary = {}
 var technologies_by_id: Dictionary = {}
+var interceptor_hulls_by_id: Dictionary = {}
+var ufo_classes_by_id: Dictionary = {}
+var pilot_skills_by_id: Dictionary = {}
+var balance_config: Dictionary = {}
 
 
 func _ready() -> void:
@@ -34,8 +38,10 @@ func load_all_data() -> bool:
 	var skills_doc: Dictionary = _load_json_file(data_dir.path_join("skills.json"))
 	var challenges_doc: Dictionary = _load_json_file(data_dir.path_join("challenges.json"))
 	var tech_doc: Dictionary = _load_json_file(data_dir.path_join("tech_tree.json"))
+	var interceptors_doc: Dictionary = _load_json_file(data_dir.path_join("interceptors.json"))
+	var balance_doc: Dictionary = _load_json_file(data_dir.path_join("balance.json"))
 
-	if skills_doc.is_empty() or challenges_doc.is_empty() or tech_doc.is_empty():
+	if skills_doc.is_empty() or challenges_doc.is_empty() or tech_doc.is_empty() or interceptors_doc.is_empty() or balance_doc.is_empty():
 		push_error("GameData: Failed to load one or more required JSON data files from '%s'." % data_dir)
 		is_loaded = false
 		data_loaded.emit(false)
@@ -72,6 +78,15 @@ func load_all_data() -> bool:
 	for tech: Dictionary in tech_doc.get("technologies", []):
 		technologies_by_id[str(tech["id"])] = tech
 
+	# 4. Index interceptor hulls, UFO classes, pilot skills, and centralized balance config (GDD v1.3/v1.4)
+	for hull: Dictionary in interceptors_doc.get("interceptor_hulls", []):
+		interceptor_hulls_by_id[str(hull["id"])] = hull
+	for ufo_cls: Dictionary in interceptors_doc.get("ufo_classes", []):
+		ufo_classes_by_id[str(ufo_cls["id"])] = ufo_cls
+	for psk: Dictionary in interceptors_doc.get("pilot_skills", []):
+		pilot_skills_by_id[str(psk["id"])] = psk
+	balance_config = balance_doc.duplicate(true)
+
 	var integrity_ok: bool = _run_runtime_integrity_checks()
 	is_loaded = integrity_ok
 	data_loaded.emit(is_loaded)
@@ -86,6 +101,10 @@ func _clear_tables() -> void:
 	alien_tech_by_id.clear()
 	manufacturables_by_id.clear()
 	technologies_by_id.clear()
+	interceptor_hulls_by_id.clear()
+	ufo_classes_by_id.clear()
+	pilot_skills_by_id.clear()
+	balance_config.clear()
 
 
 func _load_json_file(file_path: String) -> Dictionary:
@@ -127,6 +146,16 @@ func _run_runtime_integrity_checks() -> bool:
 				push_error("GameData: Skill '%s' references missing consumable '%s'." % [skill_id, cid])
 				ok = false
 
+	# Verify every pilot skill consumable references a known manufacturable
+	for ps_id: String in pilot_skills_by_id:
+		var psk: Dictionary = pilot_skills_by_id[ps_id]
+		var pcons: Variant = psk.get("consumable", null)
+		if pcons != null and typeof(pcons) == TYPE_DICTIONARY:
+			var pcid: String = str((pcons as Dictionary).get("consumable_id", ""))
+			if not manufacturables_by_id.has(pcid):
+				push_error("GameData: Pilot skill '%s' references missing ordnance '%s'." % [ps_id, pcid])
+				ok = false
+
 	# Verify every challenge alien tech drop references a known alien tech item
 	for challenge_id: String in challenges_by_id:
 		var challenge: Dictionary = challenges_by_id[challenge_id]
@@ -165,6 +194,57 @@ func get_manufacturable(item_id: String) -> Dictionary:
 
 func get_technology(tech_id: String) -> Dictionary:
 	return technologies_by_id.get(tech_id, {})
+
+
+func get_interceptor_hull(hull_id: String) -> Dictionary:
+	return interceptor_hulls_by_id.get(hull_id, {})
+
+
+func get_all_interceptor_hulls() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for hid: String in interceptor_hulls_by_id:
+		out.append(interceptor_hulls_by_id[hid] as Dictionary)
+	return out
+
+
+func get_ufo_class(ufo_class_id: String) -> Dictionary:
+	return ufo_classes_by_id.get(ufo_class_id, {})
+
+
+func get_all_ufo_classes() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for uid: String in ufo_classes_by_id:
+		out.append(ufo_classes_by_id[uid] as Dictionary)
+	return out
+
+
+func get_pilot_skill(skill_id: String) -> Dictionary:
+	return pilot_skills_by_id.get(skill_id, {})
+
+
+func get_all_pilot_skills() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for psid: String in pilot_skills_by_id:
+		out.append(pilot_skills_by_id[psid] as Dictionary)
+	return out
+
+
+func get_balance_value(path: String, default_val: Variant = null) -> Variant:
+	var parts: PackedStringArray = path.split(".")
+	var cursor: Variant = balance_config
+	for part: String in parts:
+		if typeof(cursor) == TYPE_DICTIONARY and (cursor as Dictionary).has(part):
+			cursor = (cursor as Dictionary)[part]
+		else:
+			return default_val
+	return cursor
+
+
+func get_difficulty_config(difficulty_tier: String) -> Dictionary:
+	var diffs: Dictionary = balance_config.get("difficulties", {}) as Dictionary
+	if diffs.has(difficulty_tier):
+		return diffs[difficulty_tier] as Dictionary
+	return diffs.get("cadet", {}) as Dictionary
 
 
 ## Returns all challenges matching a tile type, optionally filtered by mission_type and max tier.

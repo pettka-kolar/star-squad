@@ -1,0 +1,168 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/geoscape/interception_modal.gd" id="1_intercept"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_modal"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.85)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.101961, 0.184314, 0.294118, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.45)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="InterceptionModal" type="Control"]
+visible = false
+z_index = 25
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_intercept")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.045, 0.09, 0.82)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ModalPanel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="ModalMargin" type="MarginContainer" parent="CenterContainer/ModalPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="ModalVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderHBox" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderTitle" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "AIR INTERCEPTION"
+
+[node name="UfoBadge" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 13
+text = "UFO"
+
+[node name="PilotCard" type="PanelContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="PilotMargin" type="MarginContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="PilotVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="PilotTitle" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin/PilotVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Pilot"
+
+[node name="PilotAttrsLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin/PilotVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "Attrs"
+
+[node name="HpRowHBox" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin/PilotVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FighterHpBar" type="ProgressBar" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin/PilotVBox/HpRowHBox"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+show_percentage = false
+
+[node name="FighterHpLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/PilotCard/PilotMargin/PilotVBox/HpRowHBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "10/10"
+
+[node name="SkillsVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ResultPanel" type="PanelContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="ResultMargin" type="MarginContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/ResultPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="ResultLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/ResultPanel/ResultMargin"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Result"
+autowrap_mode = 3
+
+[node name="FooterHBox" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="BreakOffButton" type="Button" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/FooterHBox"]
+custom_minimum_size = Vector2(140, 36)
+layout_mode = 2
+text = "Break Off"
+
+[node name="CloseButton" type="Button" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/FooterHBox"]
+visible = false
+custom_minimum_size = Vector2(160, 36)
+layout_mode = 2
+text = "Return to Globe"

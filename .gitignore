@@ -1,0 +1,27 @@
+# Godot 4
+.godot/
+*.translation
+*.export
+builds/
+
+# Automated QA logs
+.qa_logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*~

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "description": "Final polish batch: 6 isolated object/shield icons using config_object.json with non-human trigger-free prompts.",
+  "jobs": [
+    {
+      "id": "alien_laser_turret",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/laser_turret.png",
+      "seed": 6101,
+      "prompt": "round metallic sci-fi security dome gun pod bolted to a flat hexagonal metal floor pedestal, single glowing magenta (#E040FB) camera eye lens with two short cyan (#00D4FF) laser emitter barrels on the sides, stationary security device",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    },
+    {
+      "id": "gear_volt_carbine",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/volt_carbine.png",
+      "seed": 6102,
+      "prompt": "flat-lay side profile of a single isolated cobalt-blue (#3A86FF) and white sci-fi assault rifle with glowing yellow (#FFD166) battery clip and cyan (#00D4FF) muzzle rails, angled diagonally on pure white studio table, unloaded weapon product illustration",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    },
+    {
+      "id": "gear_heavy_plasma_cannon",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/heavy_plasma_cannon.png",
+      "seed": 6103,
+      "prompt": "flat-lay side profile of a single isolated chunky twin-barrel sci-fi grenade launcher rifle with glowing neon lime-green (#7AE582) drum canister and cyan (#00D4FF) barrel tip, angled diagonally on pure white studio table, unloaded weapon product illustration",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    },
+    {
+      "id": "gear_emp_arc_emitter",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/emp_arc_emitter.png",
+      "seed": 6104,
+      "prompt": "flat-lay side profile of a single isolated compact sci-fi stun taser rifle with twin copper tuning-fork emitter prongs and bright yellow (#FFD166) cyan (#00D4FF) electric sparks between the tips, angled diagonally on pure white studio table, unloaded gadget illustration",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    },
+    {
+      "id": "gear_recon_flight_suit",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/recon_flight_suit.png",
+      "seed": 6105,
+      "prompt": "sleek cobalt-blue (#3A86FF) and amber (#FFB703) pointed triangular heraldic shield emblem with glowing cyan (#00D4FF) upward chevron stripes in the center, crisp flat-angled RPG shield crest icon",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    },
+    {
+      "id": "gear_overload_exo_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/overload_exo_rig.png",
+      "seed": 6106,
+      "prompt": "chunky hexagonal cyan (#00D4FF) and bright yellow (#FFD166) high-voltage lightning bolt shield emblem with glowing electric blue border and dark-slate (#2B3A4E) steel rivets, crisp flat-angled RPG shield crest icon",
+      "negative": "human, person, boy, girl, kid, soldier, robot, mech, walker, legs, arms, hands, face, head, helmet, wings, character, portrait, scenery, text, watermark"
+    }
+  ]
+}

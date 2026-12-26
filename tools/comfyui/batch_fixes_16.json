@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "description": "Targeted regeneration of 16 flagged object/armor/turret/outpost icons using non-human style reference (config_object.json).",
+  "jobs": [
+    {
+      "id": "alien_laser_turret",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/laser_turret.png",
+      "seed": 5101,
+      "prompt": "stationary three-legged mechanical tripod laser cannon gun turret mounted on metallic struts, glowing magenta (#E040FB) targeting lens and twin cyan (#00D4FF) laser gun barrels pointing diagonally, lifeless automated sentry weapon machine",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark, robot walker, humanoid mech"
+    },
+    {
+      "id": "alien_mothership_core",
+      "profile": "sprite_transparent",
+      "output": "assets/aliens/mothership_core.png",
+      "seed": 5102,
+      "prompt": "floating glowing magenta (#E040FB) hexagonal alien crystal power core orb suspended inside spinning golden (#FFD166) and cyan (#00D4FF) holographic gyroscopic metal rings, pure sci-fi energy artifact relic, perfectly centered",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark, skull, mask"
+    },
+    {
+      "id": "geo_mission_alien_outpost",
+      "profile": "sprite_transparent",
+      "output": "assets/geoscape/mission_alien_outpost.png",
+      "seed": 5103,
+      "prompt": "isolated single glowing royal-purple (#9B5DE5) and fiery orange (#FF8F38) crystalline alien bunker tower spire floating alone on plain white background, compact bold strategy game map marker icon, no landscape",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark, castle, sky, trees, mountains"
+    },
+    {
+      "id": "gear_volt_carbine",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/volt_carbine.png",
+      "seed": 5104,
+      "prompt": "single isolated cobalt-blue (#3A86FF) and white futuristic sci-fi energy carbine rifle gun with glowing yellow (#FFD166) battery magazine and cyan (#00D4FF) muzzle coils, angled diagonally, weapon item icon only",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_heavy_plasma_cannon",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/heavy_plasma_cannon.png",
+      "seed": 5105,
+      "prompt": "single isolated chunky dual-barrel futuristic sci-fi plasma cannon gun with glowing neon lime-green (#7AE582) energy canister and cyan (#00D4FF) muzzle, angled diagonally, weapon item icon only",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark, mech, robot"
+    },
+    {
+      "id": "gear_ghost_sniper_lance",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/ghost_sniper_lance.png",
+      "seed": 5106,
+      "prompt": "single isolated sleek dark-cobalt (#1A2F4B) and glowing cyan (#00D4FF) futuristic sniper railgun rifle with long crystalline barrel and blue telescopic scope, angled diagonally, weapon item icon only",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_emp_arc_emitter",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/emp_arc_emitter.png",
+      "seed": 5107,
+      "prompt": "single isolated chunky sci-fi electric coil ray-gun blaster pistol with forked copper prongs crackling with bright yellow (#FFD166) and cyan (#00D4FF) lightning arcs, angled diagonally, weapon item icon only",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, scenery, landscape, ground, signature, watermark, spaceship, aircraft, jet"
+    },
+    {
+      "id": "gear_xeno_vest",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/xeno_vest.png",
+      "seed": 5208,
+      "prompt": "hexagonal emerald-green (#7AE582) segmented alien-scale armor plate shield emblem with glowing cyan (#00D4FF) energy rim and beveled titanium rivets, bold isolated flat-angled RPG defense shield icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_recon_flight_suit",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/recon_flight_suit.png",
+      "seed": 5209,
+      "prompt": "sleek winged cobalt-blue (#3A86FF) and amber (#FFB703) lightweight aerodynamic defense shield plate emblem with glowing cyan speed chevrons, bold isolated RPG armor plate icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_field_ops_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/field_ops_rig.png",
+      "seed": 5210,
+      "prompt": "compact cyan (#00D4FF) and dark-slate (#2B3A4E) tactical engineer utility toolkit backpack case packed with glowing tool slots and amber latches, bold isolated RPG gadget pack icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_titan_plate_armor",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/titan_plate_armor.png",
+      "seed": 5211,
+      "prompt": "heavy chunky bolted cobalt-steel (#3A86FF) tower kite shield armor plate with crimson-red (#E63946) diagonal hazard stripes and thick beveled rivets, bold isolated RPG defense shield icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_chameleon_scout_suit",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/chameleon_scout_suit.png",
+      "seed": 5212,
+      "prompt": "shimmering iridescent blue-violet (#9B5DE5) hexagonal cloaking prism shield emblem emitting subtle holographic cyan (#00D4FF) refraction rings, bold isolated sci-fi stealth defense icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_overload_exo_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/overload_exo_rig.png",
+      "seed": 5213,
+      "prompt": "insulated cyan (#00D4FF) and bright yellow (#FFD166) arc-coil capacitor battery shield plate crackling with tiny blue electric sparks and heavy steel bolts, bold isolated RPG defense icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_ambassador_dress_armor",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/ambassador_dress_armor.png",
+      "seed": 5214,
+      "prompt": "ornate royal-purple (#9B5DE5) and gleaming gold (#FFD166) ceremonial galactic crest shield emblem featuring a glowing cyan five-pointed star badge in the center, bold isolated sci-fi regalia icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_xeno_carapace_juggernaut",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/xeno_carapace_juggernaut.png",
+      "seed": 5215,
+      "prompt": "fortress-grade thick emerald-green (#7AE582) and magenta (#E040FB) alien chitin heavy bulwark shield plate inlaid with a glowing pink crystal core, bold isolated sci-fi armor plate icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    },
+    {
+      "id": "gear_aegis_star_mantle",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/aegis_star_mantle.png",
+      "seed": 5216,
+      "prompt": "radiant white-gold (#FFD166) and glowing magenta (#E040FB) star-crystal hexagonal energy barrier shield emblem framed by floating golden geometric wing plates, bold isolated sci-fi aegis icon",
+      "negative": "human, person, woman, man, face, head, hair, eyes, neck, arms, hands, legs, body, soldier, superhero, portrait, helmet, mannequin, torso, robot, scenery, landscape, ground, signature, watermark"
+    }
+  ]
+}

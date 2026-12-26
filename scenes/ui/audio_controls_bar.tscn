@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/audio_controls_bar.gd" id="1_audio_bar"]
+
+[node name="AudioControlsBar" type="HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+script = ExtResource("1_audio_bar")
+
+[node name="MuteButton" type="Button" parent="."]
+custom_minimum_size = Vector2(90, 28)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = ""
+
+[node name="SfxLabel" type="Label" parent="."]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = ""
+
+[node name="SfxSlider" type="HSlider" parent="."]
+custom_minimum_size = Vector2(84, 20)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="MusicLabel" type="Label" parent="."]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = ""
+
+[node name="MusicSlider" type="HSlider" parent="."]
+custom_minimum_size = Vector2(84, 20)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.45
+
+[node name="ShakeToggle" type="CheckButton" parent="."]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+button_pressed = true
+text = ""

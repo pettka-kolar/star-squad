@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dd8j67ym78nkk"
+
+[deps]
+
+files=["res://localization/challenge_vo_script.variant.translation", "res://localization/challenge_vo_script.cue.translation", "res://localization/challenge_vo_script.panel.translation", "res://localization/challenge_vo_script.locale.translation", "res://localization/challenge_vo_script.speaker.translation", "res://localization/challenge_vo_script.character.translation", "res://localization/challenge_vo_script.gender.translation", "res://localization/challenge_vo_script.po.translation", "res://localization/challenge_vo_script.voice.translation", "res://localization/challenge_vo_script.spoken.translation", "res://localization/challenge_vo_script.elevenlabs.translation", "res://localization/challenge_vo_script.model.translation", "res://localization/challenge_vo_script.text.translation", "res://localization/challenge_vo_script.target.translation", "res://localization/challenge_vo_script.generated.translation"]
+
+source_file="res://localization/challenge_vo_script.csv"
+dest_files=["res://localization/challenge_vo_script.variant.translation", "res://localization/challenge_vo_script.cue.translation", "res://localization/challenge_vo_script.panel.translation", "res://localization/challenge_vo_script.locale.translation", "res://localization/challenge_vo_script.speaker.translation", "res://localization/challenge_vo_script.character.translation", "res://localization/challenge_vo_script.gender.translation", "res://localization/challenge_vo_script.po.translation", "res://localization/challenge_vo_script.voice.translation", "res://localization/challenge_vo_script.spoken.translation", "res://localization/challenge_vo_script.elevenlabs.translation", "res://localization/challenge_vo_script.model.translation", "res://localization/challenge_vo_script.text.translation", "res://localization/challenge_vo_script.target.translation", "res://localization/challenge_vo_script.generated.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

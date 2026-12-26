@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "description": "10 dedicated base facility building icons for Star-Pedia Encyclopedia (512x512 RGBA).",
+  "jobs": [
+    {
+      "id": "bld_soldier_quarters",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/soldier_quarters.png",
+      "seed": 7101,
+      "prompt": "isolated isometric 3/4 view sci-fi hexagonal white and cobalt-blue (#3A86FF) barracks quarters dome building with glowing warm amber windows and a clean cyan star roof hatch, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_storage",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/storage.png",
+      "seed": 7102,
+      "prompt": "isolated isometric 3/4 view sturdy slate-metal (#2B3A4E) and amber (#FFB703) armored sci-fi cargo depot warehouse building with stacked sealed supply containers and glowing cyan loading lights, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_radar_array",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/radar_array.png",
+      "seed": 7103,
+      "prompt": "isolated isometric 3/4 view tall sleek white and cobalt-blue (#3A86FF) sci-fi parabolic radar dish tower on octagonal steel base projecting translucent cyan (#00D4FF) holographic scanner rings, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_pilot_hangar",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/pilot_hangar.png",
+      "seed": 7104,
+      "prompt": "isolated isometric 3/4 view wide arched reinforced steel and cobalt-blue (#3A86FF) starfighter aircraft hangar bay building with glowing cyan runway lights and armored blast doors, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_medbay",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/medbay.png",
+      "seed": 7105,
+      "prompt": "isolated isometric 3/4 view bright clean white and cyan (#00D4FF) sci-fi medical clinic dome facility module with glowing emerald-green (#7AE582) bio-scanner halo rings and skylight roof, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_research_lab",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/research_lab.png",
+      "seed": 7106,
+      "prompt": "isolated isometric 3/4 view futuristic glass and cyan (#00D4FF) geodesic science laboratory dome building showing glowing holographic specimen tubes and a purple crystal analyzer inside, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_workshop",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/workshop.png",
+      "seed": 7107,
+      "prompt": "isolated isometric 3/4 view chunky amber (#FFB703) and dark-slate (#2B3A4E) sci-fi engineering factory workshop module with yellow robotic assembly crane arms and glowing cyan vents, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_training_gym",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/training_gym.png",
+      "seed": 7108,
+      "prompt": "isolated isometric 3/4 view vibrant crimson-red (#E63946) and cobalt-blue (#3A86FF) futuristic holographic tactical simulation arena dome with glowing amber obstacle rings inside, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_advanced_medbay",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/advanced_medbay.png",
+      "seed": 7109,
+      "prompt": "isolated isometric 3/4 view gleaming emerald-green (#7AE582) and gold (#FFD166) hybrid alien-crystal medical recovery dome module powered by glowing cyan regeneration spires, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "bld_hyper_radar",
+      "profile": "sprite_transparent",
+      "output": "assets/icons/buildings/hyper_radar.png",
+      "seed": 7110,
+      "prompt": "isolated isometric 3/4 view towering high-tech cobalt-blue (#3A86FF) and magenta (#E040FB) phased-array alien crystal sensor spire broadcasting wide concentric neon-cyan radar rings, single floating base module",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    }
+  ]
+}

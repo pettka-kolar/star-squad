@@ -1,0 +1,201 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/base/base_building_screen.gd" id="1_bld"]
+[ext_resource type="PackedScene" path="res://scenes/ui/management_nav_bar.tscn" id="2_nav"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="BaseBuildingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bld")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NavBar" parent="OuterMargin/RootVBox" instance=ExtResource("2_nav")]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="OuterMargin/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="BodyHBox" type="HBoxContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="LeftPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.15
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="LeftMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="LeftScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="LeftVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="HeaderHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderTitle" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "BASE BUILDING"
+
+[node name="UntouchableBadge" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.478, 0.898, 0.51, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="BaseSummaryCard" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+
+[node name="SummaryMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/BaseSummaryCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="SummaryVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/BaseSummaryCard/SummaryMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BaseNameLabel" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/BaseSummaryCard/SummaryMargin/SummaryVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 18
+text = ""
+
+[node name="BaseStatsLabel" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/BaseSummaryCard/SummaryMargin/SummaryVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+autowrap_mode = 3
+
+[node name="QueueHeader" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 14
+text = "UNDER CONSTRUCTION"
+
+[node name="QueueVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CompletedHeader" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.478, 0.898, 0.51, 1)
+theme_override_font_sizes/font_size = 14
+text = "COMPLETED BUILDINGS"
+
+[node name="CompletedGrid" type="GridContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+columns = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="RightPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RightMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="RightScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="RightVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="BasesHeader" type="Label" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll/RightVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "YOUR BASES"
+
+[node name="BasesListVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll/RightVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BuildNewBaseButton" type="Button" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll/RightVBox"]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+text = "Build New Base on Globe"
+
+[node name="ConstructHeader" type="Label" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll/RightVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 15
+text = "CONSTRUCT FACILITY"
+
+[node name="ConstructVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll/RightVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8

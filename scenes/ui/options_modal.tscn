@@ -1,0 +1,261 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/options_modal.gd" id="1_options"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.8)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_section"]
+bg_color = Color(0.101961, 0.184314, 0.294118, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0.831373, 1, 0.35)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="OptionsModal" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_options")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.05, 0.1, 0.78)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ModalPanel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="ModalMargin" type="MarginContainer" parent="CenterContainer/ModalPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="ModalVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="HeaderHBox" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "OPTIONS"
+
+[node name="AudioSection" type="PanelContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_section")
+
+[node name="AudioMargin" type="MarginContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="AudioVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AudioHeader" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 16
+text = "Audio"
+
+[node name="MuteToggle" type="CheckButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+text = "Mute All Audio"
+
+[node name="SfxRow" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SfxLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/SfxRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "SFX Volume"
+
+[node name="SfxSlider" type="HSlider" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/SfxRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="SfxValue" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/SfxRow"]
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+horizontal_alignment = 2
+text = "85%"
+
+[node name="MusicRow" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MusicLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/MusicRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "Music Volume"
+
+[node name="MusicSlider" type="HSlider" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/MusicRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.45
+
+[node name="MusicValue" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/MusicRow"]
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+horizontal_alignment = 2
+text = "45%"
+
+[node name="VoiceToggle" type="CheckButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+button_pressed = true
+text = "Voice-Over Enabled"
+
+[node name="VoiceRow" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="VoiceLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/VoiceRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "Voice Volume"
+
+[node name="VoiceSlider" type="HSlider" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/VoiceRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.95
+
+[node name="VoiceValue" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/AudioSection/AudioMargin/AudioVBox/VoiceRow"]
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+horizontal_alignment = 2
+text = "95%"
+
+[node name="GameplaySection" type="PanelContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_section")
+
+[node name="GameplayMargin" type="MarginContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="GameplayVBox" type="VBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="GameplayHeader" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 16
+text = "Gameplay & Display"
+
+[node name="LanguageRow" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="LanguageLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox/LanguageRow"]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+text = "Language"
+
+[node name="LanguageOption" type="OptionButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox/LanguageRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ShakeToggle" type="CheckButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+button_pressed = true
+text = "Screen Shake"
+
+[node name="ComicsToggle" type="CheckButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+button_pressed = true
+text = "Show Challenge Comics"
+
+[node name="TutorialToggle" type="CheckButton" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+button_pressed = true
+text = "Tutorial Tips"
+
+[node name="ResetTutorialRow" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ResetTutorialsButton" type="Button" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox/ResetTutorialRow"]
+custom_minimum_size = Vector2(200, 34)
+layout_mode = 2
+text = "Reset Tutorials"
+
+[node name="ResetConfirmLabel" type="Label" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/GameplaySection/GameplayMargin/GameplayVBox/ResetTutorialRow"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.478, 0.898, 0.51, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="FooterHBox" type="HBoxContainer" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="SaveAndTitleButton" type="Button" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/FooterHBox"]
+visible = false
+custom_minimum_size = Vector2(220, 42)
+layout_mode = 2
+text = "Save & Return to Title"
+
+[node name="ResumeButton" type="Button" parent="CenterContainer/ModalPanel/ModalMargin/ModalVBox/FooterHBox"]
+custom_minimum_size = Vector2(180, 42)
+layout_mode = 2
+text = "Resume"

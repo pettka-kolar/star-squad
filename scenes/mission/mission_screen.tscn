@@ -1,0 +1,374 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/mission/mission_screen.gd" id="1_mission"]
+[ext_resource type="PackedScene" path="res://scenes/mission/post_mission_screen.tscn" id="2_post_mission"]
+[ext_resource type="PackedScene" path="res://scenes/ui/floating_popup_layer.tscn" id="3_popup_layer"]
+[ext_resource type="Script" path="res://scripts/ui/screen_shaker.gd" id="4_shaker"]
+[ext_resource type="PackedScene" path="res://scenes/mission/hex_board.tscn" id="5_hex_board"]
+[ext_resource type="PackedScene" path="res://scenes/mission/challenge_comic_modal.tscn" id="6_comic_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.101961, 0.184314, 0.294118, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.45)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="MissionScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 1
+grow_vertical = 1
+script = ExtResource("1_mission")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 1
+grow_vertical = 1
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RootVBox" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopBar" type="PanelContainer" parent="MarginContainer/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="TopBarMargin" type="MarginContainer" parent="MarginContainer/RootVBox/TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 7
+
+[node name="TopBarHBox" type="HBoxContainer" parent="MarginContainer/RootVBox/TopBar/TopBarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="MissionTitle" type="Label" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "STAR SQUAD — LANDED UFO"
+
+[node name="RadarLabel" type="Label" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 15
+text = "Objective: East"
+
+[node name="TallyHBox" type="HBoxContainer" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="XpLabel" type="Label" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox/TallyHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.901961, 0.941176, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "XP: 0"
+
+[node name="CreditsHBox" type="HBoxContainer" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox/TallyHBox"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="CreditsIcon" type="TextureRect" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox/TallyHBox/CreditsHBox"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CreditsLabel" type="Label" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox/TallyHBox/CreditsHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 14
+text = "Credits: 0"
+
+[node name="ProgressLabel" type="Label" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox/TallyHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.901961, 0.941176, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Cleared: 0  |  Alien Tech: 0"
+
+[node name="HelpButton" type="Button" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+custom_minimum_size = Vector2(40, 34)
+layout_mode = 2
+text = "?"
+
+[node name="OptionsButton" type="Button" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+custom_minimum_size = Vector2(114, 34)
+layout_mode = 2
+text = "Options"
+
+[node name="RetreatButton" type="Button" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+custom_minimum_size = Vector2(105, 34)
+layout_mode = 2
+text = "Retreat"
+
+[node name="NewMissionButton" type="Button" parent="MarginContainer/RootVBox/TopBar/TopBarMargin/TopBarHBox"]
+custom_minimum_size = Vector2(148, 34)
+layout_mode = 2
+text = "New Test Mission"
+
+[node name="ContentHBox" type="HBoxContainer" parent="MarginContainer/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="BoardPanel" type="PanelContainer" parent="MarginContainer/RootVBox/ContentHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.62
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="BoardMargin" type="MarginContainer" parent="MarginContainer/RootVBox/ContentHBox/BoardPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="BoardVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/BoardPanel/BoardMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="GridHeader" type="Label" parent="MarginContainer/RootVBox/ContentHBox/BoardPanel/BoardMargin/BoardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "TACTICAL SECTOR GRID (5x5)"
+horizontal_alignment = 1
+
+[node name="HexBoard" parent="MarginContainer/RootVBox/ContentHBox/BoardPanel/BoardMargin/BoardVBox" instance=ExtResource("5_hex_board")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="LegendLabel" type="Label" parent="MarginContainer/RootVBox/ContentHBox/BoardPanel/BoardMargin/BoardVBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.686275, 0.796078, 0.921569, 1)
+theme_override_font_sizes/font_size = 11
+text = "Fog: ?  |  Revealed: TERRAIN / GUARD / TECH / CONTACT / LOOT / OBJ  |  Cleared: OK"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RightPanel" type="PanelContainer" parent="MarginContainer/RootVBox/ContentHBox"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RightMargin" type="MarginContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="RightVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ChallengeCard" type="PanelContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="ChallengeMargin" type="MarginContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="ChallengeOuterVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ChallengeTopHBox" type="HBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ChallengeSituationButton" type="Button" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox"]
+custom_minimum_size = Vector2(108, 108)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+flat = false
+
+[node name="ChallengePortrait" type="TextureRect" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeSituationButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ExpandBadge" type="PanelContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeSituationButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -78.0
+offset_top = -24.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="ExpandLabel" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeSituationButton/ExpandBadge"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0, 0.90, 1, 1)
+theme_override_font_sizes/font_size = 11
+text = "⤢ Comic"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChallengeInfoVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="ChallengeHeaderHBox" type="HBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeInfoVBox"]
+layout_mode = 2
+
+[node name="ChallengeTitle" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeInfoVBox/ChallengeHeaderHBox"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Select a Revealed Tile"
+autowrap_mode = 3
+
+[node name="ChallengeBadge" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeInfoVBox/ChallengeHeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "NO TARGET"
+
+[node name="ChallengeDesc" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox/ChallengeTopHBox/ChallengeInfoVBox"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.847059, 0.901961, 0.980392, 1)
+theme_override_font_sizes/font_size = 13
+text = "Click a bright revealed tile to view its challenge."
+autowrap_mode = 3
+
+[node name="ChallengePenalty" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/ChallengeCard/ChallengeMargin/ChallengeOuterVBox"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.72549, 0.54902, 1)
+theme_override_font_sizes/font_size = 12
+text = "Fail Penalty: -"
+autowrap_mode = 3
+
+[node name="SquadSkillsHeader" type="Label" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "SQUAD ACTIONS"
+
+[node name="SquadSkillsScroll" type="ScrollContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="SquadSkillsContainer" type="VBoxContainer" parent="MarginContainer/RootVBox/ContentHBox/RightPanel/RightMargin/RightVBox/SquadSkillsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="LogPanel" type="PanelContainer" parent="MarginContainer/RootVBox"]
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="LogMargin" type="MarginContainer" parent="MarginContainer/RootVBox/LogPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 6
+
+[node name="LogVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/LogPanel/LogMargin"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="LogHeader" type="Label" parent="MarginContainer/RootVBox/LogPanel/LogMargin/LogVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 11
+text = "MISSION ACTION LOG"
+
+[node name="ActionLog" type="RichTextLabel" parent="MarginContainer/RootVBox/LogPanel/LogMargin/LogVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+scroll_following = true
+
+[node name="FloatingPopupLayer" parent="." instance=ExtResource("3_popup_layer")]
+layout_mode = 1
+
+[node name="ScreenShaker" type="Node" parent="."]
+script = ExtResource("4_shaker")
+
+[node name="ChallengeComicModal" parent="." instance=ExtResource("6_comic_modal")]
+visible = false
+layout_mode = 1
+
+[node name="PostMissionScreen" parent="." instance=ExtResource("2_post_mission")]
+visible = false
+layout_mode = 1

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "description": "Final polish batch: 2 comic panel fixes (soldier_ko, objective_success).",
+  "jobs": [
+    {
+      "id": "comic_soldier_ko",
+      "profile": "comic_panel",
+      "output": "assets/comics/soldier_ko.png",
+      "seed": 6201,
+      "prompt": "kid-friendly cartoon sci-fi comic panel of a dizzy armored red (#E63946) Star Squad trooper slumped sitting down on alien floor tiles holding their helmet while golden cartoon stars and spirals spin above their head, dramatic comic action lines"
+    },
+    {
+      "id": "comic_objective_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/objective_success.png",
+      "seed": 6202,
+      "prompt": "dynamic heroic cartoon sci-fi comic panel of two cheerful Star Squad heroes standing side by side pumping one fist in victory in front of a glowing blue deactivated alien crystal tower with golden starburst rays, clean anatomy"
+    }
+  ]
+}

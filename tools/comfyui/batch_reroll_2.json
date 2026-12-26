@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "description": "Optional re-roll fixes for emp_arc_emitter.png (no clipped beam) and overload_exo_rig.png (no stray mark).",
+  "jobs": [
+    {
+      "id": "gear_emp_arc_emitter",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/emp_arc_emitter.png",
+      "seed": 7001,
+      "prompt": "flat-lay side profile of a single compact cobalt-blue (#3A86FF) and copper sci-fi stun coil blaster with short twin tuning-fork prongs and tiny crackling cyan (#00D4FF) and yellow (#FFD166) sparks strictly between the prongs, fully centered with wide white margin on all four sides, no long beam",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    },
+    {
+      "id": "gear_overload_exo_rig",
+      "profile": "icon_skill",
+      "output": "assets/icons/gear/overload_exo_rig.png",
+      "seed": 7002,
+      "prompt": "chunky hexagonal cyan (#00D4FF) and bright yellow (#FFD166) high-voltage lightning bolt shield emblem with glowing electric blue border and dark-slate (#2B3A4E) steel rivets, centered cleanly on spotless plain white background with zero marks or symbols outside the shield",
+      "negative": "human, person, boy, girl, kid, soldier, character, robot, mech, legs, arms, hands, face, head, helmet, portrait, text, letters, words, watermark, signature, logo, artist mark, copyright symbol, initials, stamp, scenery, landscape, sky, ground, trees"
+    }
+  ]
+}

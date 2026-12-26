@@ -1,0 +1,199 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/base/soldiers_screen.gd" id="1_soldiers"]
+[ext_resource type="PackedScene" path="res://scenes/ui/management_nav_bar.tscn" id="2_nav"]
+[ext_resource type="Script" path="res://scripts/ui/inventory_drop_tray.gd" id="3_tray"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tray"]
+bg_color = Color(0.0470588, 0.0941176, 0.160784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.42)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="SoldiersScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_soldiers")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NavBar" parent="OuterMargin/RootVBox" instance=ExtResource("2_nav")]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="OuterMargin/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="MiddleHBox" type="HBoxContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.2
+theme_override_constants/separation = 10
+
+[node name="DossierPanel" type="PanelContainer" parent="OuterMargin/RootVBox/MiddleHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.6
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="DossierMargin" type="MarginContainer" parent="OuterMargin/RootVBox/MiddleHBox/DossierPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="DossierScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/MiddleHBox/DossierPanel/DossierMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="DossierVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MiddleHBox/DossierPanel/DossierMargin/DossierScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="RosterPanel" type="PanelContainer" parent="OuterMargin/RootVBox/MiddleHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RosterMargin" type="MarginContainer" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="RosterVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RosterHeader" type="Label" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "SOLDIERS"
+
+[node name="RosterScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="RosterList" type="VBoxContainer" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox/RosterScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="RecruitBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RecruitRoleOption" type="OptionButton" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox/RecruitBox"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="RecruitButton" type="Button" parent="OuterMargin/RootVBox/MiddleHBox/RosterPanel/RosterMargin/RosterVBox/RecruitBox"]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+text = "Recruit Soldier"
+
+[node name="InventoryTray" type="PanelContainer" parent="OuterMargin/RootVBox"]
+custom_minimum_size = Vector2(0, 162)
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_tray")
+script = ExtResource("3_tray")
+
+[node name="TrayMargin" type="MarginContainer" parent="OuterMargin/RootVBox/InventoryTray"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="TrayVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TrayHeaderHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TrayHeader" type="Label" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox/TrayHeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "SHARED STORAGE"
+
+[node name="FilterHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox/TrayHeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TrayHint" type="Label" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox/TrayHeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 2
+theme_override_colors/font_color = Color(0.62, 0.76, 0.92, 1)
+theme_override_font_sizes/font_size = 11
+text = ""
+
+[node name="TrayScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 0
+
+[node name="TrayItemsHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/InventoryTray/TrayMargin/TrayVBox/TrayScroll"]
+layout_mode = 2
+theme_override_constants/separation = 8

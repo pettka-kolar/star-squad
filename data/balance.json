@@ -1,0 +1,83 @@
+{
+  "$schema": "./schemas/balance.schema.json",
+  "schema_version": "1.0.0",
+  "gdd_version": "1.3",
+  "victory_meters": {
+    "alien_war_exhaustion_target": 680,
+    "exhaustion_reveal_pct": 30,
+    "diplomatic_trust_target": 580,
+    "peace_summit_trust_pct": 80,
+    "mission_exhaustion_cap_standard": 19,
+    "mission_exhaustion_cap_outpost": 45,
+    "mission_trust_cap_standard": 19,
+    "mission_trust_cap_outpost": 35,
+    "cycle_morale_recovery_when_quiet": 2
+  },
+  "alien_control": {
+    "max": 100,
+    "goal_penalties": {
+      "scout": 4,
+      "propaganda": 7,
+      "ignored_landed_ufo": 5,
+      "ignored_city_crisis": 11,
+      "active_alien_outpost_per_cycle": 6,
+      "mission_retreat_or_ko_penalty": 5,
+      "passive_cycle_pressure_per_tier": 2
+    },
+    "mission_win_relief": {
+      "crashed_ufo": -2,
+      "landed_ufo": -3,
+      "city_crisis": -6,
+      "alien_outpost": -10
+    }
+  },
+  "economy": {
+    "funding_cycle_interval_hours": 168,
+    "base_continental_payout": 580,
+    "base_upkeep": 70,
+    "fighter_upkeep": 35,
+    "staff_upkeep": 10,
+    "facility_upkeep": 15,
+    "soldier_upkeep": 10
+  },
+  "special_mission_grids": {
+    "alien_outpost": 7,
+    "peace_summit": 7,
+    "mothership_finale": 8
+  },
+  "tactics": {
+    "prominent_counter_bonus": 15,
+    "interception_prominent_bonus": 15,
+    "consumable_chance_bonus": 6
+  },
+  "difficulties": {
+    "cadet": {
+      "challenge_diff_mod": 0,
+      "interception_diff_mod": 0,
+      "ufo_spawn_interval_hours": 44,
+      "funding_multiplier": 1.15,
+      "alien_control_gain_multiplier": 0.85
+    },
+    "commander": {
+      "challenge_diff_mod": 10,
+      "interception_diff_mod": 8,
+      "ufo_spawn_interval_hours": 36,
+      "funding_multiplier": 1.0,
+      "alien_control_gain_multiplier": 1.0
+    },
+    "hero": {
+      "challenge_diff_mod": 20,
+      "interception_diff_mod": 16,
+      "ufo_spawn_interval_hours": 30,
+      "funding_multiplier": 0.9,
+      "alien_control_gain_multiplier": 1.15
+    },
+    "legend": {
+      "challenge_diff_mod": 30,
+      "interception_diff_mod": 24,
+      "ufo_spawn_interval_hours": 24,
+      "funding_multiplier": 0.8,
+      "alien_control_gain_multiplier": 1.3
+    }
+  }
+}

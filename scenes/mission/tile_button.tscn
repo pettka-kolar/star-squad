@@ -1,0 +1,77 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/mission/tile_button.gd" id="1_tile_button"]
+
+[node name="TileButton" type="Button"]
+custom_minimum_size = Vector2(98, 78)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_tile_button")
+
+[node name="ArtMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="TileArt" type="TextureRect" parent="ArtMargin"]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="OverlayMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 4
+
+[node name="OverlayVBox" type="VBoxContainer" parent="OverlayMargin"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TopRow" type="HBoxContainer" parent="OverlayMargin/OverlayVBox"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="StatusBadge" type="Label" parent="OverlayMargin/OverlayVBox/TopRow"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+text = "OBJ"
+
+[node name="Spacer" type="Control" parent="OverlayMargin/OverlayVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="FallbackLabel" type="Label" parent="OverlayMargin/OverlayVBox"]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 13
+text = "?"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AnalyzedBadge" type="Label" parent="OverlayMargin/OverlayVBox"]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+text = "+10%"
+horizontal_alignment = 2

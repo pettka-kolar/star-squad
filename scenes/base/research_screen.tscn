@@ -1,0 +1,148 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/base/research_screen.gd" id="1_res"]
+[ext_resource type="PackedScene" path="res://scenes/ui/management_nav_bar.tscn" id="2_nav"]
+[ext_resource type="PackedScene" path="res://scenes/base/new_research_modal.tscn" id="3_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="ResearchScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_res")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NavBar" parent="OuterMargin/RootVBox" instance=ExtResource("2_nav")]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="OuterMargin/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="BodyHBox" type="HBoxContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="LeftPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.15
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="LeftMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="LeftVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LabHeaderHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderTitle" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox/LabHeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "RESEARCH LAB"
+
+[node name="SciSummaryLabel" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox/LabHeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+
+[node name="HireSciButton" type="Button" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox/LabHeaderHBox"]
+custom_minimum_size = Vector2(160, 36)
+layout_mode = 2
+text = "Hire Scientist"
+
+[node name="NewResearchButton" type="Button" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox/LabHeaderHBox"]
+custom_minimum_size = Vector2(170, 36)
+layout_mode = 2
+text = "+ New Research"
+
+[node name="ProjectsScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ProjectsVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftVBox/ProjectsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="RightPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+custom_minimum_size = Vector2(390, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RightMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="RightScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="RightVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="NewResearchModal" parent="." instance=ExtResource("3_modal")]
+visible = false
+layout_mode = 1

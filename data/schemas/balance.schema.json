@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-star-squad.local/schemas/balance.schema.json",
+  "title": "Project Star Squad - Campaign Pacing & Balance Schema",
+  "description": "Centralized campaign pacing, victory meter targets, per-mission caps, Alien Control tuning, economy, and difficulty tiers (GDD v1.3).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "gdd_version",
+    "victory_meters",
+    "alien_control",
+    "economy",
+    "special_mission_grids",
+    "tactics",
+    "difficulties"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "gdd_version": { "type": "string" },
+    "victory_meters": {
+      "type": "object",
+      "required": [
+        "alien_war_exhaustion_target",
+        "exhaustion_reveal_pct",
+        "diplomatic_trust_target",
+        "peace_summit_trust_pct",
+        "mission_exhaustion_cap_standard",
+        "mission_exhaustion_cap_outpost",
+        "mission_trust_cap_standard",
+        "mission_trust_cap_outpost",
+        "cycle_morale_recovery_when_quiet"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "alien_war_exhaustion_target": { "type": "integer", "minimum": 100 },
+        "exhaustion_reveal_pct": { "type": "integer", "minimum": 1, "maximum": 99 },
+        "diplomatic_trust_target": { "type": "integer", "minimum": 100 },
+        "peace_summit_trust_pct": { "type": "integer", "minimum": 50, "maximum": 100 },
+        "mission_exhaustion_cap_standard": { "type": "integer", "minimum": 1 },
+        "mission_exhaustion_cap_outpost": { "type": "integer", "minimum": 1 },
+        "mission_trust_cap_standard": { "type": "integer", "minimum": 1 },
+        "mission_trust_cap_outpost": { "type": "integer", "minimum": 1 },
+        "cycle_morale_recovery_when_quiet": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "alien_control": {
+      "type": "object",
+      "required": [
+        "max",
+        "goal_penalties",
+        "mission_win_relief"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "max": { "type": "integer", "minimum": 50 },
+        "goal_penalties": {
+          "type": "object",
+          "required": [
+            "scout",
+            "propaganda",
+            "ignored_landed_ufo",
+            "ignored_city_crisis",
+            "active_alien_outpost_per_cycle",
+            "mission_retreat_or_ko_penalty",
+            "passive_cycle_pressure_per_tier"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "scout": { "type": "integer", "minimum": 0 },
+            "propaganda": { "type": "integer", "minimum": 0 },
+            "ignored_landed_ufo": { "type": "integer", "minimum": 0 },
+            "ignored_city_crisis": { "type": "integer", "minimum": 0 },
+            "active_alien_outpost_per_cycle": { "type": "integer", "minimum": 0 },
+            "mission_retreat_or_ko_penalty": { "type": "integer", "minimum": 0 },
+            "passive_cycle_pressure_per_tier": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "mission_win_relief": {
+          "type": "object",
+          "required": [
+            "crashed_ufo",
+            "landed_ufo",
+            "city_crisis",
+            "alien_outpost"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "crashed_ufo": { "type": "integer", "maximum": 0 },
+            "landed_ufo": { "type": "integer", "maximum": 0 },
+            "city_crisis": { "type": "integer", "maximum": 0 },
+            "alien_outpost": { "type": "integer", "maximum": 0 }
+          }
+        }
+      }
+    },
+    "economy": {
+      "type": "object",
+      "required": [
+        "funding_cycle_interval_hours",
+        "base_continental_payout",
+        "base_upkeep",
+        "fighter_upkeep",
+        "staff_upkeep",
+        "facility_upkeep",
+        "soldier_upkeep"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "funding_cycle_interval_hours": { "type": "number", "minimum": 24 },
+        "base_continental_payout": { "type": "integer", "minimum": 100 },
+        "base_upkeep": { "type": "integer", "minimum": 0 },
+        "fighter_upkeep": { "type": "integer", "minimum": 0 },
+        "staff_upkeep": { "type": "integer", "minimum": 0 },
+        "facility_upkeep": { "type": "integer", "minimum": 0 },
+        "soldier_upkeep": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "special_mission_grids": {
+      "type": "object",
+      "required": [
+        "alien_outpost",
+        "peace_summit",
+        "mothership_finale"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "alien_outpost": { "type": "integer", "minimum": 5, "maximum": 8 },
+        "peace_summit": { "type": "integer", "minimum": 5, "maximum": 8 },
+        "mothership_finale": { "type": "integer", "minimum": 5, "maximum": 8 }
+      }
+    },
+    "tactics": {
+      "type": "object",
+      "required": [
+        "prominent_counter_bonus",
+        "interception_prominent_bonus",
+        "consumable_chance_bonus"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "prominent_counter_bonus": { "type": "integer", "minimum": 5, "maximum": 30 },
+        "interception_prominent_bonus": { "type": "integer", "minimum": 5, "maximum": 30 },
+        "consumable_chance_bonus": { "type": "integer", "minimum": 0, "maximum": 20 }
+      }
+    },
+    "difficulties": {
+      "type": "object",
+      "required": ["cadet", "commander", "hero", "legend"],
+      "additionalProperties": false,
+      "properties": {
+        "cadet": { "$ref": "#/$defs/difficulty_entry" },
+        "commander": { "$ref": "#/$defs/difficulty_entry" },
+        "hero": { "$ref": "#/$defs/difficulty_entry" },
+        "legend": { "$ref": "#/$defs/difficulty_entry" }
+      }
+    }
+  },
+  "$defs": {
+    "difficulty_entry": {
+      "type": "object",
+      "required": [
+        "challenge_diff_mod",
+        "interception_diff_mod",
+        "ufo_spawn_interval_hours",
+        "funding_multiplier",
+        "alien_control_gain_multiplier"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "challenge_diff_mod": { "type": "integer" },
+        "interception_diff_mod": { "type": "integer" },
+        "ufo_spawn_interval_hours": { "type": "number", "minimum": 6 },
+        "funding_multiplier": { "type": "number", "exclusiveMinimum": 0 },
+        "alien_control_gain_multiplier": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

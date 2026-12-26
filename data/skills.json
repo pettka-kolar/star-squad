@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/skills.schema.json",
   "schema_version": "1.0.0",
-  "gdd_version": "1.1",
+  "gdd_version": "1.4",
   "roles": [
     {
       "id": "assault",
@@ -56,7 +56,7 @@
         "brawn": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "breach",
         "heavy",
@@ -66,7 +66,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "breach",
+        "heavy",
+        "combat"
+      ]
     },
     {
       "id": "blitz_rush",
@@ -84,7 +92,7 @@
         "reflex": 5
       },
       "xp_cost": 55,
-      "skill_bonus": 12,
+      "skill_bonus": 8,
       "action_tags": [
         "blitz",
         "combat",
@@ -94,7 +102,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 1,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "blitz",
+        "combat",
+        "agile"
+      ]
     },
     {
       "id": "plasma_grenade",
@@ -111,7 +127,7 @@
         "brawn": 10
       },
       "xp_cost": 120,
-      "skill_bonus": 25,
+      "skill_bonus": 24,
       "action_tags": [
         "explosive",
         "breach",
@@ -126,7 +142,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 2,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "explosive",
+        "breach",
+        "heavy"
+      ]
     },
     {
       "id": "breach_charge",
@@ -145,7 +169,7 @@
         "tech": 6
       },
       "xp_cost": 110,
-      "skill_bonus": 22,
+      "skill_bonus": 23,
       "action_tags": [
         "breach",
         "explosive",
@@ -159,7 +183,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 2,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "breach",
+        "explosive",
+        "sabotage"
+      ]
     },
     {
       "id": "cryo_slam",
@@ -178,12 +210,13 @@
         "reflex": 10
       },
       "xp_cost": 220,
-      "skill_bonus": 30,
+      "skill_bonus": 28,
       "action_tags": [
         "blitz",
         "non_lethal",
         "disrupt",
-        "heavy"
+        "heavy",
+        "cryo"
       ],
       "consumable": {
         "consumable_id": "freeze_cell",
@@ -193,7 +226,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 3,
         "diplomatic_trust": 1
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "cryo",
+        "heavy",
+        "disrupt"
+      ]
     },
     {
       "id": "pinpoint_shot",
@@ -210,7 +251,7 @@
         "aim": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "precision",
         "combat",
@@ -220,7 +261,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [
+        "snipe",
+        "precision",
+        "combat"
+      ]
     },
     {
       "id": "acrobatic_vault",
@@ -238,7 +287,7 @@
         "reflex": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "agile",
         "bypass",
@@ -248,7 +297,14 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [
+        "agile",
+        "bypass"
+      ]
     },
     {
       "id": "snap_ambush",
@@ -277,7 +333,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 1,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "advanced",
+      "role_affinity": "sniper",
+      "cooldown": 2,
+      "counter_tags": [
+        "snipe",
+        "agile",
+        "precision"
+      ]
     },
     {
       "id": "flash_dash",
@@ -310,7 +374,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 1,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [
+        "agile",
+        "bypass",
+        "disrupt"
+      ]
     },
     {
       "id": "star_lance_shot",
@@ -327,7 +399,7 @@
         "aim": 15
       },
       "xp_cost": 230,
-      "skill_bonus": 32,
+      "skill_bonus": 29,
       "action_tags": [
         "precision",
         "snipe",
@@ -342,7 +414,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 3,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [
+        "snipe",
+        "precision",
+        "heavy"
+      ]
     },
     {
       "id": "quick_hack",
@@ -359,7 +439,7 @@
         "tech": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "hack",
         "non_lethal",
@@ -369,7 +449,14 @@
       "victory_path_bonus": {
         "alien_exhaustion": 1,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [
+        "hack",
+        "sabotage"
+      ]
     },
     {
       "id": "tactical_scan",
@@ -387,7 +474,7 @@
         "tactics": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "recon",
         "bypass",
@@ -398,7 +485,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [
+        "recon",
+        "tactical",
+        "bypass"
+      ]
     },
     {
       "id": "signal_scramble",
@@ -427,7 +522,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 4,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "advanced",
+      "role_affinity": "tech",
+      "cooldown": 2,
+      "counter_tags": [
+        "disrupt",
+        "hack",
+        "emp"
+      ]
     },
     {
       "id": "emp_charge",
@@ -460,7 +563,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 4,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [
+        "emp",
+        "disrupt",
+        "sabotage"
+      ]
     },
     {
       "id": "master_override",
@@ -478,7 +589,7 @@
         "tactics": 10
       },
       "xp_cost": 225,
-      "skill_bonus": 32,
+      "skill_bonus": 29,
       "action_tags": [
         "hack",
         "sabotage",
@@ -493,7 +604,16 @@
       "victory_path_bonus": {
         "alien_exhaustion": 6,
         "diplomatic_trust": 0
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [
+        "hack",
+        "emp",
+        "sabotage",
+        "decode"
+      ]
     },
     {
       "id": "friendly_wave",
@@ -510,7 +630,7 @@
         "charm": 4
       },
       "xp_cost": 40,
-      "skill_bonus": 10,
+      "skill_bonus": 7,
       "action_tags": [
         "parley",
         "diplomacy",
@@ -520,7 +640,14 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 3
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [
+        "parley",
+        "diplomacy"
+      ]
     },
     {
       "id": "bold_bluff",
@@ -538,7 +665,7 @@
         "tactics": 5
       },
       "xp_cost": 60,
-      "skill_bonus": 13,
+      "skill_bonus": 9,
       "action_tags": [
         "parley",
         "tactical",
@@ -549,7 +676,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 3,
         "diplomatic_trust": 1
-      }
+      },
+      "skill_tier": "basic",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [
+        "parley",
+        "tactical",
+        "disrupt"
+      ]
     },
     {
       "id": "warning_shot",
@@ -568,7 +703,7 @@
         "charm": 8
       },
       "xp_cost": 110,
-      "skill_bonus": 17,
+      "skill_bonus": 16,
       "action_tags": [
         "parley",
         "precision",
@@ -579,7 +714,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 3,
         "diplomatic_trust": 2
-      }
+      },
+      "skill_tier": "advanced",
+      "role_affinity": "envoy",
+      "cooldown": 2,
+      "counter_tags": [
+        "parley",
+        "precision",
+        "disrupt"
+      ]
     },
     {
       "id": "translator_pulse",
@@ -598,7 +741,7 @@
         "tech": 6
       },
       "xp_cost": 125,
-      "skill_bonus": 26,
+      "skill_bonus": 25,
       "action_tags": [
         "parley",
         "decode",
@@ -613,7 +756,15 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 6
-      }
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [
+        "decode",
+        "parley",
+        "diplomacy"
+      ]
     },
     {
       "id": "peace_holo_gift",
@@ -631,7 +782,7 @@
         "tactics": 10
       },
       "xp_cost": 225,
-      "skill_bonus": 32,
+      "skill_bonus": 29,
       "action_tags": [
         "parley",
         "diplomacy",
@@ -646,6 +797,549 @@
       "victory_path_bonus": {
         "alien_exhaustion": 0,
         "diplomatic_trust": 10
+      },
+      "skill_tier": "consumable",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [
+        "parley",
+        "diplomacy",
+        "decode"
+      ]
+    },
+    {
+      "id": "thunder_charge",
+      "name": "Thunder Charge",
+      "description": "Unleash a booming shockwave shoulder-bash that cracks alien shields and scatters patrols.",
+      "tier": "advanced",
+      "skill_tier": "advanced",
+      "role_affinity": "assault",
+      "cooldown": 2,
+      "counter_tags": [
+        "breach",
+        "heavy",
+        "blitz"
+      ],
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "brawn": 9,
+        "reflex": 7
+      },
+      "xp_cost": 105,
+      "skill_bonus": 17,
+      "action_tags": [
+        "breach",
+        "heavy",
+        "blitz",
+        "combat"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 2,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "killzone_focus",
+      "name": "Killzone Focus",
+      "description": "Lock onto every blinking weak spot in view for a razor-precise high-power finisher.",
+      "tier": "advanced",
+      "skill_tier": "advanced",
+      "role_affinity": "sniper",
+      "cooldown": 3,
+      "counter_tags": [
+        "snipe",
+        "precision",
+        "heavy"
+      ],
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "aim": 11,
+        "tactics": 7
+      },
+      "xp_cost": 140,
+      "skill_bonus": 20,
+      "action_tags": [
+        "snipe",
+        "precision",
+        "combat",
+        "tactical"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 2,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "arc_overload",
+      "name": "Arc Overload",
+      "description": "Pulse a cascading electromagnetic arc through alien relays, turrets, and encrypted vaults.",
+      "tier": "advanced",
+      "skill_tier": "advanced",
+      "role_affinity": "tech",
+      "cooldown": 3,
+      "counter_tags": [
+        "emp",
+        "hack",
+        "decode"
+      ],
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "tech": 11,
+        "tactics": 7
+      },
+      "xp_cost": 140,
+      "skill_bonus": 19,
+      "action_tags": [
+        "emp",
+        "hack",
+        "disrupt",
+        "sabotage"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "diplomatic_truce",
+      "name": "Diplomatic Truce",
+      "description": "Deliver an inspiring universal ceasefire call that persuades stubborn officers to stand down.",
+      "tier": "advanced",
+      "skill_tier": "advanced",
+      "role_affinity": "envoy",
+      "cooldown": 3,
+      "counter_tags": [
+        "parley",
+        "diplomacy",
+        "decode"
+      ],
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "charm": 11,
+        "tactics": 7
+      },
+      "xp_cost": 140,
+      "skill_bonus": 19,
+      "action_tags": [
+        "parley",
+        "diplomacy",
+        "tactical",
+        "non_lethal"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 5
+      }
+    },
+    {
+      "id": "vanguard_cover",
+      "name": "Vanguard Cover",
+      "description": "Passive: While active, reduces fail HP damage taken by other squadmates by 1 (min 1).",
+      "tier": "basic",
+      "skill_tier": "passive",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "brawn": 6
+      },
+      "xp_cost": 80,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "fail_damage_reduction": 1
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "breach_momentum",
+      "name": "Breach Momentum",
+      "description": "Passive: When this hero clears a hex, the next attempt by an ally gains +8% success chance.",
+      "tier": "advanced",
+      "skill_tier": "passive",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "brawn": 8,
+        "reflex": 6
+      },
+      "xp_cost": 110,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "next_ally_chance_on_clear": 8
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "overwatch_spotter",
+      "name": "Overwatch Spotter",
+      "description": "Passive: While active, grants other squadmates +6% success chance on combat and agility approaches.",
+      "tier": "basic",
+      "skill_tier": "passive",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "aim": 6
+      },
+      "xp_cost": 80,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "chance_bonus": 6,
+        "applies_to_approaches": [
+          "combat",
+          "agility"
+        ]
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "weakpoint_callouts",
+      "name": "Weakpoint Callouts",
+      "description": "Passive: Upgrades the squad's Analyzed retry bonus from +10% to +15% on failed hexes.",
+      "tier": "advanced",
+      "skill_tier": "passive",
+      "role_affinity": "sniper",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "sniper"
+      ],
+      "primary_attribute": "aim",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "aim": 8,
+        "tactics": 6
+      },
+      "xp_cost": 110,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "all_soldiers",
+        "analyzed_retry_bonus_add": 5
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "tactical_uplink",
+      "name": "Tactical Uplink",
+      "description": "Passive: While active, grants other squadmates +6% success chance on tech challenges and Objective hexes.",
+      "tier": "basic",
+      "skill_tier": "passive",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "tech": 6
+      },
+      "xp_cost": 80,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "chance_bonus": 6,
+        "applies_to_approaches": [
+          "tech"
+        ],
+        "applies_to_tile_types": [
+          "objective"
+        ]
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "field_capacitors",
+      "name": "Field Capacitors",
+      "description": "Passive: Reduces an ally's first fail damage each mission by 2 (min 1) and cuts ally cooldowns by an extra 1 on clear.",
+      "tier": "advanced",
+      "skill_tier": "passive",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "tech"
+      ],
+      "primary_attribute": "tech",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "tech": 8,
+        "tactics": 6
+      },
+      "xp_cost": 115,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "first_ally_fail_reduction": 2,
+        "cooldown_reduction_on_clear": 1
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "inspiring_comms",
+      "name": "Inspiring Comms",
+      "description": "Passive: While active, all other squadmates gain +5% success chance on every challenge.",
+      "tier": "basic",
+      "skill_tier": "passive",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": null,
+      "scaling_mode": "primary_only",
+      "attribute_requirements": {
+        "charm": 6
+      },
+      "xp_cost": 80,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "chance_bonus": 5
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "calm_under_fire",
+      "name": "Calm Under Fire",
+      "description": "Passive: While active, reduces fail HP damage by 1 (min 1) on diplomacy approaches, Contact Zones, and Objectives.",
+      "tier": "advanced",
+      "skill_tier": "passive",
+      "role_affinity": "envoy",
+      "cooldown": 0,
+      "counter_tags": [],
+      "suggested_roles": [
+        "envoy"
+      ],
+      "primary_attribute": "charm",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "average_pair",
+      "attribute_requirements": {
+        "charm": 8,
+        "tactics": 6
+      },
+      "xp_cost": 110,
+      "skill_bonus": 0,
+      "action_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "target": "other_soldiers",
+        "fail_damage_reduction": 1,
+        "applies_to_approaches": [
+          "diplomacy"
+        ],
+        "applies_to_tile_types": [
+          "contact_zone",
+          "objective"
+        ]
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 0,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "concussion_grenade",
+      "name": "Concussion Grenade",
+      "description": "Toss a chunky Earth-issue flash-thumper to crack early barricades and rattle alien patrols. No cooldown; uses 1 charge.",
+      "tier": "basic",
+      "skill_tier": "consumable",
+      "role_affinity": "assault",
+      "cooldown": 0,
+      "counter_tags": [
+        "explosive",
+        "breach"
+      ],
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "brawn": 4
+      },
+      "xp_cost": 60,
+      "skill_bonus": 21,
+      "action_tags": [
+        "explosive",
+        "breach",
+        "combat"
+      ],
+      "consumable": {
+        "consumable_id": "starter_concussion_grenade",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 2,
+        "diplomatic_trust": 0
+      }
+    },
+    {
+      "id": "holo_decoy",
+      "name": "Holo-Decoy Puff",
+      "description": "Pop a bubbly cartoon smoke decoy to slip past drones or calm nervous alien guards. No cooldown; uses 1 charge.",
+      "tier": "basic",
+      "skill_tier": "consumable",
+      "role_affinity": "tech",
+      "cooldown": 0,
+      "counter_tags": [
+        "disrupt",
+        "bypass",
+        "recon"
+      ],
+      "suggested_roles": [
+        "tech",
+        "envoy"
+      ],
+      "primary_attribute": "tactics",
+      "secondary_attribute": "reflex",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "tactics": 4
+      },
+      "xp_cost": 60,
+      "skill_bonus": 21,
+      "action_tags": [
+        "tactical",
+        "bypass",
+        "disrupt",
+        "agile"
+      ],
+      "consumable": {
+        "consumable_id": "starter_smoke_decoy",
+        "max_charges_per_mission": 3,
+        "consume_on_attempt": true
+      },
+      "victory_path_bonus": {
+        "alien_exhaustion": 1,
+        "diplomatic_trust": 2
+      }
+    },
+    {
+      "id": "seismic_slam",
+      "name": "Seismic Slam",
+      "description": "Shockwave power-smash that cracks heavy armor and freezes enemy timing systems. Cooldown: 3 hexes.",
+      "tier": "advanced",
+      "skill_tier": "advanced",
+      "role_affinity": "assault",
+      "cooldown": 3,
+      "counter_tags": [
+        "breach",
+        "heavy",
+        "cryo"
+      ],
+      "suggested_roles": [
+        "assault"
+      ],
+      "primary_attribute": "brawn",
+      "secondary_attribute": "tactics",
+      "scaling_mode": "highest_of_pair",
+      "attribute_requirements": {
+        "brawn": 11,
+        "tactics": 6
+      },
+      "xp_cost": 140,
+      "skill_bonus": 20,
+      "action_tags": [
+        "breach",
+        "heavy",
+        "combat",
+        "tactical",
+        "cryo"
+      ],
+      "consumable": null,
+      "victory_path_bonus": {
+        "alien_exhaustion": 3,
+        "diplomatic_trust": 0
       }
     }
   ]

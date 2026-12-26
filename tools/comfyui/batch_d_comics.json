@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "description": "Batch D: Missing legacy/fallback and KO comic result panels (15) — 320x320 RGB opaque comic panels.",
+  "jobs": [
+    {
+      "id": "comic_soldier_ko",
+      "profile": "comic_panel",
+      "output": "assets/comics/soldier_ko.png",
+      "seed": 4101,
+      "prompt": "kid-friendly cartoon sci-fi comic panel of a dazed armored crimson Star Squad hero sitting on the ground with spinning golden cartoon stars and a tiny friendly holographic med-drone hovering overhead, vibrant starburst backdrop"
+    },
+    {
+      "id": "comic_combat_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/combat_success.png",
+      "seed": 4102,
+      "prompt": "dynamic cartoon sci-fi comic panel of an armored crimson-red (#E63946) Star Squad trooper blasting straight through a glowing purple alien barricade with bright cyan plasma sparks and flying cartoon debris, dramatic speed lines"
+    },
+    {
+      "id": "comic_combat_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/combat_fail.png",
+      "seed": 4103,
+      "prompt": "dynamic cartoon sci-fi comic panel of a shimmering purple alien hex-shield deflecting a bright blaster bolt in colorful sparks as a startled red-armored trooper skids backward on their heels"
+    },
+    {
+      "id": "comic_sniper_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/sniper_success.png",
+      "seed": 4104,
+      "prompt": "dynamic cartoon sci-fi comic panel of a crisp cobalt-blue (#3A86FF) laser beam striking dead-center on a surprised chrome alien hover-drone lens, popping cartoon gears and bright confetti sparks"
+    },
+    {
+      "id": "comic_sniper_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/sniper_fail.png",
+      "seed": 4105,
+      "prompt": "dynamic cartoon sci-fi comic panel of a bright blue laser shot ricocheting wildly off a shiny purple alien sentry turret as the turret spins flashing a bright red alert beam"
+    },
+    {
+      "id": "comic_agile_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/agile_success.png",
+      "seed": 4106,
+      "prompt": "dynamic cartoon sci-fi comic panel of a cobalt-blue scout performing a heroic mid-air acrobatic parkour leap right over a bubbling neon-green (#7AE582) alien slime crater and red laser tripwires with swooshing motion trails"
+    },
+    {
+      "id": "comic_agile_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/agile_fail.png",
+      "seed": 4107,
+      "prompt": "dynamic cartoon sci-fi comic panel of a goofy stumble as a sci-fi hero boot splashes into glowing neon-green (#7AE582) alien jelly with crackling cyan static sparks and surprised expression"
+    },
+    {
+      "id": "comic_tech_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/tech_success.png",
+      "seed": 4108,
+      "prompt": "dynamic cartoon sci-fi comic panel of a glowing holographic alien console flashing bright emerald green (#7AE582) as a security forcefield powers down with spinning dizzy swirls and cheerful cyan engineer"
+    },
+    {
+      "id": "comic_tech_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/tech_fail.png",
+      "seed": 4109,
+      "prompt": "dynamic cartoon sci-fi comic panel of an alien computer console short-circuiting with bright purple cartoon zap arcs and puffs of comic smoke startling a cyan-suited young engineer"
+    },
+    {
+      "id": "comic_diplomacy_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/diplomacy_success.png",
+      "seed": 4110,
+      "prompt": "dynamic cartoon sci-fi comic panel of a cheerful purple-uniformed (#9B5DE5) Star Squad diplomat exchanging glowing golden holographic peace stars and high-fives with a delighted green alien, warm rainbow musical waves"
+    },
+    {
+      "id": "comic_diplomacy_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/diplomacy_fail.png",
+      "seed": 4111,
+      "prompt": "dynamic cartoon sci-fi comic panel of a grumpy tall green alien officer crossing arms with an exaggerated cartoon frown while a purple-suited diplomat sheepishly holds a sputtering holographic translator"
+    },
+    {
+      "id": "comic_loot_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/loot_success.png",
+      "seed": 4112,
+      "prompt": "dynamic cartoon sci-fi comic panel of a futuristic alien supply pod bursting open in a dazzling golden starburst of glowing magenta (#E040FB) star crystals, cyan plasma cores, and gleaming gold coins"
+    },
+    {
+      "id": "comic_loot_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/loot_fail.png",
+      "seed": 4113,
+      "prompt": "dynamic cartoon sci-fi comic panel of a booby-trapped alien supply crate snapping shut with a comical spring-loaded cyan shockwave ring and bright cartoon sparks"
+    },
+    {
+      "id": "comic_objective_success",
+      "profile": "comic_panel",
+      "output": "assets/comics/objective_success.png",
+      "seed": 4114,
+      "prompt": "dynamic heroic cartoon sci-fi comic panel of colorful Star Squad heroes cheering triumphantly in front of a neutralized glowing alien command core with celebratory cyan and golden starburst rays"
+    },
+    {
+      "id": "comic_objective_fail",
+      "profile": "comic_panel",
+      "output": "assets/comics/objective_fail.png",
+      "seed": 4115,
+      "prompt": "dynamic cartoon sci-fi comic panel of a pulsing magenta (#E040FB) alien command core unleashing a dramatic purple shield shockwave pushing armored Star Squad heroes back into defensive stances"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "$schema": "./schemas/interceptors.schema.json",
+  "schema_version": "1.0.0",
+  "gdd_version": "1.4",
+  "interceptor_hulls": [
+    {
+      "id": "sky_dart_mk1",
+      "name": "Sky-Dart Mk.I",
+      "description": "Balanced starter Earth defense jet. Reliable, affordable to replace, and fitted with 1 upgrade pod slot.",
+      "icon": "interceptor_sky_dart",
+      "max_hp": 10,
+      "speed_multiplier": 1.0,
+      "upgrade_slots": 1,
+      "damage_reduction": 0,
+      "bonuses": {
+        "gunnery": 0,
+        "evasion": 0,
+        "systems": 0,
+        "crash_bonus": 0,
+        "exhaustion_bonus": 0
+      },
+      "unlock_tech": null
+    },
+    {
+      "id": "swift_falcon",
+      "name": "Swift-Falcon Interceptor",
+      "description": "Razor-winged high-speed hunter built to catch fast scout saucers and slip past return fire.",
+      "icon": "interceptor_swift_falcon",
+      "max_hp": 8,
+      "speed_multiplier": 1.45,
+      "upgrade_slots": 1,
+      "damage_reduction": 0,
+      "bonuses": {
+        "gunnery": 4,
+        "evasion": 12,
+        "systems": 0,
+        "crash_bonus": 6,
+        "exhaustion_bonus": 0
+      },
+      "unlock_tech": "ballistic_precision_optics"
+    },
+    {
+      "id": "titan_gunship",
+      "name": "Titan-Aegis Gunship",
+      "description": "Heavy armored twin-cannon striker engineered to shrug off alien blasts and mount 2 upgrade pods.",
+      "icon": "interceptor_titan_gunship",
+      "max_hp": 16,
+      "speed_multiplier": 0.85,
+      "upgrade_slots": 2,
+      "damage_reduction": 1,
+      "bonuses": {
+        "gunnery": 10,
+        "evasion": -4,
+        "systems": 4,
+        "crash_bonus": 0,
+        "exhaustion_bonus": 1
+      },
+      "unlock_tech": "advanced_terran_metallurgy"
+    },
+    {
+      "id": "phantom_jammer",
+      "name": "Phantom-Wave Disruptor",
+      "description": "Stealth EMP specialist that scrambles alien engines for clean crash-landings and extra war exhaustion.",
+      "icon": "interceptor_phantom_jammer",
+      "max_hp": 12,
+      "speed_multiplier": 1.25,
+      "upgrade_slots": 2,
+      "damage_reduction": 0,
+      "bonuses": {
+        "gunnery": 4,
+        "evasion": 10,
+        "systems": 14,
+        "crash_bonus": 16,
+        "exhaustion_bonus": 3
+      },
+      "unlock_tech": "optic_stealth_weave"
+    },
+    {
+      "id": "star_phoenix",
+      "name": "Star-Phoenix Vindicator",
+      "description": "Endgame alien-hybrid ace starfighter with crystal wings, armored plating, and 3 upgrade pod slots.",
+      "icon": "interceptor_star_phoenix",
+      "max_hp": 18,
+      "speed_multiplier": 1.55,
+      "upgrade_slots": 3,
+      "damage_reduction": 1,
+      "bonuses": {
+        "gunnery": 16,
+        "evasion": 12,
+        "systems": 12,
+        "crash_bonus": 12,
+        "exhaustion_bonus": 2
+      },
+      "unlock_tech": "advanced_interception_avionics"
+    }
+  ],
+  "ufo_classes": [
+    {
+      "id": "ufo_scout",
+      "name": "Scout Saucer",
+      "description": "Nimble early-invasion recon craft sweeping continents for intel and sample sites.",
+      "icon": "ufo_scout",
+      "comic_ufo_type": "scout_saucer",
+      "unlock_day": 0,
+      "unlock_missions_won": 0,
+      "interception_difficulty": 24,
+      "fail_damage": 2,
+      "speed_multiplier": 1.0,
+      "grid_size": 5,
+      "max_challenge_tier": 1,
+      "allowed_goals": [
+        "scout",
+        "harvest",
+        "propaganda"
+      ],
+      "destroy_exhaustion": 10,
+      "salvage_credits": 90,
+      "prominent_tags": [
+        "evasive_lock",
+        "rapid_fire"
+      ]
+    },
+    {
+      "id": "ufo_harvester",
+      "name": "Harvester Barge",
+      "description": "Medium armored collector craft landing on Earth to gather resources and broadcast propaganda.",
+      "icon": "ufo_harvester",
+      "comic_ufo_type": "harvester_barge",
+      "unlock_day": 6,
+      "unlock_missions_won": 4,
+      "interception_difficulty": 34,
+      "fail_damage": 3,
+      "speed_multiplier": 1.05,
+      "grid_size": 6,
+      "max_challenge_tier": 2,
+      "allowed_goals": [
+        "harvest",
+        "propaganda",
+        "scout"
+      ],
+      "destroy_exhaustion": 14,
+      "salvage_credits": 140,
+      "prominent_tags": [
+        "emp_disable",
+        "precision_strike"
+      ]
+    },
+    {
+      "id": "ufo_raider",
+      "name": "Raider Corvette",
+      "description": "Fast spiky alien assault cruiser striking cities and deploying forward outposts.",
+      "icon": "ufo_raider",
+      "comic_ufo_type": "raider_corvette",
+      "unlock_day": 14,
+      "unlock_missions_won": 10,
+      "interception_difficulty": 46,
+      "fail_damage": 4,
+      "speed_multiplier": 1.15,
+      "grid_size": 6,
+      "max_challenge_tier": 3,
+      "allowed_goals": [
+        "raid",
+        "construct_outpost",
+        "propaganda"
+      ],
+      "destroy_exhaustion": 18,
+      "salvage_credits": 200,
+      "prominent_tags": [
+        "heavy_burst",
+        "counter_jam"
+      ]
+    },
+    {
+      "id": "ufo_battleship",
+      "name": "Battleship Dreadnought",
+      "description": "Massive capital escort bristling with magenta shields and carrying elite outpost strike crews.",
+      "icon": "ufo_battleship",
+      "comic_ufo_type": "dreadnought_carrier",
+      "unlock_day": 22,
+      "unlock_missions_won": 16,
+      "interception_difficulty": 58,
+      "fail_damage": 5,
+      "speed_multiplier": 1.1,
+      "grid_size": 7,
+      "max_challenge_tier": 3,
+      "allowed_goals": [
+        "raid",
+        "construct_outpost"
+      ],
+      "destroy_exhaustion": 24,
+      "salvage_credits": 290,
+      "prominent_tags": [
+        "heavy_burst",
+        "emp_disable",
+        "precision_strike"
+      ]
+    }
+  ],
+  "pilot_skills": [
+    {
+      "id": "pilot_laser_burst",
+      "name": "Twin Laser Burst",
+      "description": "Crisp forward cannon pass targeting UFO engines and shield seams.",
+      "attribute": "gunnery",
+      "skill_tier": "basic",
+      "cooldown": 0,
+      "xp_cost": 0,
+      "starter_unlocked": true,
+      "skill_bonus": 6,
+      "crash_bonus": 8,
+      "exhaustion_bonus": 0,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "rapid_fire"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_evasive_pass",
+      "name": "Evasive Corkscrew",
+      "description": "High-G weaving strike that reduces incoming UFO return fire by 1 HP.",
+      "attribute": "evasion",
+      "skill_tier": "basic",
+      "cooldown": 0,
+      "xp_cost": 0,
+      "starter_unlocked": true,
+      "skill_bonus": 6,
+      "crash_bonus": 4,
+      "exhaustion_bonus": 0,
+      "fail_damage_reduction": 1,
+      "counter_tags": [
+        "evasive_lock"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_sensor_lock",
+      "name": "Sensor-Lock Ping",
+      "description": "Paint weak engine vents for cleaner crash-landings and extra intel.",
+      "attribute": "systems",
+      "skill_tier": "basic",
+      "cooldown": 0,
+      "xp_cost": 0,
+      "starter_unlocked": true,
+      "skill_bonus": 6,
+      "crash_bonus": 6,
+      "exhaustion_bonus": 2,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "precision_strike"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_overcharge_barrage",
+      "name": "Overcharge Barrage",
+      "description": "Superheated twin-beam volley. Cooldown: 2 passes.",
+      "attribute": "gunnery",
+      "skill_tier": "advanced",
+      "cooldown": 2,
+      "xp_cost": 90,
+      "starter_unlocked": false,
+      "skill_bonus": 16,
+      "crash_bonus": 8,
+      "exhaustion_bonus": 2,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "heavy_burst",
+        "rapid_fire"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_barrel_roll_ambush",
+      "name": "Barrel-Roll Ambush",
+      "description": "Flip straight over enemy arcs to clip thrusters while dodging damage. Cooldown: 2 passes.",
+      "attribute": "evasion",
+      "skill_tier": "advanced",
+      "cooldown": 2,
+      "xp_cost": 90,
+      "starter_unlocked": false,
+      "skill_bonus": 15,
+      "crash_bonus": 10,
+      "exhaustion_bonus": 1,
+      "fail_damage_reduction": 1,
+      "counter_tags": [
+        "evasive_lock",
+        "counter_jam"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_emp_pulse_sweep",
+      "name": "EMP Pulse Sweep",
+      "description": "Wide electromagnetic wave that stalls UFO cores for crash-landings. Cooldown: 2 passes.",
+      "attribute": "systems",
+      "skill_tier": "advanced",
+      "cooldown": 2,
+      "xp_cost": 90,
+      "starter_unlocked": false,
+      "skill_bonus": 16,
+      "crash_bonus": 12,
+      "exhaustion_bonus": 4,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "emp_disable",
+        "counter_jam"
+      ],
+      "consumable": null
+    },
+    {
+      "id": "pilot_seeker_salvo",
+      "name": "Seeker Missile Salvo",
+      "description": "Fires smart wing-mounted seeker rockets. No cooldown; consumes 1 sortie charge.",
+      "attribute": "gunnery",
+      "skill_tier": "consumable",
+      "cooldown": 0,
+      "xp_cost": 110,
+      "starter_unlocked": false,
+      "skill_bonus": 24,
+      "crash_bonus": 10,
+      "exhaustion_bonus": 2,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "heavy_burst",
+        "rapid_fire"
+      ],
+      "consumable": {
+        "consumable_id": "ordnance_seeker_missiles",
+        "max_charges_per_sortie": 3
+      }
+    },
+    {
+      "id": "pilot_disruptor_charge",
+      "name": "EMP Flare Disruptor",
+      "description": "Detonates a dazzling cyan disruptor flare to ground heavy UFOs. No cooldown; 1 sortie charge.",
+      "attribute": "systems",
+      "skill_tier": "consumable",
+      "cooldown": 0,
+      "xp_cost": 120,
+      "starter_unlocked": false,
+      "skill_bonus": 26,
+      "crash_bonus": 18,
+      "exhaustion_bonus": 5,
+      "fail_damage_reduction": 0,
+      "counter_tags": [
+        "emp_disable",
+        "counter_jam",
+        "precision_strike"
+      ],
+      "consumable": {
+        "consumable_id": "ordnance_emp_flares",
+        "max_charges_per_sortie": 3
+      }
+    },
+    {
+      "id": "pilot_wingman_sync",
+      "name": "Wingman Sync",
+      "description": "Passive: Grants +12% interception chance when another friendly interceptor targets the same UFO.",
+      "attribute": "systems",
+      "skill_tier": "passive",
+      "cooldown": 0,
+      "xp_cost": 85,
+      "starter_unlocked": false,
+      "skill_bonus": 0,
+      "crash_bonus": 0,
+      "exhaustion_bonus": 0,
+      "fail_damage_reduction": 0,
+      "counter_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "wingman_chance_bonus": 12
+      }
+    },
+    {
+      "id": "pilot_defensive_flying",
+      "name": "Defensive Flying",
+      "description": "Passive: Reduces fighter fail HP damage taken during dogfights by 1 (min 1).",
+      "attribute": "evasion",
+      "skill_tier": "passive",
+      "cooldown": 0,
+      "xp_cost": 85,
+      "starter_unlocked": false,
+      "skill_bonus": 0,
+      "crash_bonus": 0,
+      "exhaustion_bonus": 0,
+      "fail_damage_reduction": 0,
+      "counter_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "fail_damage_reduction": 1
+      }
+    },
+    {
+      "id": "pilot_precision_salvager",
+      "name": "Precision Salvager",
+      "description": "Passive: Grants +10% crash-land chance and +20% salvage Credits on UFO destruction.",
+      "attribute": "gunnery",
+      "skill_tier": "passive",
+      "cooldown": 0,
+      "xp_cost": 85,
+      "starter_unlocked": false,
+      "skill_bonus": 0,
+      "crash_bonus": 0,
+      "exhaustion_bonus": 0,
+      "fail_damage_reduction": 0,
+      "counter_tags": [],
+      "consumable": null,
+      "passive_effect": {
+        "crash_bonus": 10,
+        "salvage_credits_pct": 20
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/tech_tree.schema.json",
   "schema_version": "1.0.0",
-  "gdd_version": "1.1",
+  "gdd_version": "1.4",
   "breakthrough_formula_params": {
     "scientist_exponent": 0.7,
     "hourly_linear_factor": 0.05
@@ -250,7 +250,7 @@
       "id": "star_plasma_rifle",
       "name": "Star-Plasma Blaster",
       "category": "weapon",
-      "description": "Top-tier hybrid alien blaster granting +12% bonus to combat, breach, and precision checks.",
+      "description": "Top-tier hybrid alien blaster granting +15% bonus to combat, breach, and precision checks.",
       "work_hours": 28,
       "cost": {
         "credits": 340,
@@ -259,7 +259,7 @@
       },
       "batch_quantity": 1,
       "stats": {
-        "gear_bonus": 12,
+        "gear_bonus": 15,
         "applies_to_tags": [
           "combat",
           "precision",
@@ -317,6 +317,694 @@
       "batch_quantity": 1,
       "stats": {
         "enables_orbital_mission": true
+      }
+    },
+    {
+      "id": "synth_steelite",
+      "name": "Steelite Batch Refining",
+      "category": "material",
+      "starter_unlocked": true,
+      "description": "Refine standard Earth ore into structural Steelite girders for bases, weapons, and suits.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 80
+      },
+      "batch_quantity": 4,
+      "stats": {
+        "yields_resource": "steelite"
+      }
+    },
+    {
+      "id": "synth_volt_cells",
+      "name": "Volt-Cell Battery Press",
+      "category": "material",
+      "starter_unlocked": true,
+      "description": "Assemble fresh Earth Volt-Cells to power rifles, drones, and tactical gadgets.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 95
+      },
+      "batch_quantity": 4,
+      "stats": {
+        "yields_resource": "volt_cells"
+      }
+    },
+    {
+      "id": "synth_titan_alloy",
+      "name": "Titan-Alloy Smelting",
+      "category": "material",
+      "description": "Forge heavy Terran Titan-Alloy plates ready for top-tier armor and starcraft hulls.",
+      "work_hours": 10,
+      "cost": {
+        "credits": 160
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "yields_resource": "titan_alloy"
+      }
+    },
+    {
+      "id": "breacher_scattergun",
+      "name": "Breacher Scattergun",
+      "category": "weapon",
+      "description": "Punchy close-range Terran blaster granting +7% on breach, blitz, heavy, and combat checks.",
+      "work_hours": 14,
+      "cost": {
+        "credits": 130,
+        "steelite": 3,
+        "volt_cells": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 7,
+        "applies_to_tags": [
+          "breach",
+          "blitz",
+          "heavy",
+          "combat"
+        ]
+      }
+    },
+    {
+      "id": "rail_marksman_rifle",
+      "name": "Rail Marksman Rifle",
+      "category": "weapon",
+      "description": "High-velocity coil rifle granting +8% bonus on snipe and precision checks.",
+      "work_hours": 16,
+      "cost": {
+        "credits": 145,
+        "steelite": 3,
+        "volt_cells": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 8,
+        "applies_to_tags": [
+          "snipe",
+          "precision"
+        ]
+      }
+    },
+    {
+      "id": "cyber_hack_deck",
+      "name": "Cyber-Hack Deck",
+      "category": "weapon",
+      "description": "Wrist-mounted signal deck granting +7% on hack, EMP, sabotage, recon, and tactical checks.",
+      "work_hours": 15,
+      "cost": {
+        "credits": 140,
+        "steelite": 2,
+        "volt_cells": 4
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 7,
+        "applies_to_tags": [
+          "hack",
+          "emp",
+          "sabotage",
+          "recon",
+          "tactical"
+        ]
+      }
+    },
+    {
+      "id": "heavy_plasma_cannon",
+      "name": "Heavy Plasma Cannon",
+      "category": "weapon",
+      "description": "Hybrid plasma launcher granting +11% bonus on breach, heavy, explosive, and combat checks.",
+      "work_hours": 24,
+      "cost": {
+        "credits": 280,
+        "titan_alloy": 3,
+        "xeno_shell": 2,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 11,
+        "applies_to_tags": [
+          "breach",
+          "heavy",
+          "explosive",
+          "combat"
+        ]
+      }
+    },
+    {
+      "id": "ghost_sniper_lance",
+      "name": "Ghost Sniper Lance",
+      "category": "weapon",
+      "description": "Feather-light stealth railgun granting +11% bonus on snipe, precision, agile, and bypass checks.",
+      "work_hours": 24,
+      "cost": {
+        "credits": 280,
+        "titan_alloy": 3,
+        "xeno_shell": 2,
+        "plasma_core": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 11,
+        "applies_to_tags": [
+          "snipe",
+          "precision",
+          "agile",
+          "bypass"
+        ]
+      }
+    },
+    {
+      "id": "emp_arc_emitter",
+      "name": "EMP Arc Emitter",
+      "category": "weapon",
+      "description": "Focused coil projector granting +11% bonus on EMP, hack, disrupt, and sabotage checks.",
+      "work_hours": 24,
+      "cost": {
+        "credits": 270,
+        "titan_alloy": 2,
+        "xeno_shell": 2,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 11,
+        "applies_to_tags": [
+          "emp",
+          "hack",
+          "disrupt",
+          "sabotage"
+        ]
+      }
+    },
+    {
+      "id": "holo_envoy_staff",
+      "name": "Holo-Envoy Staff",
+      "category": "weapon",
+      "description": "Musical light-beacon staff granting +12% bonus on parley, diplomacy, decode, and non-lethal checks.",
+      "work_hours": 22,
+      "cost": {
+        "credits": 250,
+        "titan_alloy": 2,
+        "volt_cells": 3,
+        "plasma_core": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 12,
+        "applies_to_tags": [
+          "parley",
+          "diplomacy",
+          "decode",
+          "non_lethal"
+        ]
+      }
+    },
+    {
+      "id": "recon_flight_suit",
+      "name": "Recon Flight Suit",
+      "category": "armor",
+      "description": "Springy Terran jumpsuit granting +2 Max HP and +5% bonus on agile, bypass, and recon checks.",
+      "work_hours": 14,
+      "cost": {
+        "credits": 125,
+        "steelite": 3,
+        "volt_cells": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 2,
+        "fail_damage_reduction": 0,
+        "gear_bonus": 5,
+        "applies_to_tags": [
+          "agile",
+          "bypass",
+          "recon"
+        ]
+      }
+    },
+    {
+      "id": "field_ops_rig",
+      "name": "Field-Ops Utility Rig",
+      "category": "armor",
+      "description": "Gadget-packed tactical vest granting +2 Max HP and +5% bonus on hack, tactical, and EMP checks.",
+      "work_hours": 14,
+      "cost": {
+        "credits": 125,
+        "steelite": 2,
+        "volt_cells": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 2,
+        "fail_damage_reduction": 0,
+        "gear_bonus": 5,
+        "applies_to_tags": [
+          "hack",
+          "tactical",
+          "emp"
+        ]
+      }
+    },
+    {
+      "id": "titan_plate_armor",
+      "name": "Titan-Plate Heavy Armor",
+      "category": "armor",
+      "description": "Chunky cobalt plating granting +5 Max HP and -1 damage taken on failed checks.",
+      "work_hours": 18,
+      "cost": {
+        "credits": 185,
+        "titan_alloy": 4,
+        "steelite": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 5,
+        "fail_damage_reduction": 1
+      }
+    },
+    {
+      "id": "chameleon_scout_suit",
+      "name": "Chameleon Scout Suit",
+      "category": "armor",
+      "description": "Color-shifting stealth suit granting +4 Max HP, -1 fail damage, and +7% on agile, bypass, and snipe checks.",
+      "work_hours": 22,
+      "cost": {
+        "credits": 260,
+        "titan_alloy": 2,
+        "xeno_shell": 3,
+        "volt_cells": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 4,
+        "fail_damage_reduction": 1,
+        "gear_bonus": 7,
+        "applies_to_tags": [
+          "agile",
+          "bypass",
+          "snipe"
+        ]
+      }
+    },
+    {
+      "id": "overload_exo_rig",
+      "name": "Overload Exo-Rig",
+      "category": "armor",
+      "description": "Insulated cyber-armor granting +4 Max HP, -1 fail damage, and +7% on hack, EMP, disrupt, and sabotage checks.",
+      "work_hours": 22,
+      "cost": {
+        "credits": 260,
+        "titan_alloy": 2,
+        "xeno_shell": 3,
+        "plasma_core": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 4,
+        "fail_damage_reduction": 1,
+        "gear_bonus": 7,
+        "applies_to_tags": [
+          "hack",
+          "emp",
+          "disrupt",
+          "sabotage"
+        ]
+      }
+    },
+    {
+      "id": "ambassador_dress_armor",
+      "name": "Ambassador Star-Regalia",
+      "category": "armor",
+      "description": "Sparkling diplomatic cape-armor granting +3 Max HP, -1 fail damage, and +8% on parley, diplomacy, and decode checks.",
+      "work_hours": 20,
+      "cost": {
+        "credits": 240,
+        "titan_alloy": 2,
+        "xeno_shell": 2,
+        "plasma_core": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 3,
+        "fail_damage_reduction": 1,
+        "gear_bonus": 8,
+        "applies_to_tags": [
+          "parley",
+          "diplomacy",
+          "decode"
+        ]
+      }
+    },
+    {
+      "id": "xeno_carapace_juggernaut",
+      "name": "Xeno-Carapace Juggernaut",
+      "category": "armor",
+      "description": "Fortress-grade alien shell armor granting +8 Max HP and -2 damage taken on failed checks.",
+      "work_hours": 30,
+      "cost": {
+        "credits": 380,
+        "titan_alloy": 4,
+        "xeno_shell": 5,
+        "star_crystal": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 8,
+        "fail_damage_reduction": 2
+      }
+    },
+    {
+      "id": "aegis_star_mantle",
+      "name": "Aegis Star-Mantle",
+      "category": "armor",
+      "description": "Radiant crystal-woven mantle granting +6 Max HP, -2 fail damage, and +6% on non-lethal, parley, diplomacy, and tactical checks.",
+      "work_hours": 30,
+      "cost": {
+        "credits": 390,
+        "titan_alloy": 3,
+        "star_crystal": 3,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 6,
+        "fail_damage_reduction": 2,
+        "gear_bonus": 6,
+        "applies_to_tags": [
+          "non_lethal",
+          "parley",
+          "diplomacy",
+          "tactical"
+        ]
+      }
+    },
+    {
+      "id": "fighter_plasma_torpedo",
+      "name": "Plasma Nova Torpedo",
+      "category": "fighter_upgrade",
+      "description": "Upgrades Fighter Gunnery interceptions by +16% and adds +10% crash-land chance.",
+      "work_hours": 28,
+      "cost": {
+        "credits": 320,
+        "titan_alloy": 3,
+        "star_crystal": 2,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interception_gunnery_bonus": 16,
+        "interception_crash_bonus": 10
+      }
+    },
+    {
+      "id": "craft_sky_dart_mk1",
+      "name": "Sky-Dart Mk.I Jet",
+      "category": "craft",
+      "starter_unlocked": true,
+      "description": "Builds a balanced Sky-Dart Mk.I starter interceptor (10 HP, 1 pod slot) in an open Hangar.",
+      "work_hours": 20,
+      "cost": {
+        "credits": 240,
+        "steelite": 5,
+        "volt_cells": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interceptor_hull_id": "sky_dart_mk1"
+      }
+    },
+    {
+      "id": "craft_swift_falcon",
+      "name": "Swift-Falcon Interceptor",
+      "category": "craft",
+      "description": "Builds a fast Swift-Falcon light interceptor (8 HP, 1.45x speed, +12% Evasion, 1 pod slot).",
+      "work_hours": 24,
+      "cost": {
+        "credits": 320,
+        "steelite": 4,
+        "titan_alloy": 2,
+        "volt_cells": 4
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interceptor_hull_id": "swift_falcon"
+      }
+    },
+    {
+      "id": "craft_titan_gunship",
+      "name": "Titan-Aegis Gunship",
+      "category": "craft",
+      "description": "Builds an armored Titan-Aegis Gunship (16 HP, -1 hull dmg, +10% Gunnery, 2 pod slots).",
+      "work_hours": 30,
+      "cost": {
+        "credits": 420,
+        "titan_alloy": 6,
+        "steelite": 4,
+        "volt_cells": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interceptor_hull_id": "titan_gunship"
+      }
+    },
+    {
+      "id": "craft_phantom_jammer",
+      "name": "Phantom-Wave Disruptor",
+      "category": "craft",
+      "description": "Builds a stealth EMP disruptor (12 HP, +14% Systems, +16% Crash-Land, 2 pod slots).",
+      "work_hours": 32,
+      "cost": {
+        "credits": 480,
+        "titan_alloy": 4,
+        "xeno_shell": 4,
+        "plasma_core": 3
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interceptor_hull_id": "phantom_jammer"
+      }
+    },
+    {
+      "id": "craft_star_phoenix",
+      "name": "Star-Phoenix Vindicator",
+      "category": "craft",
+      "description": "Builds an endgame alien-hybrid ace fighter (18 HP, -1 hull dmg, 1.55x speed, 3 pod slots).",
+      "work_hours": 40,
+      "cost": {
+        "credits": 680,
+        "titan_alloy": 5,
+        "star_crystal": 4,
+        "plasma_core": 5
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "interceptor_hull_id": "star_phoenix"
+      }
+    },
+    {
+      "id": "ordnance_seeker_missiles",
+      "name": "Seeker Missile Pack",
+      "category": "consumable",
+      "description": "Refills 3 sortie charges of Seeker Missile Salvo for Interceptor pilots.",
+      "work_hours": 10,
+      "cost": {
+        "credits": 110,
+        "steelite": 2,
+        "volt_cells": 2
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_pilot_skill_id": "pilot_seeker_salvo",
+        "charges_granted": 3
+      }
+    },
+    {
+      "id": "ordnance_emp_flares",
+      "name": "EMP Disruptor Flare Pack",
+      "category": "consumable",
+      "description": "Refills 3 sortie charges of EMP Flare Disruptor for Interceptor pilots.",
+      "work_hours": 12,
+      "cost": {
+        "credits": 140,
+        "volt_cells": 3,
+        "plasma_core": 1
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_pilot_skill_id": "pilot_disruptor_charge",
+        "charges_granted": 3
+      }
+    },
+    {
+      "id": "starter_slug_blaster",
+      "name": "Cadet Slug Blaster",
+      "category": "weapon",
+      "starter_unlocked": true,
+      "description": "Reliable Earth-issue blaster granting +4% bonus to breach, blitz, heavy, and combat checks. Costs Credits only.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 110
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 4,
+        "applies_to_tags": [
+          "breach",
+          "blitz",
+          "heavy",
+          "combat"
+        ]
+      }
+    },
+    {
+      "id": "starter_scout_carbine",
+      "name": "Cadet Scout Carbine",
+      "category": "weapon",
+      "starter_unlocked": true,
+      "description": "Lightweight Earth training carbine granting +4% bonus to snipe, precision, agile, and bypass checks. Costs Credits only.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 110
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 4,
+        "applies_to_tags": [
+          "snipe",
+          "precision",
+          "agile",
+          "bypass"
+        ]
+      }
+    },
+    {
+      "id": "starter_field_multitool",
+      "name": "Pocket Multi-Tool",
+      "category": "weapon",
+      "starter_unlocked": true,
+      "description": "Handy Earth gadget kit granting +4% bonus to hack, EMP, tactical, recon, and sabotage checks. Costs Credits only.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 110
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 4,
+        "applies_to_tags": [
+          "hack",
+          "emp",
+          "tactical",
+          "recon",
+          "sabotage"
+        ]
+      }
+    },
+    {
+      "id": "starter_comms_megaphone",
+      "name": "Comms Megaphone",
+      "category": "weapon",
+      "starter_unlocked": true,
+      "description": "Cheerful universal speaker granting +4% bonus to parley, diplomacy, decode, and non-lethal checks. Costs Credits only.",
+      "work_hours": 6,
+      "cost": {
+        "credits": 110
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "gear_bonus": 4,
+        "applies_to_tags": [
+          "parley",
+          "diplomacy",
+          "decode",
+          "non_lethal"
+        ]
+      }
+    },
+    {
+      "id": "starter_padded_vest",
+      "name": "Padded Cadet Vest",
+      "category": "armor",
+      "starter_unlocked": true,
+      "description": "Sturdy Earth-issue foam-plated vest granting +2 Max HP. Costs Credits only.",
+      "work_hours": 7,
+      "cost": {
+        "credits": 120
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 2,
+        "fail_damage_reduction": 0
+      }
+    },
+    {
+      "id": "starter_utility_rig",
+      "name": "Field Utility Rig",
+      "category": "armor",
+      "starter_unlocked": true,
+      "description": "Flexible Earth harness granting +1 Max HP and +3% bonus to agile, tactical, recon, and parley checks. Costs Credits only.",
+      "work_hours": 7,
+      "cost": {
+        "credits": 135
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "max_hp_bonus": 1,
+        "fail_damage_reduction": 0,
+        "gear_bonus": 3,
+        "applies_to_tags": [
+          "agile",
+          "tactical",
+          "recon",
+          "parley"
+        ]
+      }
+    },
+    {
+      "id": "starter_concussion_grenade",
+      "name": "Concussion Grenades",
+      "category": "consumable",
+      "starter_unlocked": true,
+      "description": "Pack of 3 Earth-issue flash-thumper grenades for Concussion Grenade. Costs Credits only.",
+      "work_hours": 4,
+      "cost": {
+        "credits": 75
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "concussion_grenade"
+      }
+    },
+    {
+      "id": "starter_smoke_decoy",
+      "name": "Holo-Decoy Pack",
+      "category": "consumable",
+      "starter_unlocked": true,
+      "description": "Pack of 3 cartoon smoke decoys for Holo-Decoy Puff. Costs Credits only.",
+      "work_hours": 4,
+      "cost": {
+        "credits": 75
+      },
+      "batch_quantity": 3,
+      "stats": {
+        "linked_skill_id": "holo_decoy"
+      }
+    },
+    {
+      "id": "craft_squad_transport",
+      "name": "Comet Squad Transport",
+      "category": "craft",
+      "starter_unlocked": true,
+      "description": "Fast regional dropship carrying up to 3 Star Squad heroes from any base with a Pilot Hangar.",
+      "work_hours": 18,
+      "cost": {
+        "credits": 260,
+        "steelite": 4,
+        "volt_cells": 2
+      },
+      "batch_quantity": 1,
+      "stats": {
+        "is_transport": true
       }
     }
   ],
@@ -496,7 +1184,8 @@
       "unlocks": {
         "manufacturables": [
           "emp_charge_pack",
-          "fighter_jammer_pod"
+          "fighter_jammer_pod",
+          "ordnance_emp_flares"
         ],
         "facilities": [
           "hyper_radar"
@@ -581,6 +1270,221 @@
         "global_effects": [
           "diplomatic_trust_gains_plus_25_pct",
           "unlock_peace_summit_when_trust_80"
+        ]
+      }
+    },
+    {
+      "id": "advanced_terran_metallurgy",
+      "name": "Advanced Terran Metallurgy",
+      "description": "Upgrade Earth smelters to synthesize Titan-Alloy, forge heavy armor, and speed up all Workshop production by 15%.",
+      "branch": "engineering",
+      "is_hidden_until_prereqs": false,
+      "complexity": 55,
+      "prerequisite_techs": [
+        "terran_field_gadgets"
+      ],
+      "prerequisite_alien_tech": [],
+      "unlocks": {
+        "manufacturables": [
+          "synth_titan_alloy",
+          "titan_plate_armor",
+          "craft_titan_gunship"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "workshop_speed_plus_15_pct"
+        ]
+      }
+    },
+    {
+      "id": "ballistic_precision_optics",
+      "name": "Ballistic Precision Optics",
+      "description": "Develop sharper Terran targeting scopes, punchy scatterguns, and agile recon jumpsuits.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 45,
+      "prerequisite_techs": [
+        "terran_field_gadgets"
+      ],
+      "prerequisite_alien_tech": [],
+      "unlocks": {
+        "manufacturables": [
+          "breacher_scattergun",
+          "rail_marksman_rifle",
+          "recon_flight_suit",
+          "craft_swift_falcon",
+          "ordnance_seeker_missiles"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "tactical_cybernetics",
+      "name": "Tactical Cybernetics",
+      "description": "Build smart wrist-mounted hacking decks and gadget-ready utility rigs for squad engineers.",
+      "branch": "engineering",
+      "is_hidden_until_prereqs": false,
+      "complexity": 50,
+      "prerequisite_techs": [
+        "terran_field_gadgets"
+      ],
+      "prerequisite_alien_tech": [],
+      "unlocks": {
+        "manufacturables": [
+          "cyber_hack_deck",
+          "field_ops_rig"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "xeno_ballistics_integration",
+      "name": "Xeno-Ballistics Integration",
+      "description": "Fuse captured alien ray-blaster coils with Terran steel for heavy plasma cannons and juggernaut armor.",
+      "branch": "military",
+      "is_hidden_until_prereqs": false,
+      "complexity": 95,
+      "prerequisite_techs": [
+        "volt_weaponry",
+        "alien_materials_analysis"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_ray_blaster"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "heavy_plasma_cannon",
+          "xeno_carapace_juggernaut"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "optic_stealth_weave",
+      "name": "Optic Stealth Weave",
+      "description": "Bend light with alien optics to craft ghost lances, chameleon suits, and evasive fighter coatings (+10% interception).",
+      "branch": "harassment",
+      "is_hidden_until_prereqs": false,
+      "complexity": 105,
+      "prerequisite_techs": [
+        "emp_countermeasures"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_scout_optics"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "ghost_sniper_lance",
+          "chameleon_scout_suit",
+          "craft_phantom_jammer"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "interception_evasion_plus_10_pct"
+        ]
+      }
+    },
+    {
+      "id": "cyber_warfare_suite",
+      "name": "Cyber-Warfare Suite",
+      "description": "Harness alien logic-prisms for precision EMP arc emitters and insulated overload exo-rigs.",
+      "branch": "harassment",
+      "is_hidden_until_prereqs": false,
+      "complexity": 115,
+      "prerequisite_techs": [
+        "emp_countermeasures"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_ai_core"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "emp_arc_emitter",
+          "overload_exo_rig"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "diplomatic_protocol_gear",
+      "name": "Diplomatic Protocol Gear",
+      "description": "Pair musical alien comm badges with Earth design to craft Envoy staffs and shimmering ambassador regalia.",
+      "branch": "diplomacy",
+      "is_hidden_until_prereqs": true,
+      "complexity": 95,
+      "prerequisite_techs": [
+        "alien_linguistics"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_comm_badge"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "holo_envoy_staff",
+          "ambassador_dress_armor"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": []
+      }
+    },
+    {
+      "id": "harmonic_shield_projection",
+      "name": "Harmonic Shield Projection",
+      "description": "Weave gentle alien deflector harmonics into the Aegis Star-Mantle and boost Medbay recovery by 25%.",
+      "branch": "diplomacy",
+      "is_hidden_until_prereqs": true,
+      "complexity": 145,
+      "prerequisite_techs": [
+        "diplomatic_protocol_gear",
+        "alien_materials_analysis"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_shield_emitter"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "aegis_star_mantle"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "medbay_heal_rate_plus_25_pct"
+        ]
+      }
+    },
+    {
+      "id": "advanced_interception_avionics",
+      "name": "Advanced Interception Avionics",
+      "description": "Mount Plasma Nova Torpedoes on interceptors and speed up hangar fighter repairs by 30%.",
+      "branch": "core",
+      "is_hidden_until_prereqs": false,
+      "complexity": 110,
+      "prerequisite_techs": [
+        "volt_weaponry"
+      ],
+      "prerequisite_alien_tech": [
+        "alien_grav_thruster"
+      ],
+      "unlocks": {
+        "manufacturables": [
+          "fighter_plasma_torpedo",
+          "craft_star_phoenix"
+        ],
+        "facilities": [],
+        "special_missions": [],
+        "global_effects": [
+          "fighter_repair_rate_plus_30_pct"
         ]
       }
     }

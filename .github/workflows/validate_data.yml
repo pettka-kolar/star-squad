@@ -4,12 +4,16 @@ on:
   push:
     paths:
       - "data/**"
+      - "localization/**"
       - "tools/validate_data.py"
+      - "tools/validate_localization.py"
       - ".github/workflows/validate_data.yml"
   pull_request:
     paths:
       - "data/**"
+      - "localization/**"
       - "tools/validate_data.py"
+      - "tools/validate_localization.py"
       - ".github/workflows/validate_data.yml"
 
 jobs:
@@ -29,3 +33,12 @@ jobs:
 
       - name: Run data & GDD invariant validation
         run: python tools/validate_data.py --data-dir data --strict
+
+      - name: Run localization catalog & placeholder validation
+        run: python tools/validate_localization.py --strict
+
+# Companion Note:
+# Full 4-gate headless QA (JSON schemas + Godot import + GDScript suites + main.tscn smoke test)
+# is orchestrated locally and in Godot-enabled runners via:
+#   python tools/run_tests.py --godot <path-to-godot4>
+# Keep this workflow focused on fast Python schema validation so data-only PRs stay under 30s.

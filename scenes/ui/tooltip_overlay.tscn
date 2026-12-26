@@ -1,0 +1,80 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tooltip"]
+bg_color = Color(0.0509804, 0.0980392, 0.168627, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.85)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 8
+
+[node name="TooltipOverlay" type="CanvasLayer"]
+layer = 100
+
+[node name="TooltipPanel" type="PanelContainer" parent="."]
+visible = false
+custom_minimum_size = Vector2(280, 0)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tooltip")
+
+[node name="TooltipMargin" type="MarginContainer" parent="TooltipPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="TooltipVBox" type="VBoxContainer" parent="TooltipPanel/TooltipMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="TitleLabel" type="Label" parent="TooltipPanel/TooltipMargin/TooltipVBox"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = ""
+autowrap_mode = 3
+
+[node name="SummaryLabel" type="Label" parent="TooltipPanel/TooltipMargin/TooltipVBox"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.886275, 0.933333, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+autowrap_mode = 3
+
+[node name="DetailsSep" type="HSeparator" parent="TooltipPanel/TooltipMargin/TooltipVBox"]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DetailsLabel" type="Label" parent="TooltipPanel/TooltipMargin/TooltipVBox"]
+visible = false
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.776471, 0.862745, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = ""
+autowrap_mode = 3
+
+[node name="HintLabel" type="Label" parent="TooltipPanel/TooltipMargin/TooltipVBox"]
+visible = false
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.533333, 0.65098, 0.784314, 1)
+theme_override_font_sizes/font_size = 11
+text = ""
+autowrap_mode = 3

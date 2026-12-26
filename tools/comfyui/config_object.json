@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "server_url": "http://127.0.0.1:8188",
+  "comfy_main_py": "C:/Users/admin/Documents/comfy/ComfyUI/main.py",
+  "launch_args": ["--fp16-vae"],
+  "startup_timeout_secs": 120,
+  "checkpoint": "DreamShaperXL_Turbo_v2_1.safetensors",
+  "lora": "",
+  "lora_strength": 0.75,
+  "style_reference": "assets/icons/gear/breacher_scattergun.png",
+  "ipadapter_preset": "PLUS (high strength)",
+  "ipadapter_weight": 0.30,
+  "ipadapter_weight_type": "style transfer",
+  "gen_width": 1024,
+  "gen_height": 1024,
+  "steps": 8,
+  "cfg": 2.4,
+  "sampler_name": "dpmpp_sde",
+  "scheduler": "karras",
+  "request_timeout_secs": 180,
+  "palette": {
+    "outline": "#101928",
+    "assault_red": "#E63946",
+    "assault_visor": "#FFB703",
+    "sniper_cobalt": "#3A86FF",
+    "tech_cyan": "#00D4FF",
+    "envoy_purple": "#9B5DE5",
+    "envoy_gold": "#FFD166",
+    "alien_green": "#7AE582",
+    "star_crystal_magenta": "#E040FB",
+    "slate_metal": "#2B3A4E"
+  },
+  "style_prefix": "Saturday-morning sci-fi cartoon 2D comic vector illustration, bold dark-navy ink outlines (#101928), crisp cel-shading with glossy rim highlights, chunky readable silhouettes, vibrant kid-friendly colors",
+  "negative_prompt": "text, letters, words, watermark, label, title, speech bubble, logo, signature, ui border, banner ribbon, collage, grid sheet, multiple objects, photorealistic, realistic 3d render, blurry, muddy, low contrast, dark gritty horror, cropped edge",
+  "profiles": {
+    "sprite_transparent": {
+      "description": "512x512 RGBA isolated character token, alien badge, UFO/interceptor icon, or resource icon with 10% padding.",
+      "target_size": 512,
+      "color_mode": "RGBA",
+      "padding_ratio": 0.1,
+      "preferred_workflow": "cutout",
+      "prompt_suffix": "single centered isolated game sprite on a plain uniform bright white studio background, generous margin around silhouette, no ground shadow, no scenery"
+    },
+    "icon_skill": {
+      "description": "512x512 RGBA chunky high-readability tactical skill or gear icon with 10% padding.",
+      "target_size": 512,
+      "color_mode": "RGBA",
+      "padding_ratio": 0.1,
+      "preferred_workflow": "cutout",
+      "prompt_suffix": "single centered chunky game icon emblem on a plain uniform bright white studio background, bold simple silhouette readable at 32px, glossy comic highlight, no frame text"
+    },
+    "comic_panel": {
+      "description": "320x320 RGB opaque vivid single-panel comic illustration (strictly <= 320x320 per test_challenge_comics.gd).",
+      "target_size": 320,
+      "color_mode": "RGB",
+      "padding_ratio": 0.0,
+      "preferred_workflow": "style",
+      "prompt_suffix": "single full-bleed square action comic panel, dynamic angle, vibrant halftone dots and speed lines, full background fill, expressive cartoon sci-fi energy, no border frame"
+    },
+    "hex_tile_opaque": {
+      "description": "512x512 RGB opaque strict bird's-eye top-down full-bleed hex terrain texture.",
+      "target_size": 512,
+      "color_mode": "RGB",
+      "padding_ratio": 0.0,
+      "preferred_workflow": "style",
+      "prompt_suffix": "strict bird's-eye top-down orthographic overhead view, edge-to-edge full-bleed square game texture, flat even lighting, crisp sci-fi comic deck detailing, no perspective tilt"
+    },
+    "hex_tile_seamless": {
+      "description": "512x512 RGB opaque tileable top-down ground or fog-of-war hex texture.",
+      "target_size": 512,
+      "color_mode": "RGB",
+      "padding_ratio": 0.0,
+      "preferred_workflow": "style",
+      "prompt_suffix": "strict bird's-eye top-down seamless tileable game background texture, low visual noise, uniform edge continuity on all four sides, subtle muted blue-slate sci-fi panels"
+    }
+  }
+}

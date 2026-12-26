@@ -1,0 +1,185 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/base/encyclopedia_screen.gd" id="1_encyc"]
+[ext_resource type="PackedScene" path="res://scenes/ui/management_nav_bar.tscn" id="2_nav"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="EncyclopediaScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_encyc")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NavBar" parent="OuterMargin/RootVBox" instance=ExtResource("2_nav")]
+layout_mode = 2
+
+[node name="BodyHBox" type="HBoxContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="LeftPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.15
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="LeftMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="LeftScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="LeftVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="HeaderTitle" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "STAR-PEDIA"
+
+[node name="DossierCard" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox"]
+layout_mode = 2
+
+[node name="DossierMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="DossierVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="EntryIcon" type="TextureRect" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox/TopHBox"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MetaVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox/TopHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EntryTitle" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox/TopHBox/MetaVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 24
+text = ""
+autowrap_mode = 3
+
+[node name="EntryBadges" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox/TopHBox/MetaVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+
+[node name="EntryLore" type="Label" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = ""
+autowrap_mode = 3
+
+[node name="StatsVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/LeftPanel/LeftMargin/LeftScroll/LeftVBox/DossierCard/DossierMargin/DossierVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RightPanel" type="PanelContainer" parent="OuterMargin/RootVBox/BodyHBox"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RightMargin" type="MarginContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="RightVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CatHBox" type="GridContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+columns = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+
+[node name="UnlockedOnlyCheck" type="CheckButton" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+text = "Unlocked Only"
+
+[node name="EntriesScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="EntriesVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightVBox/EntriesScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="ClassifiedBadge" type="Label" parent="OuterMargin/RootVBox/BodyHBox/RightPanel/RightMargin/RightVBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.608, 0.365, 0.898, 1)
+theme_override_font_sizes/font_size = 12
+text = ""
+autowrap_mode = 3

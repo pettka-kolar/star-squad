@@ -1,0 +1,355 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/geoscape/geoscape_screen.gd" id="1_geoscape"]
+[ext_resource type="PackedScene" path="res://scenes/geoscape/earth_map.tscn" id="2_earth_map"]
+[ext_resource type="PackedScene" path="res://scenes/geoscape/interception_modal.tscn" id="3_intercept_modal"]
+[ext_resource type="PackedScene" path="res://scenes/geoscape/ufo_dispatch_modal.tscn" id="4_dispatch_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0588235, 0.113725, 0.188235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.55)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.101961, 0.184314, 0.294118, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.831373, 1, 0.42)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="GeoscapeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_geoscape")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0784314, 0.141176, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopBar" type="PanelContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="TopMargin" type="MarginContainer" parent="OuterMargin/RootVBox/TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 6
+
+[node name="TopVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopRow1" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 17
+text = "STAR SQUAD — GEOSCAPE"
+
+[node name="ClockLabel" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
+theme_override_font_sizes/font_size = 14
+text = "Day 1 · 00:00"
+
+[node name="SpeedHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PauseButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/SpeedHBox"]
+custom_minimum_size = Vector2(36, 30)
+layout_mode = 2
+text = "||"
+
+[node name="Speed1Button" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/SpeedHBox"]
+custom_minimum_size = Vector2(36, 30)
+layout_mode = 2
+text = "1x"
+
+[node name="Speed2Button" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/SpeedHBox"]
+custom_minimum_size = Vector2(36, 30)
+layout_mode = 2
+text = "2x"
+
+[node name="Speed4Button" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/SpeedHBox"]
+custom_minimum_size = Vector2(36, 30)
+layout_mode = 2
+text = "4x"
+
+[node name="MetersHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="AlienControlLabel" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/MetersHBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Alien Control"
+
+[node name="AlienControlBar" type="ProgressBar" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/MetersHBox"]
+custom_minimum_size = Vector2(110, 14)
+layout_mode = 2
+size_flags_vertical = 4
+show_percentage = false
+
+[node name="ExhaustionBadge" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/MetersHBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.478, 0.898, 0.51, 1)
+theme_override_font_sizes/font_size = 12
+text = "Exhaustion"
+
+[node name="TrustBadge" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1/MetersHBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.608, 0.365, 0.898, 1)
+theme_override_font_sizes/font_size = 12
+text = "Trust"
+
+[node name="OpsStatusLabel" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.90, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Lab: 0 | Workshop: 0"
+
+[node name="MuteButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+custom_minimum_size = Vector2(44, 30)
+layout_mode = 2
+text = "🔊"
+
+[node name="HelpButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+custom_minimum_size = Vector2(40, 30)
+layout_mode = 2
+text = "?"
+
+[node name="OptionsButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow1"]
+custom_minimum_size = Vector2(118, 30)
+layout_mode = 2
+text = "Options"
+
+[node name="CommandDockHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="DockSoldiersButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Soldiers"
+
+[node name="DockInterceptorsButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Interceptors"
+
+[node name="DockManufacturingButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Manufacturing"
+
+[node name="DockResearchButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Research"
+
+[node name="DockBuildingsButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Base Building"
+
+[node name="DockEncyclopediaButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/CommandDockHBox"]
+custom_minimum_size = Vector2(132, 36)
+layout_mode = 2
+text = "Star-Pedia"
+
+[node name="TopRow2" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ResourcesHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="FundingLabel" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Funding"
+
+[node name="CrisisBadge" type="Label" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow2"]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Crisis"
+
+[node name="VeteranRestartButton" type="Button" parent="OuterMargin/RootVBox/TopBar/TopMargin/TopVBox/TopRow2"]
+visible = false
+custom_minimum_size = Vector2(180, 26)
+layout_mode = 2
+text = "Restart"
+
+[node name="AlertBanner" type="PanelContainer" parent="OuterMargin/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="AlertMargin" type="MarginContainer" parent="OuterMargin/RootVBox/AlertBanner"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 6
+
+[node name="AlertHBox" type="HBoxContainer" parent="OuterMargin/RootVBox/AlertBanner/AlertMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AlertLabel" type="Label" parent="OuterMargin/RootVBox/AlertBanner/AlertMargin/AlertHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "Alert"
+autowrap_mode = 3
+
+[node name="AlertCancelButton" type="Button" parent="OuterMargin/RootVBox/AlertBanner/AlertMargin/AlertHBox"]
+visible = false
+custom_minimum_size = Vector2(100, 28)
+layout_mode = 2
+text = "Cancel"
+
+[node name="AlertVeteranButton" type="Button" parent="OuterMargin/RootVBox/AlertBanner/AlertMargin/AlertHBox"]
+visible = false
+custom_minimum_size = Vector2(210, 28)
+layout_mode = 2
+text = "Restart"
+
+[node name="MainHBox" type="HBoxContainer" parent="OuterMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="CenterVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MainHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="MapPanel" type="PanelContainer" parent="OuterMargin/RootVBox/MainHBox/CenterVBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="MapMargin" type="MarginContainer" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/MapPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="EarthMap" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/MapPanel/MapMargin" instance=ExtResource("2_earth_map")]
+layout_mode = 2
+
+[node name="LogPanel" type="PanelContainer" parent="OuterMargin/RootVBox/MainHBox/CenterVBox"]
+custom_minimum_size = Vector2(0, 108)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="LogMargin" type="MarginContainer" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/LogPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 6
+
+[node name="LogVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/LogPanel/LogMargin"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="LogHeader" type="Label" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/LogPanel/LogMargin/LogVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.831373, 1, 1)
+theme_override_font_sizes/font_size = 11
+text = "GEOSCAPE LOG"
+
+[node name="EventLog" type="RichTextLabel" parent="OuterMargin/RootVBox/MainHBox/CenterVBox/LogPanel/LogMargin/LogVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+scroll_following = true
+
+[node name="RightPanel" type="PanelContainer" parent="OuterMargin/RootVBox/MainHBox"]
+custom_minimum_size = Vector2(332, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="RightMargin" type="MarginContainer" parent="OuterMargin/RootVBox/MainHBox/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="RightScroll" type="ScrollContainer" parent="OuterMargin/RootVBox/MainHBox/RightPanel/RightMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="InspectorVBox" type="VBoxContainer" parent="OuterMargin/RootVBox/MainHBox/RightPanel/RightMargin/RightScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="UfoDispatchModal" parent="." instance=ExtResource("4_dispatch_modal")]
+visible = false
+layout_mode = 1
+
+[node name="InterceptionModal" parent="." instance=ExtResource("3_intercept_modal")]
+visible = false
+layout_mode = 1
